@@ -63,9 +63,10 @@ PRs and bug fixes are very welcome, and accepted contributors get added to [Cred
 Thank you so much to the following people for help!
 
 - [@WillBAnders](https://github.com/WillBAnders) for making the Xenoblade Chronicles APWorld!
-- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the item and NPC images come from!
+- @sparnova on Discord for editing the images to fit my aspirations!
+- [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the [Wii images](./images/) come from!
 - [Xenoblade Fandom Wiki](https://xenoblade.fandom.com/wiki/Xenoblade_Wiki) for:
-  - [Map Images](./images/maps/*)
+  - [DE Map Images](./var_DEMaps/images/maps/)
 - Other pack devs for helping me create this one! We help each other just by making packs :)
 
 ## License
