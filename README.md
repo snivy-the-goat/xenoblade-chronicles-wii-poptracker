@@ -1,6 +1,6 @@
 # Xenoblade Chronicles Wii PopTracker
 
-This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for Xenoblade Chronicles Archipelago.
+This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for [Xenoblade Chronicles Archipelago](https://github.com/WillBAnders/XenobladeChroniclesArchipelago/releases/latest).
 
 ## Bugs
 
@@ -12,9 +12,7 @@ This is a [PopTracker](https://github.com/black-sliver/PopTracker) pack for Xeno
 
 If there are any bugs encountered, please make a detailed issue on this repository (images are very helpful!) and ping me @snivy_the_goat on Discord in either the [AP Thread](https://discord.com/channels/731205301247803413/1375655446311866408) or [PopTracker Server](https://discord.com/channels/937157230963339364/937163388222599199) with a link to the issue.
 
-If I don't reply or forget about the issue (both are equally likely), feel free to ping me again (I usually deserve it).
-
-> **Backup contact only:** Only DM `@willbanders` in the [AP Thread](https://discord.com/channels/731205301247803413/1375655446311866408) if I'm completely unreachable for an extended stretch and you need a relay. They are **not** the maintainer of this pack, so please do not ping them for routine bug reports or status checks regarding this pack.
+If I don't reply or forget about the issue (both are equally likely), feel free to ping me again (I usually deserve it). DMs about this tracker *will* be ignored unless I specifically as for a DM.
 
 ## Compatibility Chart
 
