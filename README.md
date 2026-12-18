@@ -31,9 +31,10 @@ A new row will be added to this chart every time a new apworld version requires 
 ## Roadmap
 
 - [ ] Import Definitive Edition Map Images.
-- [ ] Implement autotracking.
+- [ ] Implement AP connection.
 - [ ] Copy world logic.
 - [ ] Full Map Coverage.
+- [ ] Implement Player location tracking.
 
 ## AI Disclosure
 
@@ -73,9 +74,6 @@ Original code and configuration in this repository are licensed under the [MIT L
 
 This does not grant rights to third-party assets—such as Xenoblade Chronicles trademarks/artwork or sprites/icons from other packs—which remain subject to their respective owners and terms.
 
-# to delete, just here for my reference during development
+# Development Status
 
-Check out PopTrackers Documentation on
-packs [here](https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md).
-
-Still having trouble realizing your pack and looking for help or just want more information about everything PopTracker? Check out the ['Unofficial' PopTracker Discord Server](https://discord.com/invite/gwThqMCPgK)!
+I am writing everything from scratch, so future additions are implemented easier. Please be patient!

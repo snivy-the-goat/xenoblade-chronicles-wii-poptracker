@@ -1,31 +1,25 @@
 {
-  // this the manifest for you pack
-  // it contains basic information about your pack
-  // for more info on the manifest check: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#manifest
-  "name": "Template Pack for PopTracker",
-  "game_name": "<put your game title here>",
-  "package_version": "1.0.0.0",
-  "package_uid": "template_pack",
-  // enables SNES memory autotracking interface - remove/change if not needed
-  "platform": "snes",
-  "author": "Cyb3R",
-  "min_poptracker_version": "0.25.9",
-  // put the version you tested against here!
-  "target_poptracker_version": "0.32.0",
+  "name": "Xenoblade Chronicles Wii Archipelago",
+  "game_name": "Xenoblade Chronicles Wii",
+  "package_version": "0.1.0",
+  "package_uid": "xenoblade_chronicles_wii_ap",
+  "author": "snivy-the-goat",
+  "min_poptracker_version": "0.36.0",
+  "target_poptracker_version": "0.36.0",
   "variants": {
     "standard": {
-      "display_name": "Map Tracker",
-      "flags": [
-        // enables AP autotracking interface - remove if not needed
-        "ap"
-      ]
+      "display_name": "Map Tracker - Wii",
+      "flags": ["ap"]
     },
-    "var_itemsonly": {
+    "var_DEMaps": {
+      "display_name": "Map Tracker - DE",
+      "flags": ["ap"]
+    },
+    "var_ItemsOnly": {
       "display_name": "Items Only",
-      "flags": [
-        // enables AP autotracking interface - remove if not needed
-        "ap"
-      ]
+      "flags": ["ap"]
     }
-  }
+  },
+  "versions_url": "https://raw.githubusercontent.com/snivy-the-goat/xenoblade-chronicles-wii-archipelago/main/versions.json",
+  "description": "A tracker for Xenoblade Chronicles Wii Archipelago."
 }
