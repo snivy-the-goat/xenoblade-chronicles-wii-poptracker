@@ -632,7 +632,7 @@ LOCATION_MAPPING = {
 
 	-- Upper Level --
 	-- landmarks
-	[248] = {"@bionisinterior2/ullandmarks/HE/Heart Entrance"},
+	[248] = {"@bionisinterior2/ul/landmarks/HE/Heart Entrance"},
 
 	-- Prison Island 2 --
 
