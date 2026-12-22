@@ -38,7 +38,9 @@ A new row will be added to this chart every time a new apworld version requires 
 
 ## AI Disclosure
 
-AI was used to clean up code and documentation, including this README. The initial drafts were made by my hand without AI, then sent to Claude for review. Anything suggested (in pseudocode) was reviewed thoroughly before implementing.
+AI was used to clean up code and documentation, including this README. The initial drafts were made by my hand without AI, then sent to Claude for review. Anything suggested (in pseudocode) was thoroughly reviewed before implementing.
+
+AI was also used to automate repetitive tasks, like duplicating code and organization, which were thoroughly reviewed before using.
 
 ## Contributing
 
@@ -62,7 +64,7 @@ PRs and bug fixes are very welcome, and accepted contributors get added to [Cred
 Thank you so much to the following people for help!
 
 - [@WillBAnders](https://github.com/WillBAnders) for making the Xenoblade Chronicles APWorld!
-- @sparnova on Discord for editing the images to fit my aspirations!
+- @sparnova on Discord for editing the images to fit my aspirations and being my rubber duck during development!
 - [@skipperki1](https://github.com/skipperki1) for making the Xenoblade Chronicles Manual PopTracker pack, where the [Wii images](./images/) come from!
 - [Xenoblade Fandom Wiki](https://xenoblade.fandom.com/wiki/Xenoblade_Wiki) for:
   - [DE Map Images](./var_DEMaps/images/maps/)
