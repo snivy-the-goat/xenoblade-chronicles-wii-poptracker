@@ -57,16 +57,10 @@
     },
     {
         "name": "Power Smash",
-        "type": "consumable",
+        "type": "toggle",
         "img": "images/items/SevenDoubleBlade.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
         "codes": "FioraPowerSmash"
     },
     {
@@ -151,16 +145,10 @@
     },
     {
         "name": "Lacerate",
-        "type": "consumable",
+        "type": "toggle",
         "img": "images/items/DunbanGaleSlash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
         "codes": "FioraLacerate"
     },
     {
@@ -965,16 +953,10 @@
     },
     {
         "name": "Hidden Thorn",
-        "type": "consumable",
+        "type": "toggle",
         "img": "images/items/ShulkShakerEdge.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
         "codes": "FioraHiddenThorn"
     },
     {
@@ -1275,16 +1257,10 @@
     },
     {
         "name": "Screw Edge",
-        "type": "consumable",
+        "type": "toggle",
         "img": "images/items/SevenAirFang.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
         "codes": "FioraScrewEdge"
     },
     {
@@ -1328,7 +1304,7 @@
         "type": "consumable",
         "img": "images/items/key.png",
         "min_quantity": 0,
-        "max_quantity": 24,
+        "max_quantity": 25,
         "increment": 1,
         "decrement": 1,
         "initial_quantity": 1,

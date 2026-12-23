@@ -1,6 +1,6 @@
 ITEM_MAPPING = {
 	[1] = {{"area", "progressive"}}, -- 24 of these max, varies based on goal
-    -- 1 per monado art
+    -- 1 per monado art and fiora art
     [2] = {{"monado buster", "toggle"}},
 	[3] = {{"monado enchant", "toggle"}},
 	[4] = {{"monado shield", "toggle"}},
@@ -9,6 +9,10 @@ ITEM_MAPPING = {
 	[7] = {{"monado eater", "toggle"}},
 	[8] = {{"monado armour", "toggle"}},
 	[9] = {{"monado cyclone", "toggle"}},
+	[34] = {{"power smash", "toggle"}},
+	[35] = {{"screw edge", "toggle"}},
+	[36] = {{"hidden thorn", "toggle"}},
+	[37] = {{"lacerate", "toggle"}},
     -- 3 per art, 1 to get plus intermediate/advanced art books. actual number varies based on goal and specific art
 	[10] = {{"slit edge", "consumable"}},
 	[11] = {{"back slash", "consumable"}},
@@ -34,10 +38,6 @@ ITEM_MAPPING = {
 	[31] = {{"aura burst", "consumable"}},
 	[32] = {{"anchor chain", "consumable"}},
 	[33] = {{"lariat", "consumable"}},
-	[34] = {{"power smash", "consumable"}},
-	[35] = {{"screw edge", "consumable"}},
-	[36] = {{"hidden thorn", "consumable"}},
-	[37] = {{"lacerate", "consumable"}},
 	[38] = {{"gale slash", "consumable"}},
 	[39] = {{"electric gutbuster", "consumable"}},
 	[40] = {{"peerless", "consumable"}},
