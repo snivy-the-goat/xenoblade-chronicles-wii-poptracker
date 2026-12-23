@@ -1,3286 +1,1634 @@
 [
     {
-        "name": "monadocyclone",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "steelstrike",
+        "type": "consumable",
+        "img": "images/items/DunbanSteelStrike.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadocyclone stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadocyclone.png",
-                "codes": "monadocyclone, monadocyclone_stage1"
-            },
-            {
-                "name": "monadocyclone stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadocyclone.png",
-                "codes": "monadocyclone_stage2"
-            },
-            {
-                "name": "monadocyclone stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadocyclone.png",
-                "codes": "monadocyclone_stage3"
-            }
-        ]
-    },
-    {
-        "name": "doubleblade",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "doubleblade stage1",
-                "inherit_codes": true,
-                "img": "/images/items/doubleblade.png",
-                "codes": "doubleblade, doubleblade_stage1"
-            },
-            {
-                "name": "doubleblade stage2",
-                "inherit_codes": true,
-                "img": "/images/items/doubleblade.png",
-                "codes": "doubleblade_stage2"
-            },
-            {
-                "name": "doubleblade stage3",
-                "inherit_codes": true,
-                "img": "/images/items/doubleblade.png",
-                "codes": "doubleblade_stage3"
-            }
-        ]
-    },
-    {
-        "name": "jawsofdeath",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "jawsofdeath stage1",
-                "inherit_codes": true,
-                "img": "/images/items/jawsofdeath.png",
-                "codes": "jawsofdeath, jawsofdeath_stage1"
-            },
-            {
-                "name": "jawsofdeath stage2",
-                "inherit_codes": true,
-                "img": "/images/items/jawsofdeath.png",
-                "codes": "jawsofdeath_stage2"
-            },
-            {
-                "name": "jawsofdeath stage3",
-                "inherit_codes": true,
-                "img": "/images/items/jawsofdeath.png",
-                "codes": "jawsofdeath_stage3"
-            }
-        ]
-    },
-    {
-        "name": "battlesoul",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "battlesoul stage1",
-                "inherit_codes": true,
-                "img": "/images/items/battlesoul.png",
-                "codes": "battlesoul, battlesoul_stage1"
-            },
-            {
-                "name": "battlesoul stage2",
-                "inherit_codes": true,
-                "img": "/images/items/battlesoul.png",
-                "codes": "battlesoul_stage2"
-            },
-            {
-                "name": "battlesoul stage3",
-                "inherit_codes": true,
-                "img": "/images/items/battlesoul.png",
-                "codes": "battlesoul_stage3"
-            }
-        ]
-    },
-    {
-        "name": "doublewind",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "doublewind stage1",
-                "inherit_codes": true,
-                "img": "/images/items/doublewind.png",
-                "codes": "doublewind, doublewind_stage1"
-            },
-            {
-                "name": "doublewind stage2",
-                "inherit_codes": true,
-                "img": "/images/items/doublewind.png",
-                "codes": "doublewind_stage2"
-            },
-            {
-                "name": "doublewind stage3",
-                "inherit_codes": true,
-                "img": "/images/items/doublewind.png",
-                "codes": "doublewind_stage3"
-            }
-        ]
-    },
-    {
-        "name": "driveboost",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "driveboost stage1",
-                "inherit_codes": true,
-                "img": "/images/items/driveboost.png",
-                "codes": "driveboost, driveboost_stage1"
-            },
-            {
-                "name": "driveboost stage2",
-                "inherit_codes": true,
-                "img": "/images/items/driveboost.png",
-                "codes": "driveboost_stage2"
-            },
-            {
-                "name": "driveboost stage3",
-                "inherit_codes": true,
-                "img": "/images/items/driveboost.png",
-                "codes": "driveboost_stage3"
-            }
-        ]
-    },
-    {
-        "name": "cureround",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "cureround stage1",
-                "inherit_codes": true,
-                "img": "/images/items/cureround.png",
-                "codes": "cureround, cureround_stage1"
-            },
-            {
-                "name": "cureround stage2",
-                "inherit_codes": true,
-                "img": "/images/items/cureround.png",
-                "codes": "cureround_stage2"
-            },
-            {
-                "name": "cureround stage3",
-                "inherit_codes": true,
-                "img": "/images/items/cureround.png",
-                "codes": "cureround_stage3"
-            }
-        ]
-    },
-    {
-        "name": "metalblast",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "metalblast stage1",
-                "inherit_codes": true,
-                "img": "/images/items/metalblast.png",
-                "codes": "metalblast, metalblast_stage1"
-            },
-            {
-                "name": "metalblast stage2",
-                "inherit_codes": true,
-                "img": "/images/items/metalblast.png",
-                "codes": "metalblast_stage2"
-            },
-            {
-                "name": "metalblast stage3",
-                "inherit_codes": true,
-                "img": "/images/items/metalblast.png",
-                "codes": "metalblast_stage3"
-            }
-        ]
-    },
-    {
-        "name": "anchorchain",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "anchorchain stage1",
-                "inherit_codes": true,
-                "img": "/images/items/anchorchain.png",
-                "codes": "anchorchain, anchorchain_stage1"
-            },
-            {
-                "name": "anchorchain stage2",
-                "inherit_codes": true,
-                "img": "/images/items/anchorchain.png",
-                "codes": "anchorchain_stage2"
-            },
-            {
-                "name": "anchorchain stage3",
-                "inherit_codes": true,
-                "img": "/images/items/anchorchain.png",
-                "codes": "anchorchain_stage3"
-            }
-        ]
-    },
-    {
-        "name": "lurgy",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "lurgy stage1",
-                "inherit_codes": true,
-                "img": "/images/items/lurgy.png",
-                "codes": "lurgy, lurgy_stage1"
-            },
-            {
-                "name": "lurgy stage2",
-                "inherit_codes": true,
-                "img": "/images/items/lurgy.png",
-                "codes": "lurgy_stage2"
-            },
-            {
-                "name": "lurgy stage3",
-                "inherit_codes": true,
-                "img": "/images/items/lurgy.png",
-                "codes": "lurgy_stage3"
-            }
-        ]
-    },
-    {
-        "name": "airslash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "airslash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/airslash.png",
-                "codes": "airslash, airslash_stage1"
-            },
-            {
-                "name": "airslash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/airslash.png",
-                "codes": "airslash_stage2"
-            },
-            {
-                "name": "airslash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/airslash.png",
-                "codes": "airslash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healinggift",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healinggift stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healinggift.png",
-                "codes": "healinggift, healinggift_stage1"
-            },
-            {
-                "name": "healinggift stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healinggift.png",
-                "codes": "healinggift_stage2"
-            },
-            {
-                "name": "healinggift stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healinggift.png",
-                "codes": "healinggift_stage3"
-            }
-        ]
-    },
-    {
-        "name": "youcandoit",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "youcandoit stage1",
-                "inherit_codes": true,
-                "img": "/images/items/youcandoit.png",
-                "codes": "youcandoit, youcandoit_stage1"
-            },
-            {
-                "name": "youcandoit stage2",
-                "inherit_codes": true,
-                "img": "/images/items/youcandoit.png",
-                "codes": "youcandoit_stage2"
-            },
-            {
-                "name": "youcandoit stage3",
-                "inherit_codes": true,
-                "img": "/images/items/youcandoit.png",
-                "codes": "youcandoit_stage3"
-            }
-        ]
-    },
-    {
-        "name": "lightheal",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "lightheal stage1",
-                "inherit_codes": true,
-                "img": "/images/items/lightheal.png",
-                "codes": "lightheal, lightheal_stage1"
-            },
-            {
-                "name": "lightheal stage2",
-                "inherit_codes": true,
-                "img": "/images/items/lightheal.png",
-                "codes": "lightheal_stage2"
-            },
-            {
-                "name": "lightheal stage3",
-                "inherit_codes": true,
-                "img": "/images/items/lightheal.png",
-                "codes": "lightheal_stage3"
-            }
-        ]
-    },
-    {
-        "name": "secondgear",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "secondgear stage1",
-                "inherit_codes": true,
-                "img": "/images/items/secondgear.png",
-                "codes": "secondgear, secondgear_stage1"
-            },
-            {
-                "name": "secondgear stage2",
-                "inherit_codes": true,
-                "img": "/images/items/secondgear.png",
-                "codes": "secondgear_stage2"
-            },
-            {
-                "name": "secondgear stage3",
-                "inherit_codes": true,
-                "img": "/images/items/secondgear.png",
-                "codes": "secondgear_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadoenchant",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadoenchant stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadoenchant.png",
-                "codes": "monadoenchant, monadoenchant_stage1"
-            },
-            {
-                "name": "monadoenchant stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadoenchant.png",
-                "codes": "monadoenchant_stage2"
-            },
-            {
-                "name": "monadoenchant stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadoenchant.png",
-                "codes": "monadoenchant_stage3"
-            }
-        ]
-    },
-    {
-        "name": "shadoweye",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shadoweye stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shadoweye.png",
-                "codes": "shadoweye, shadoweye_stage1"
-            },
-            {
-                "name": "shadoweye stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shadoweye.png",
-                "codes": "shadoweye_stage2"
-            },
-            {
-                "name": "shadoweye stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shadoweye.png",
-                "codes": "shadoweye_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadopurge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadopurge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadopurge.png",
-                "codes": "monadopurge, monadopurge_stage1"
-            },
-            {
-                "name": "monadopurge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadopurge.png",
-                "codes": "monadopurge_stage2"
-            },
-            {
-                "name": "monadopurge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadopurge.png",
-                "codes": "monadopurge_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summonaqua",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonaqua stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonaqua.png",
-                "codes": "summonaqua, summonaqua_stage1"
-            },
-            {
-                "name": "summonaqua stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonaqua.png",
-                "codes": "summonaqua_stage2"
-            },
-            {
-                "name": "summonaqua stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonaqua.png",
-                "codes": "summonaqua_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healround",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healround stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healround.png",
-                "codes": "healround, healround_stage1"
-            },
-            {
-                "name": "healround stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healround.png",
-                "codes": "healround_stage2"
-            },
-            {
-                "name": "healround stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healround.png",
-                "codes": "healround_stage3"
-            }
-        ]
-    },
-    {
-        "name": "curebullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "curebullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/curebullet.png",
-                "codes": "curebullet, curebullet_stage1"
-            },
-            {
-                "name": "curebullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/curebullet.png",
-                "codes": "curebullet_stage2"
-            },
-            {
-                "name": "curebullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/curebullet.png",
-                "codes": "curebullet_stage3"
-            }
-        ]
-    },
-    {
-        "name": "demonslayer",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "demonslayer stage1",
-                "inherit_codes": true,
-                "img": "/images/items/demonslayer.png",
-                "codes": "demonslayer, demonslayer_stage1"
-            },
-            {
-                "name": "demonslayer stage2",
-                "inherit_codes": true,
-                "img": "/images/items/demonslayer.png",
-                "codes": "demonslayer_stage2"
-            },
-            {
-                "name": "demonslayer stage3",
-                "inherit_codes": true,
-                "img": "/images/items/demonslayer.png",
-                "codes": "demonslayer_stage3"
-            }
-        ]
-    },
-    {
-        "name": "warswing",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "warswing stage1",
-                "inherit_codes": true,
-                "img": "/images/items/warswing.png",
-                "codes": "warswing, warswing_stage1"
-            },
-            {
-                "name": "warswing stage2",
-                "inherit_codes": true,
-                "img": "/images/items/warswing.png",
-                "codes": "warswing_stage2"
-            },
-            {
-                "name": "warswing stage3",
-                "inherit_codes": true,
-                "img": "/images/items/warswing.png",
-                "codes": "warswing_stage3"
-            }
-        ]
-    },
-    {
-        "name": "shieldbash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shieldbash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbash.png",
-                "codes": "shieldbash, shieldbash_stage1"
-            },
-            {
-                "name": "shieldbash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbash.png",
-                "codes": "shieldbash_stage2"
-            },
-            {
-                "name": "shieldbash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbash.png",
-                "codes": "shieldbash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "mindblast",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "mindblast stage1",
-                "inherit_codes": true,
-                "img": "/images/items/mindblast.png",
-                "codes": "mindblast, mindblast_stage1"
-            },
-            {
-                "name": "mindblast stage2",
-                "inherit_codes": true,
-                "img": "/images/items/mindblast.png",
-                "codes": "mindblast_stage2"
-            },
-            {
-                "name": "mindblast stage3",
-                "inherit_codes": true,
-                "img": "/images/items/mindblast.png",
-                "codes": "mindblast_stage3"
-            }
-        ]
-    },
-    {
-        "name": "peerless",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "peerless stage1",
-                "inherit_codes": true,
-                "img": "/images/items/peerless.png",
-                "codes": "peerless, peerless_stage1"
-            },
-            {
-                "name": "peerless stage2",
-                "inherit_codes": true,
-                "img": "/images/items/peerless.png",
-                "codes": "peerless_stage2"
-            },
-            {
-                "name": "peerless stage3",
-                "inherit_codes": true,
-                "img": "/images/items/peerless.png",
-                "codes": "peerless_stage3"
-            }
-        ]
-    },
-    {
-        "name": "burstend",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "burstend stage1",
-                "inherit_codes": true,
-                "img": "/images/items/burstend.png",
-                "codes": "burstend, burstend_stage1"
-            },
-            {
-                "name": "burstend stage2",
-                "inherit_codes": true,
-                "img": "/images/items/burstend.png",
-                "codes": "burstend_stage2"
-            },
-            {
-                "name": "burstend stage3",
-                "inherit_codes": true,
-                "img": "/images/items/burstend.png",
-                "codes": "burstend_stage3"
-            }
-        ]
-    },
-    {
-        "name": "sereneheart",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "sereneheart stage1",
-                "inherit_codes": true,
-                "img": "/images/items/sereneheart.png",
-                "codes": "sereneheart, sereneheart_stage1"
-            },
-            {
-                "name": "sereneheart stage2",
-                "inherit_codes": true,
-                "img": "/images/items/sereneheart.png",
-                "codes": "sereneheart_stage2"
-            },
-            {
-                "name": "sereneheart stage3",
-                "inherit_codes": true,
-                "img": "/images/items/sereneheart.png",
-                "codes": "sereneheart_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summonflare",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonflare stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonflare.png",
-                "codes": "summonflare, summonflare_stage1"
-            },
-            {
-                "name": "summonflare stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonflare.png",
-                "codes": "summonflare_stage2"
-            },
-            {
-                "name": "summonflare stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonflare.png",
-                "codes": "summonflare_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summonbolt",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonbolt stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonbolt.png",
-                "codes": "summonbolt, summonbolt_stage1"
-            },
-            {
-                "name": "summonbolt stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonbolt.png",
-                "codes": "summonbolt_stage2"
-            },
-            {
-                "name": "summonbolt stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonbolt.png",
-                "codes": "summonbolt_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanSteelStrike"
     },
     {
         "name": "behave",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "type": "consumable",
+        "img": "images/items/RikiBehave.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "behave stage1",
-                "inherit_codes": true,
-                "img": "/images/items/behave.png",
-                "codes": "behave, behave_stage1"
-            },
-            {
-                "name": "behave stage2",
-                "inherit_codes": true,
-                "img": "/images/items/behave.png",
-                "codes": "behave_stage2"
-            },
-            {
-                "name": "behave stage3",
-                "inherit_codes": true,
-                "img": "/images/items/behave.png",
-                "codes": "behave_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healblast",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healblast stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healblast.png",
-                "codes": "healblast, healblast_stage1"
-            },
-            {
-                "name": "healblast stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healblast.png",
-                "codes": "healblast_stage2"
-            },
-            {
-                "name": "healblast stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healblast.png",
-                "codes": "healblast_stage3"
-            }
-        ]
-    },
-    {
-        "name": "crossimpact",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "crossimpact stage1",
-                "inherit_codes": true,
-                "img": "/images/items/crossimpact.png",
-                "codes": "crossimpact, crossimpact_stage1"
-            },
-            {
-                "name": "crossimpact stage2",
-                "inherit_codes": true,
-                "img": "/images/items/crossimpact.png",
-                "codes": "crossimpact_stage2"
-            },
-            {
-                "name": "crossimpact stage3",
-                "inherit_codes": true,
-                "img": "/images/items/crossimpact.png",
-                "codes": "crossimpact_stage3"
-            }
-        ]
-    },
-    {
-        "name": "reflection",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "reflection stage1",
-                "inherit_codes": true,
-                "img": "/images/items/reflection.png",
-                "codes": "reflection, reflection_stage1"
-            },
-            {
-                "name": "reflection stage2",
-                "inherit_codes": true,
-                "img": "/images/items/reflection.png",
-                "codes": "reflection_stage2"
-            },
-            {
-                "name": "reflection stage3",
-                "inherit_codes": true,
-                "img": "/images/items/reflection.png",
-                "codes": "reflection_stage3"
-            }
-        ]
-    },
-    {
-        "name": "headshot",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "headshot stage1",
-                "inherit_codes": true,
-                "img": "/images/items/headshot.png",
-                "codes": "headshot, headshot_stage1"
-            },
-            {
-                "name": "headshot stage2",
-                "inherit_codes": true,
-                "img": "/images/items/headshot.png",
-                "codes": "headshot_stage2"
-            },
-            {
-                "name": "headshot stage3",
-                "inherit_codes": true,
-                "img": "/images/items/headshot.png",
-                "codes": "headshot_stage3"
-            }
-        ]
-    },
-    {
-        "name": "saysorry",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "saysorry stage1",
-                "inherit_codes": true,
-                "img": "/images/items/saysorry.png",
-                "codes": "saysorry, saysorry_stage1"
-            },
-            {
-                "name": "saysorry stage2",
-                "inherit_codes": true,
-                "img": "/images/items/saysorry.png",
-                "codes": "saysorry_stage2"
-            },
-            {
-                "name": "saysorry stage3",
-                "inherit_codes": true,
-                "img": "/images/items/saysorry.png",
-                "codes": "saysorry_stage3"
-            }
-        ]
-    },
-    {
-        "name": "finalcross",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "finalcross stage1",
-                "inherit_codes": true,
-                "img": "/images/items/finalcross.png",
-                "codes": "finalcross, finalcross_stage1"
-            },
-            {
-                "name": "finalcross stage2",
-                "inherit_codes": true,
-                "img": "/images/items/finalcross.png",
-                "codes": "finalcross_stage2"
-            },
-            {
-                "name": "finalcross stage3",
-                "inherit_codes": true,
-                "img": "/images/items/finalcross.png",
-                "codes": "finalcross_stage3"
-            }
-        ]
-    },
-    {
-        "name": "laststand",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "laststand stage1",
-                "inherit_codes": true,
-                "img": "/images/items/laststand.png",
-                "codes": "laststand, laststand_stage1"
-            },
-            {
-                "name": "laststand stage2",
-                "inherit_codes": true,
-                "img": "/images/items/laststand.png",
-                "codes": "laststand_stage2"
-            },
-            {
-                "name": "laststand stage3",
-                "inherit_codes": true,
-                "img": "/images/items/laststand.png",
-                "codes": "laststand_stage3"
-            }
-        ]
-    },
-    {
-        "name": "zerogravity",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "zerogravity stage1",
-                "inherit_codes": true,
-                "img": "/images/items/zerogravity.png",
-                "codes": "zerogravity, zerogravity_stage1"
-            },
-            {
-                "name": "zerogravity stage2",
-                "inherit_codes": true,
-                "img": "/images/items/zerogravity.png",
-                "codes": "zerogravity_stage2"
-            },
-            {
-                "name": "zerogravity stage3",
-                "inherit_codes": true,
-                "img": "/images/items/zerogravity.png",
-                "codes": "zerogravity_stage3"
-            }
-        ]
-    },
-    {
-        "name": "powersmash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "powersmash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/powersmash.png",
-                "codes": "powersmash, powersmash_stage1"
-            },
-            {
-                "name": "powersmash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/powersmash.png",
-                "codes": "powersmash_stage2"
-            },
-            {
-                "name": "powersmash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/powersmash.png",
-                "codes": "powersmash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadoarmour",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadoarmour stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadoarmour.png",
-                "codes": "monadoarmour, monadoarmour_stage1"
-            },
-            {
-                "name": "monadoarmour stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadoarmour.png",
-                "codes": "monadoarmour_stage2"
-            },
-            {
-                "name": "monadoarmour stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadoarmour.png",
-                "codes": "monadoarmour_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadoshield",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadoshield stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadoshield.png",
-                "codes": "monadoshield, monadoshield_stage1"
-            },
-            {
-                "name": "monadoshield stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadoshield.png",
-                "codes": "monadoshield_stage2"
-            },
-            {
-                "name": "monadoshield stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadoshield.png",
-                "codes": "monadoshield_stage3"
-            }
-        ]
-    },
-    {
-        "name": "screwedge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "screwedge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/screwedge.png",
-                "codes": "screwedge, screwedge_stage1"
-            },
-            {
-                "name": "screwedge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/screwedge.png",
-                "codes": "screwedge_stage2"
-            },
-            {
-                "name": "screwedge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/screwedge.png",
-                "codes": "screwedge_stage3"
-            }
-        ]
-    },
-    {
-        "name": "lariat",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "lariat stage1",
-                "inherit_codes": true,
-                "img": "/images/items/lariat.png",
-                "codes": "lariat, lariat_stage1"
-            },
-            {
-                "name": "lariat stage2",
-                "inherit_codes": true,
-                "img": "/images/items/lariat.png",
-                "codes": "lariat_stage2"
-            },
-            {
-                "name": "lariat stage3",
-                "inherit_codes": true,
-                "img": "/images/items/lariat.png",
-                "codes": "lariat_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadospeed",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadospeed stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadospeed.png",
-                "codes": "monadospeed, monadospeed_stage1"
-            },
-            {
-                "name": "monadospeed stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadospeed.png",
-                "codes": "monadospeed_stage2"
-            },
-            {
-                "name": "monadospeed stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadospeed.png",
-                "codes": "monadospeed_stage3"
-            }
-        ]
-    },
-    {
-        "name": "blindingblossom",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "blindingblossom stage1",
-                "inherit_codes": true,
-                "img": "/images/items/blindingblossom.png",
-                "codes": "blindingblossom, blindingblossom_stage1"
-            },
-            {
-                "name": "blindingblossom stage2",
-                "inherit_codes": true,
-                "img": "/images/items/blindingblossom.png",
-                "codes": "blindingblossom_stage2"
-            },
-            {
-                "name": "blindingblossom stage3",
-                "inherit_codes": true,
-                "img": "/images/items/blindingblossom.png",
-                "codes": "blindingblossom_stage3"
-            }
-        ]
-    },
-    {
-        "name": "finalflicker",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "finalflicker stage1",
-                "inherit_codes": true,
-                "img": "/images/items/finalflicker.png",
-                "codes": "finalflicker, finalflicker_stage1"
-            },
-            {
-                "name": "finalflicker stage2",
-                "inherit_codes": true,
-                "img": "/images/items/finalflicker.png",
-                "codes": "finalflicker_stage2"
-            },
-            {
-                "name": "finalflicker stage3",
-                "inherit_codes": true,
-                "img": "/images/items/finalflicker.png",
-                "codes": "finalflicker_stage3"
-            }
-        ]
-    },
-    {
-        "name": "freezinate",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "freezinate stage1",
-                "inherit_codes": true,
-                "img": "/images/items/freezinate.png",
-                "codes": "freezinate, freezinate_stage1"
-            },
-            {
-                "name": "freezinate stage2",
-                "inherit_codes": true,
-                "img": "/images/items/freezinate.png",
-                "codes": "freezinate_stage2"
-            },
-            {
-                "name": "freezinate stage3",
-                "inherit_codes": true,
-                "img": "/images/items/freezinate.png",
-                "codes": "freezinate_stage3"
-            }
-        ]
-    },
-    {
-        "name": "soaringtempest",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "soaringtempest stage1",
-                "inherit_codes": true,
-                "img": "/images/items/soaringtempest.png",
-                "codes": "soaringtempest, soaringtempest_stage1"
-            },
-            {
-                "name": "soaringtempest stage2",
-                "inherit_codes": true,
-                "img": "/images/items/soaringtempest.png",
-                "codes": "soaringtempest_stage2"
-            },
-            {
-                "name": "soaringtempest stage3",
-                "inherit_codes": true,
-                "img": "/images/items/soaringtempest.png",
-                "codes": "soaringtempest_stage3"
-            }
-        ]
-    },
-    {
-        "name": "spiritbreath",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "spiritbreath stage1",
-                "inherit_codes": true,
-                "img": "/images/items/spiritbreath.png",
-                "codes": "spiritbreath, spiritbreath_stage1"
-            },
-            {
-                "name": "spiritbreath stage2",
-                "inherit_codes": true,
-                "img": "/images/items/spiritbreath.png",
-                "codes": "spiritbreath_stage2"
-            },
-            {
-                "name": "spiritbreath stage3",
-                "inherit_codes": true,
-                "img": "/images/items/spiritbreath.png",
-                "codes": "spiritbreath_stage3"
-            }
-        ]
-    },
-    {
-        "name": "galeslash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "galeslash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/galeslash.png",
-                "codes": "galeslash, galeslash_stage1"
-            },
-            {
-                "name": "galeslash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/galeslash.png",
-                "codes": "galeslash_stage2"
-            },
-            {
-                "name": "galeslash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/galeslash.png",
-                "codes": "galeslash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "speedshift",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "speedshift stage1",
-                "inherit_codes": true,
-                "img": "/images/items/speedshift.png",
-                "codes": "speedshift, speedshift_stage1"
-            },
-            {
-                "name": "speedshift stage2",
-                "inherit_codes": true,
-                "img": "/images/items/speedshift.png",
-                "codes": "speedshift_stage2"
-            },
-            {
-                "name": "speedshift stage3",
-                "inherit_codes": true,
-                "img": "/images/items/speedshift.png",
-                "codes": "speedshift_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healcounter",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healcounter stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healcounter.png",
-                "codes": "healcounter, healcounter_stage1"
-            },
-            {
-                "name": "healcounter stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healcounter.png",
-                "codes": "healcounter_stage2"
-            },
-            {
-                "name": "healcounter stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healcounter.png",
-                "codes": "healcounter_stage3"
-            }
-        ]
-    },
-    {
-        "name": "peekaboo",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "peekaboo stage1",
-                "inherit_codes": true,
-                "img": "/images/items/peekaboo.png",
-                "codes": "peekaboo, peekaboo_stage1"
-            },
-            {
-                "name": "peekaboo stage2",
-                "inherit_codes": true,
-                "img": "/images/items/peekaboo.png",
-                "codes": "peekaboo_stage2"
-            },
-            {
-                "name": "peekaboo stage3",
-                "inherit_codes": true,
-                "img": "/images/items/peekaboo.png",
-                "codes": "peekaboo_stage3"
-            }
-        ]
-    },
-    {
-        "name": "sneaky",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "sneaky stage1",
-                "inherit_codes": true,
-                "img": "/images/items/sneaky.png",
-                "codes": "sneaky, sneaky_stage1"
-            },
-            {
-                "name": "sneaky stage2",
-                "inherit_codes": true,
-                "img": "/images/items/sneaky.png",
-                "codes": "sneaky_stage2"
-            },
-            {
-                "name": "sneaky stage3",
-                "inherit_codes": true,
-                "img": "/images/items/sneaky.png",
-                "codes": "sneaky_stage3"
-            }
-        ]
-    },
-    {
-        "name": "rikiisangry",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "rikiisangry stage1",
-                "inherit_codes": true,
-                "img": "/images/items/rikiisangry.png",
-                "codes": "rikiisangry, rikiisangry_stage1"
-            },
-            {
-                "name": "rikiisangry stage2",
-                "inherit_codes": true,
-                "img": "/images/items/rikiisangry.png",
-                "codes": "rikiisangry_stage2"
-            },
-            {
-                "name": "rikiisangry stage3",
-                "inherit_codes": true,
-                "img": "/images/items/rikiisangry.png",
-                "codes": "rikiisangry_stage3"
-            }
-        ]
-    },
-    {
-        "name": "biteybitey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "biteybitey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/biteybitey.png",
-                "codes": "biteybitey, biteybitey_stage1"
-            },
-            {
-                "name": "biteybitey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/biteybitey.png",
-                "codes": "biteybitey_stage2"
-            },
-            {
-                "name": "biteybitey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/biteybitey.png",
-                "codes": "biteybitey_stage3"
-            }
-        ]
-    },
-    {
-        "name": "heatbullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "heatbullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/heatbullet.png",
-                "codes": "heatbullet, heatbullet_stage1"
-            },
-            {
-                "name": "heatbullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/heatbullet.png",
-                "codes": "heatbullet_stage2"
-            },
-            {
-                "name": "heatbullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/heatbullet.png",
-                "codes": "heatbullet_stage3"
-            }
-        ]
-    },
-    {
-        "name": "tantrum",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "tantrum stage1",
-                "inherit_codes": true,
-                "img": "/images/items/tantrum.png",
-                "codes": "tantrum, tantrum_stage1"
-            },
-            {
-                "name": "tantrum stage2",
-                "inherit_codes": true,
-                "img": "/images/items/tantrum.png",
-                "codes": "tantrum_stage2"
-            },
-            {
-                "name": "tantrum stage3",
-                "inherit_codes": true,
-                "img": "/images/items/tantrum.png",
-                "codes": "tantrum_stage3"
-            }
-        ]
-    },
-    {
-        "name": "tempestkick",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "tempestkick stage1",
-                "inherit_codes": true,
-                "img": "/images/items/tempestkick.png",
-                "codes": "tempestkick, tempestkick_stage1"
-            },
-            {
-                "name": "tempestkick stage2",
-                "inherit_codes": true,
-                "img": "/images/items/tempestkick.png",
-                "codes": "tempestkick_stage2"
-            },
-            {
-                "name": "tempestkick stage3",
-                "inherit_codes": true,
-                "img": "/images/items/tempestkick.png",
-                "codes": "tempestkick_stage3"
-            }
-        ]
-    },
-    {
-        "name": "hiddenthorn",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "hiddenthorn stage1",
-                "inherit_codes": true,
-                "img": "/images/items/hiddenthorn.png",
-                "codes": "hiddenthorn, hiddenthorn_stage1"
-            },
-            {
-                "name": "hiddenthorn stage2",
-                "inherit_codes": true,
-                "img": "/images/items/hiddenthorn.png",
-                "codes": "hiddenthorn_stage2"
-            },
-            {
-                "name": "hiddenthorn stage3",
-                "inherit_codes": true,
-                "img": "/images/items/hiddenthorn.png",
-                "codes": "hiddenthorn_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadobuster",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadobuster stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadobuster.png",
-                "codes": "monadobuster, monadobuster_stage1"
-            },
-            {
-                "name": "monadobuster stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadobuster.png",
-                "codes": "monadobuster_stage2"
-            },
-            {
-                "name": "monadobuster stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadobuster.png",
-                "codes": "monadobuster_stage3"
-            }
-        ]
-    },
-    {
-        "name": "burninate",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "burninate stage1",
-                "inherit_codes": true,
-                "img": "/images/items/burninate.png",
-                "codes": "burninate, burninate_stage1"
-            },
-            {
-                "name": "burninate stage2",
-                "inherit_codes": true,
-                "img": "/images/items/burninate.png",
-                "codes": "burninate_stage2"
-            },
-            {
-                "name": "burninate stage3",
-                "inherit_codes": true,
-                "img": "/images/items/burninate.png",
-                "codes": "burninate_stage3"
-            }
-        ]
-    },
-    {
-        "name": "wilddown",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "wilddown stage1",
-                "inherit_codes": true,
-                "img": "/images/items/wilddown.png",
-                "codes": "wilddown, wilddown_stage1"
-            },
-            {
-                "name": "wilddown stage2",
-                "inherit_codes": true,
-                "img": "/images/items/wilddown.png",
-                "codes": "wilddown_stage2"
-            },
-            {
-                "name": "wilddown stage3",
-                "inherit_codes": true,
-                "img": "/images/items/wilddown.png",
-                "codes": "wilddown_stage3"
-            }
-        ]
-    },
-    {
-        "name": "sworddrive",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "sworddrive stage1",
-                "inherit_codes": true,
-                "img": "/images/items/sworddrive.png",
-                "codes": "sworddrive, sworddrive_stage1"
-            },
-            {
-                "name": "sworddrive stage2",
-                "inherit_codes": true,
-                "img": "/images/items/sworddrive.png",
-                "codes": "sworddrive_stage2"
-            },
-            {
-                "name": "sworddrive stage3",
-                "inherit_codes": true,
-                "img": "/images/items/sworddrive.png",
-                "codes": "sworddrive_stage3"
-            }
-        ]
-    },
-    {
-        "name": "spearbreak",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "spearbreak stage1",
-                "inherit_codes": true,
-                "img": "/images/items/spearbreak.png",
-                "codes": "spearbreak, spearbreak_stage1"
-            },
-            {
-                "name": "spearbreak stage2",
-                "inherit_codes": true,
-                "img": "/images/items/spearbreak.png",
-                "codes": "spearbreak_stage2"
-            },
-            {
-                "name": "spearbreak stage3",
-                "inherit_codes": true,
-                "img": "/images/items/spearbreak.png",
-                "codes": "spearbreak_stage3"
-            }
-        ]
-    },
-    {
-        "name": "spearblade",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "spearblade stage1",
-                "inherit_codes": true,
-                "img": "/images/items/spearblade.png",
-                "codes": "spearblade, spearblade_stage1"
-            },
-            {
-                "name": "spearblade stage2",
-                "inherit_codes": true,
-                "img": "/images/items/spearblade.png",
-                "codes": "spearblade_stage2"
-            },
-            {
-                "name": "spearblade stage3",
-                "inherit_codes": true,
-                "img": "/images/items/spearblade.png",
-                "codes": "spearblade_stage3"
-            }
-        ]
-    },
-    {
-        "name": "monadoeater",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "monadoeater stage1",
-                "inherit_codes": true,
-                "img": "/images/items/monadoeater.png",
-                "codes": "monadoeater, monadoeater_stage1"
-            },
-            {
-                "name": "monadoeater stage2",
-                "inherit_codes": true,
-                "img": "/images/items/monadoeater.png",
-                "codes": "monadoeater_stage2"
-            },
-            {
-                "name": "monadoeater stage3",
-                "inherit_codes": true,
-                "img": "/images/items/monadoeater.png",
-                "codes": "monadoeater_stage3"
-            }
-        ]
-    },
-    {
-        "name": "shadowstitch",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shadowstitch stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shadowstitch.png",
-                "codes": "shadowstitch, shadowstitch_stage1"
-            },
-            {
-                "name": "shadowstitch stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shadowstitch.png",
-                "codes": "shadowstitch_stage2"
-            },
-            {
-                "name": "shadowstitch stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shadowstitch.png",
-                "codes": "shadowstitch_stage3"
-            }
-        ]
-    },
-    {
-        "name": "roly-poly",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "roly-poly stage1",
-                "inherit_codes": true,
-                "img": "/images/items/roly-poly.png",
-                "codes": "roly-poly, roly-poly_stage1"
-            },
-            {
-                "name": "roly-poly stage2",
-                "inherit_codes": true,
-                "img": "/images/items/roly-poly.png",
-                "codes": "roly-poly_stage2"
-            },
-            {
-                "name": "roly-poly stage3",
-                "inherit_codes": true,
-                "img": "/images/items/roly-poly.png",
-                "codes": "roly-poly_stage3"
-            }
-        ]
-    },
-    {
-        "name": "guardshift(seven)",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "guardshift(seven) stage1",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(seven).png",
-                "codes": "guardshift(seven), guardshift(seven)_stage1"
-            },
-            {
-                "name": "guardshift(seven) stage2",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(seven).png",
-                "codes": "guardshift(seven)_stage2"
-            },
-            {
-                "name": "guardshift(seven) stage3",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(seven).png",
-                "codes": "guardshift(seven)_stage3"
-            }
-        ]
-    },
-    {
-        "name": "thunder",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "thunder stage1",
-                "inherit_codes": true,
-                "img": "/images/items/thunder.png",
-                "codes": "thunder, thunder_stage1"
-            },
-            {
-                "name": "thunder stage2",
-                "inherit_codes": true,
-                "img": "/images/items/thunder.png",
-                "codes": "thunder_stage2"
-            },
-            {
-                "name": "thunder stage3",
-                "inherit_codes": true,
-                "img": "/images/items/thunder.png",
-                "codes": "thunder_stage3"
-            }
-        ]
-    },
-    {
-        "name": "slitedge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "slitedge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/slitedge.png",
-                "codes": "slitedge, slitedge_stage1"
-            },
-            {
-                "name": "slitedge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/slitedge.png",
-                "codes": "slitedge_stage2"
-            },
-            {
-                "name": "slitedge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/slitedge.png",
-                "codes": "slitedge_stage3"
-            }
-        ]
-    },
-    {
-        "name": "shutdown",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shutdown stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shutdown.png",
-                "codes": "shutdown, shutdown_stage1"
-            },
-            {
-                "name": "shutdown stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shutdown.png",
-                "codes": "shutdown_stage2"
-            },
-            {
-                "name": "shutdown stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shutdown.png",
-                "codes": "shutdown_stage3"
-            }
-        ]
-    },
-    {
-        "name": "boneupper",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "boneupper stage1",
-                "inherit_codes": true,
-                "img": "/images/items/boneupper.png",
-                "codes": "boneupper, boneupper_stage1"
-            },
-            {
-                "name": "boneupper stage2",
-                "inherit_codes": true,
-                "img": "/images/items/boneupper.png",
-                "codes": "boneupper_stage2"
-            },
-            {
-                "name": "boneupper stage3",
-                "inherit_codes": true,
-                "img": "/images/items/boneupper.png",
-                "codes": "boneupper_stage3"
-            }
-        ]
-    },
-    {
-        "name": "herotime",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "herotime stage1",
-                "inherit_codes": true,
-                "img": "/images/items/herotime.png",
-                "codes": "herotime, herotime_stage1"
-            },
-            {
-                "name": "herotime stage2",
-                "inherit_codes": true,
-                "img": "/images/items/herotime.png",
-                "codes": "herotime_stage2"
-            },
-            {
-                "name": "herotime stage3",
-                "inherit_codes": true,
-                "img": "/images/items/herotime.png",
-                "codes": "herotime_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summonwind",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonwind stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonwind.png",
-                "codes": "summonwind, summonwind_stage1"
-            },
-            {
-                "name": "summonwind stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonwind.png",
-                "codes": "summonwind_stage2"
-            },
-            {
-                "name": "summonwind stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonwind.png",
-                "codes": "summonwind_stage3"
-            }
-        ]
-    },
-    {
-        "name": "engage",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "engage stage1",
-                "inherit_codes": true,
-                "img": "/images/items/engage.png",
-                "codes": "engage, engage_stage1"
-            },
-            {
-                "name": "engage stage2",
-                "inherit_codes": true,
-                "img": "/images/items/engage.png",
-                "codes": "engage_stage2"
-            },
-            {
-                "name": "engage stage3",
-                "inherit_codes": true,
-                "img": "/images/items/engage.png",
-                "codes": "engage_stage3"
-            }
-        ]
-    },
-    {
-        "name": "backslash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "backslash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/backslash.png",
-                "codes": "backslash, backslash_stage1"
-            },
-            {
-                "name": "backslash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/backslash.png",
-                "codes": "backslash_stage2"
-            },
-            {
-                "name": "backslash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/backslash.png",
-                "codes": "backslash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summoncopy",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summoncopy stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summoncopy.png",
-                "codes": "summoncopy, summoncopy_stage1"
-            },
-            {
-                "name": "summoncopy stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summoncopy.png",
-                "codes": "summoncopy_stage2"
-            },
-            {
-                "name": "summoncopy stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summoncopy.png",
-                "codes": "summoncopy_stage3"
-            }
-        ]
-    },
-    {
-        "name": "auraburst",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "auraburst stage1",
-                "inherit_codes": true,
-                "img": "/images/items/auraburst.png",
-                "codes": "auraburst, auraburst_stage1"
-            },
-            {
-                "name": "auraburst stage2",
-                "inherit_codes": true,
-                "img": "/images/items/auraburst.png",
-                "codes": "auraburst_stage2"
-            },
-            {
-                "name": "auraburst stage3",
-                "inherit_codes": true,
-                "img": "/images/items/auraburst.png",
-                "codes": "auraburst_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healbullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healbullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healbullet.png",
-                "codes": "healbullet, healbullet_stage1"
-            },
-            {
-                "name": "healbullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healbullet.png",
-                "codes": "healbullet_stage2"
-            },
-            {
-                "name": "healbullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healbullet.png",
-                "codes": "healbullet_stage3"
-            }
-        ]
-    },
-    {
-        "name": "powerdrain",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "powerdrain stage1",
-                "inherit_codes": true,
-                "img": "/images/items/powerdrain.png",
-                "codes": "powerdrain, powerdrain_stage1"
-            },
-            {
-                "name": "powerdrain stage2",
-                "inherit_codes": true,
-                "img": "/images/items/powerdrain.png",
-                "codes": "powerdrain_stage2"
-            },
-            {
-                "name": "powerdrain stage3",
-                "inherit_codes": true,
-                "img": "/images/items/powerdrain.png",
-                "codes": "powerdrain_stage3"
-            }
-        ]
-    },
-    {
-        "name": "lock-on",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "lock-on stage1",
-                "inherit_codes": true,
-                "img": "/images/items/lock-on.png",
-                "codes": "lock-on, lock-on_stage1"
-            },
-            {
-                "name": "lock-on stage2",
-                "inherit_codes": true,
-                "img": "/images/items/lock-on.png",
-                "codes": "lock-on_stage2"
-            },
-            {
-                "name": "lock-on stage3",
-                "inherit_codes": true,
-                "img": "/images/items/lock-on.png",
-                "codes": "lock-on_stage3"
-            }
-        ]
-    },
-    {
-        "name": "thunderbullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "thunderbullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/thunderbullet.png",
-                "codes": "thunderbullet, thunderbullet_stage1"
-            },
-            {
-                "name": "thunderbullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/thunderbullet.png",
-                "codes": "thunderbullet_stage2"
-            },
-            {
-                "name": "thunderbullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/thunderbullet.png",
-                "codes": "thunderbullet_stage3"
-            }
-        ]
-    },
-    {
-        "name": "area",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "area stage1",
-                "inherit_codes": true,
-                "img": "/images/items/area.png",
-                "codes": "area, area_stage1"
-            },
-            {
-                "name": "area stage2",
-                "inherit_codes": true,
-                "img": "/images/items/area.png",
-                "codes": "area_stage2"
-            },
-            {
-                "name": "area stage3",
-                "inherit_codes": true,
-                "img": "/images/items/area.png",
-                "codes": "area_stage3"
-            }
-        ]
-    },
-    {
-        "name": "lacerate",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "lacerate stage1",
-                "inherit_codes": true,
-                "img": "/images/items/lacerate.png",
-                "codes": "lacerate, lacerate_stage1"
-            },
-            {
-                "name": "lacerate stage2",
-                "inherit_codes": true,
-                "img": "/images/items/lacerate.png",
-                "codes": "lacerate_stage2"
-            },
-            {
-                "name": "lacerate stage3",
-                "inherit_codes": true,
-                "img": "/images/items/lacerate.png",
-                "codes": "lacerate_stage3"
-            }
-        ]
-    },
-    {
-        "name": "worldlyslash",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "worldlyslash stage1",
-                "inherit_codes": true,
-                "img": "/images/items/worldlyslash.png",
-                "codes": "worldlyslash, worldlyslash_stage1"
-            },
-            {
-                "name": "worldlyslash stage2",
-                "inherit_codes": true,
-                "img": "/images/items/worldlyslash.png",
-                "codes": "worldlyslash_stage2"
-            },
-            {
-                "name": "worldlyslash stage3",
-                "inherit_codes": true,
-                "img": "/images/items/worldlyslash.png",
-                "codes": "worldlyslash_stage3"
-            }
-        ]
-    },
-    {
-        "name": "hypnotise",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "hypnotise stage1",
-                "inherit_codes": true,
-                "img": "/images/items/hypnotise.png",
-                "codes": "hypnotise, hypnotise_stage1"
-            },
-            {
-                "name": "hypnotise stage2",
-                "inherit_codes": true,
-                "img": "/images/items/hypnotise.png",
-                "codes": "hypnotise_stage2"
-            },
-            {
-                "name": "hypnotise stage3",
-                "inherit_codes": true,
-                "img": "/images/items/hypnotise.png",
-                "codes": "hypnotise_stage3"
-            }
-        ]
-    },
-    {
-        "name": "magnumcharge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "magnumcharge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/magnumcharge.png",
-                "codes": "magnumcharge, magnumcharge_stage1"
-            },
-            {
-                "name": "magnumcharge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/magnumcharge.png",
-                "codes": "magnumcharge_stage2"
-            },
-            {
-                "name": "magnumcharge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/magnumcharge.png",
-                "codes": "magnumcharge_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiBehave"
     },
     {
         "name": "shieldbullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "type": "consumable",
+        "img": "images/items/SharlaShieldBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shieldbullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbullet.png",
-                "codes": "shieldbullet, shieldbullet_stage1"
-            },
-            {
-                "name": "shieldbullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbullet.png",
-                "codes": "shieldbullet_stage2"
-            },
-            {
-                "name": "shieldbullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shieldbullet.png",
-                "codes": "shieldbullet_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaShieldBullet"
     },
     {
-        "name": "tranquilliser",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "hiddenthorn",
+        "type": "consumable",
+        "img": "images/items/ShulkShakerEdge.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "tranquilliser stage1",
-                "inherit_codes": true,
-                "img": "/images/items/tranquilliser.png",
-                "codes": "tranquilliser, tranquilliser_stage1"
-            },
-            {
-                "name": "tranquilliser stage2",
-                "inherit_codes": true,
-                "img": "/images/items/tranquilliser.png",
-                "codes": "tranquilliser_stage2"
-            },
-            {
-                "name": "tranquilliser stage3",
-                "inherit_codes": true,
-                "img": "/images/items/tranquilliser.png",
-                "codes": "tranquilliser_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkShakerEdge"
     },
     {
-        "name": "streamedge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "powersmash",
+        "type": "consumable",
+        "img": "images/items/SevenDoubleBlade.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "streamedge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/streamedge.png",
-                "codes": "streamedge, streamedge_stage1"
-            },
-            {
-                "name": "streamedge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/streamedge.png",
-                "codes": "streamedge_stage2"
-            },
-            {
-                "name": "streamedge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/streamedge.png",
-                "codes": "streamedge_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenDoubleBlade"
     },
     {
-        "name": "shakeredge",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "driveboost",
+        "type": "consumable",
+        "img": "images/items/SharlaDriveBoost.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "shakeredge stage1",
-                "inherit_codes": true,
-                "img": "/images/items/shakeredge.png",
-                "codes": "shakeredge, shakeredge_stage1"
-            },
-            {
-                "name": "shakeredge stage2",
-                "inherit_codes": true,
-                "img": "/images/items/shakeredge.png",
-                "codes": "shakeredge_stage2"
-            },
-            {
-                "name": "shakeredge stage3",
-                "inherit_codes": true,
-                "img": "/images/items/shakeredge.png",
-                "codes": "shakeredge_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaDriveBoost"
     },
     {
-        "name": "aurabullet",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "peekaboo",
+        "type": "consumable",
+        "img": "images/items/RikiPeekaboo.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "aurabullet stage1",
-                "inherit_codes": true,
-                "img": "/images/items/aurabullet.png",
-                "codes": "aurabullet, aurabullet_stage1"
-            },
-            {
-                "name": "aurabullet stage2",
-                "inherit_codes": true,
-                "img": "/images/items/aurabullet.png",
-                "codes": "aurabullet_stage2"
-            },
-            {
-                "name": "aurabullet stage3",
-                "inherit_codes": true,
-                "img": "/images/items/aurabullet.png",
-                "codes": "aurabullet_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiPeekaboo"
     },
     {
-        "name": "happyhappy",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "monadoenchant",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoEnchant.png",
+        "initial_active_state": false,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "happyhappy stage1",
-                "inherit_codes": true,
-                "img": "/images/items/happyhappy.png",
-                "codes": "happyhappy, happyhappy_stage1"
-            },
-            {
-                "name": "happyhappy stage2",
-                "inherit_codes": true,
-                "img": "/images/items/happyhappy.png",
-                "codes": "happyhappy_stage2"
-            },
-            {
-                "name": "happyhappy stage3",
-                "inherit_codes": true,
-                "img": "/images/items/happyhappy.png",
-                "codes": "happyhappy_stage3"
-            }
-        ]
+        "codes": "ShulkMonadoEnchant"
     },
     {
-        "name": "playdead",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "peerless",
+        "type": "consumable",
+        "img": "images/items/DunbanPeerless.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "playdead stage1",
-                "inherit_codes": true,
-                "img": "/images/items/playdead.png",
-                "codes": "playdead, playdead_stage1"
-            },
-            {
-                "name": "playdead stage2",
-                "inherit_codes": true,
-                "img": "/images/items/playdead.png",
-                "codes": "playdead_stage2"
-            },
-            {
-                "name": "playdead stage3",
-                "inherit_codes": true,
-                "img": "/images/items/playdead.png",
-                "codes": "playdead_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanPeerless"
     },
     {
-        "name": "steelstrike",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "monadopurge",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoPurge.png",
+        "initial_active_state": false,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "steelstrike stage1",
-                "inherit_codes": true,
-                "img": "/images/items/steelstrike.png",
-                "codes": "steelstrike, steelstrike_stage1"
-            },
-            {
-                "name": "steelstrike stage2",
-                "inherit_codes": true,
-                "img": "/images/items/steelstrike.png",
-                "codes": "steelstrike_stage2"
-            },
-            {
-                "name": "steelstrike stage3",
-                "inherit_codes": true,
-                "img": "/images/items/steelstrike.png",
-                "codes": "steelstrike_stage3"
-            }
-        ]
+        "codes": "ShulkMonadoPurge"
     },
     {
-        "name": "heathaze",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "finalflicker",
+        "type": "consumable",
+        "img": "images/items/DunbanFinalFlicker.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "heathaze stage1",
-                "inherit_codes": true,
-                "img": "/images/items/heathaze.png",
-                "codes": "heathaze, heathaze_stage1"
-            },
-            {
-                "name": "heathaze stage2",
-                "inherit_codes": true,
-                "img": "/images/items/heathaze.png",
-                "codes": "heathaze_stage2"
-            },
-            {
-                "name": "heathaze stage3",
-                "inherit_codes": true,
-                "img": "/images/items/heathaze.png",
-                "codes": "heathaze_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanFinalFlicker"
     },
     {
-        "name": "airfang",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "monadoarmour",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoArmour.png",
+        "initial_active_state": false,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "airfang stage1",
-                "inherit_codes": true,
-                "img": "/images/items/airfang.png",
-                "codes": "airfang, airfang_stage1"
-            },
-            {
-                "name": "airfang stage2",
-                "inherit_codes": true,
-                "img": "/images/items/airfang.png",
-                "codes": "airfang_stage2"
-            },
-            {
-                "name": "airfang stage3",
-                "inherit_codes": true,
-                "img": "/images/items/airfang.png",
-                "codes": "airfang_stage3"
-            }
-        ]
+        "codes": "ShulkMonadoArmour"
     },
     {
-        "name": "berserker",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "galeslash",
+        "type": "consumable",
+        "img": "images/items/DunbanGaleSlash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "berserker stage1",
-                "inherit_codes": true,
-                "img": "/images/items/berserker.png",
-                "codes": "berserker, berserker_stage1"
-            },
-            {
-                "name": "berserker stage2",
-                "inherit_codes": true,
-                "img": "/images/items/berserker.png",
-                "codes": "berserker_stage2"
-            },
-            {
-                "name": "berserker stage3",
-                "inherit_codes": true,
-                "img": "/images/items/berserker.png",
-                "codes": "berserker_stage3"
-            }
-        ]
-    },
-    {
-        "name": "etherdrain",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "etherdrain stage1",
-                "inherit_codes": true,
-                "img": "/images/items/etherdrain.png",
-                "codes": "etherdrain, etherdrain_stage1"
-            },
-            {
-                "name": "etherdrain stage2",
-                "inherit_codes": true,
-                "img": "/images/items/etherdrain.png",
-                "codes": "etherdrain_stage2"
-            },
-            {
-                "name": "etherdrain stage3",
-                "inherit_codes": true,
-                "img": "/images/items/etherdrain.png",
-                "codes": "etherdrain_stage3"
-            }
-        ]
-    },
-    {
-        "name": "battleeye",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "battleeye stage1",
-                "inherit_codes": true,
-                "img": "/images/items/battleeye.png",
-                "codes": "battleeye, battleeye_stage1"
-            },
-            {
-                "name": "battleeye stage2",
-                "inherit_codes": true,
-                "img": "/images/items/battleeye.png",
-                "codes": "battleeye_stage2"
-            },
-            {
-                "name": "battleeye stage3",
-                "inherit_codes": true,
-                "img": "/images/items/battleeye.png",
-                "codes": "battleeye_stage3"
-            }
-        ]
-    },
-    {
-        "name": "guardshift(reyn)",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "guardshift(reyn) stage1",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(reyn).png",
-                "codes": "guardshift(reyn), guardshift(reyn)_stage1"
-            },
-            {
-                "name": "guardshift(reyn) stage2",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(reyn).png",
-                "codes": "guardshift(reyn)_stage2"
-            },
-            {
-                "name": "guardshift(reyn) stage3",
-                "inherit_codes": true,
-                "img": "/images/items/guardshift(reyn).png",
-                "codes": "guardshift(reyn)_stage3"
-            }
-        ]
-    },
-    {
-        "name": "healingenergy",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "healingenergy stage1",
-                "inherit_codes": true,
-                "img": "/images/items/healingenergy.png",
-                "codes": "healingenergy, healingenergy_stage1"
-            },
-            {
-                "name": "healingenergy stage2",
-                "inherit_codes": true,
-                "img": "/images/items/healingenergy.png",
-                "codes": "healingenergy_stage2"
-            },
-            {
-                "name": "healingenergy stage3",
-                "inherit_codes": true,
-                "img": "/images/items/healingenergy.png",
-                "codes": "healingenergy_stage3"
-            }
-        ]
-    },
-    {
-        "name": "bedtime",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "bedtime stage1",
-                "inherit_codes": true,
-                "img": "/images/items/bedtime.png",
-                "codes": "bedtime, bedtime_stage1"
-            },
-            {
-                "name": "bedtime stage2",
-                "inherit_codes": true,
-                "img": "/images/items/bedtime.png",
-                "codes": "bedtime_stage2"
-            },
-            {
-                "name": "bedtime stage3",
-                "inherit_codes": true,
-                "img": "/images/items/bedtime.png",
-                "codes": "bedtime_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanGaleSlash"
     },
     {
         "name": "summonice",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "type": "consumable",
+        "img": "images/items/MeliaSummonIce.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonice stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonice.png",
-                "codes": "summonice, summonice_stage1"
-            },
-            {
-                "name": "summonice stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonice.png",
-                "codes": "summonice_stage2"
-            },
-            {
-                "name": "summonice stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonice.png",
-                "codes": "summonice_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonIce"
     },
     {
-        "name": "headshaker",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "healcounter",
+        "type": "consumable",
+        "img": "images/items/SharlaHealCounter.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "headshaker stage1",
-                "inherit_codes": true,
-                "img": "/images/items/headshaker.png",
-                "codes": "headshaker, headshaker_stage1"
-            },
-            {
-                "name": "headshaker stage2",
-                "inherit_codes": true,
-                "img": "/images/items/headshaker.png",
-                "codes": "headshaker_stage2"
-            },
-            {
-                "name": "headshaker stage3",
-                "inherit_codes": true,
-                "img": "/images/items/headshaker.png",
-                "codes": "headshaker_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHealCounter"
     },
     {
-        "name": "hammerbeat",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "cureround",
+        "type": "consumable",
+        "img": "images/items/SharlaCureRound.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "hammerbeat stage1",
-                "inherit_codes": true,
-                "img": "/images/items/hammerbeat.png",
-                "codes": "hammerbeat, hammerbeat_stage1"
-            },
-            {
-                "name": "hammerbeat stage2",
-                "inherit_codes": true,
-                "img": "/images/items/hammerbeat.png",
-                "codes": "hammerbeat_stage2"
-            },
-            {
-                "name": "hammerbeat stage3",
-                "inherit_codes": true,
-                "img": "/images/items/hammerbeat.png",
-                "codes": "hammerbeat_stage3"
-            }
-        ]
-    },
-    {
-        "name": "magstorm",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "magstorm stage1",
-                "inherit_codes": true,
-                "img": "/images/items/magstorm.png",
-                "codes": "magstorm, magstorm_stage1"
-            },
-            {
-                "name": "magstorm stage2",
-                "inherit_codes": true,
-                "img": "/images/items/magstorm.png",
-                "codes": "magstorm_stage2"
-            },
-            {
-                "name": "magstorm stage3",
-                "inherit_codes": true,
-                "img": "/images/items/magstorm.png",
-                "codes": "magstorm_stage3"
-            }
-        ]
-    },
-    {
-        "name": "summonearth",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "summonearth stage1",
-                "inherit_codes": true,
-                "img": "/images/items/summonearth.png",
-                "codes": "summonearth, summonearth_stage1"
-            },
-            {
-                "name": "summonearth stage2",
-                "inherit_codes": true,
-                "img": "/images/items/summonearth.png",
-                "codes": "summonearth_stage2"
-            },
-            {
-                "name": "summonearth stage3",
-                "inherit_codes": true,
-                "img": "/images/items/summonearth.png",
-                "codes": "summonearth_stage3"
-            }
-        ]
-    },
-    {
-        "name": "electricgutbuster",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "electricgutbuster stage1",
-                "inherit_codes": true,
-                "img": "/images/items/electricgutbuster.png",
-                "codes": "electricgutbuster, electricgutbuster_stage1"
-            },
-            {
-                "name": "electricgutbuster stage2",
-                "inherit_codes": true,
-                "img": "/images/items/electricgutbuster.png",
-                "codes": "electricgutbuster_stage2"
-            },
-            {
-                "name": "electricgutbuster stage3",
-                "inherit_codes": true,
-                "img": "/images/items/electricgutbuster.png",
-                "codes": "electricgutbuster_stage3"
-            }
-        ]
-    },
-    {
-        "name": "powereffect",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "powereffect stage1",
-                "inherit_codes": true,
-                "img": "/images/items/powereffect.png",
-                "codes": "powereffect, powereffect_stage1"
-            },
-            {
-                "name": "powereffect stage2",
-                "inherit_codes": true,
-                "img": "/images/items/powereffect.png",
-                "codes": "powereffect_stage2"
-            },
-            {
-                "name": "powereffect stage3",
-                "inherit_codes": true,
-                "img": "/images/items/powereffect.png",
-                "codes": "powereffect_stage3"
-            }
-        ]
-    },
-    {
-        "name": "divesobat",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "divesobat stage1",
-                "inherit_codes": true,
-                "img": "/images/items/divesobat.png",
-                "codes": "divesobat, divesobat_stage1"
-            },
-            {
-                "name": "divesobat stage2",
-                "inherit_codes": true,
-                "img": "/images/items/divesobat.png",
-                "codes": "divesobat_stage2"
-            },
-            {
-                "name": "divesobat stage3",
-                "inherit_codes": true,
-                "img": "/images/items/divesobat.png",
-                "codes": "divesobat_stage3"
-            }
-        ]
-    },
-    {
-        "name": "starlightkick",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "starlightkick stage1",
-                "inherit_codes": true,
-                "img": "/images/items/starlightkick.png",
-                "codes": "starlightkick, starlightkick_stage1"
-            },
-            {
-                "name": "starlightkick stage2",
-                "inherit_codes": true,
-                "img": "/images/items/starlightkick.png",
-                "codes": "starlightkick_stage2"
-            },
-            {
-                "name": "starlightkick stage3",
-                "inherit_codes": true,
-                "img": "/images/items/starlightkick.png",
-                "codes": "starlightkick_stage3"
-            }
-        ]
-    },
-    {
-        "name": "rage",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "rage stage1",
-                "inherit_codes": true,
-                "img": "/images/items/rage.png",
-                "codes": "rage, rage_stage1"
-            },
-            {
-                "name": "rage stage2",
-                "inherit_codes": true,
-                "img": "/images/items/rage.png",
-                "codes": "rage_stage2"
-            },
-            {
-                "name": "rage stage3",
-                "inherit_codes": true,
-                "img": "/images/items/rage.png",
-                "codes": "rage_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaCureRound"
     },
     {
         "name": "covertstance",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "type": "consumable",
+        "img": "images/items/SharlaCovertStance.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "covertstance stage1",
-                "inherit_codes": true,
-                "img": "/images/items/covertstance.png",
-                "codes": "covertstance, covertstance_stage1"
-            },
-            {
-                "name": "covertstance stage2",
-                "inherit_codes": true,
-                "img": "/images/items/covertstance.png",
-                "codes": "covertstance_stage2"
-            },
-            {
-                "name": "covertstance stage3",
-                "inherit_codes": true,
-                "img": "/images/items/covertstance.png",
-                "codes": "covertstance_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaCovertStance"
     },
     {
-        "name": "update",
+        "name": "reflection",
+        "type": "consumable",
+        "img": "images/items/MeliaReflection.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaReflection"
+    },
+    {
+        "name": "zerogravity",
+        "type": "consumable",
+        "img": "images/items/SevenZeroGravity.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenZeroGravity"
+    },
+    {
+        "name": "summonearth",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonEarth.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonEarth"
+    },
+    {
+        "name": "biteybitey",
+        "type": "consumable",
+        "img": "images/items/RikiBiteyBitey.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiBiteyBitey"
+    },
+    {
+        "name": "guardshift(seven)",
+        "type": "consumable",
+        "img": "images/items/SevenGuardShift.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenGuardShift"
+    },
+    {
+        "name": "engage",
+        "type": "consumable",
+        "img": "images/items/ReynEngage.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynEngage"
+    },
+    {
+        "name": "starlightkick",
+        "type": "consumable",
+        "img": "images/items/MeliaStarlightKick.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaStarlightKick"
+    },
+    {
+        "name": "monadobuster",
         "type": "toggle",
-        "img": "images/items/update.png",
+        "img": "images/items/ShulkMonadoBuster.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "update"
+        "codes": "ShulkMonadoBuster"
+    },
+    {
+        "name": "lock-on",
+        "type": "consumable",
+        "img": "images/items/SevenLock-On.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenLock-On"
+    },
+    {
+        "name": "lariat",
+        "type": "consumable",
+        "img": "images/items/ReynLariat.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynLariat"
+    },
+    {
+        "name": "spiritbreath",
+        "type": "consumable",
+        "img": "images/items/DunbanSpiritBreath.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanSpiritBreath"
+    },
+    {
+        "name": "rikiisangry",
+        "type": "consumable",
+        "img": "images/items/RikiRikiisAngry.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiRikiisAngry"
+    },
+    {
+        "name": "sneaky",
+        "type": "consumable",
+        "img": "images/items/RikiSneaky.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiSneaky"
+    },
+    {
+        "name": "summonflare",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonFlare.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonFlare"
+    },
+    {
+        "name": "thunder",
+        "type": "consumable",
+        "img": "images/items/DunbanThunder.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanThunder"
+    },
+    {
+        "name": "tantrum",
+        "type": "consumable",
+        "img": "images/items/RikiTantrum.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiTantrum"
+    },
+    {
+        "name": "guardshift(reyn)",
+        "type": "consumable",
+        "img": "images/items/ReynGuardShift.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynGuardShift"
+    },
+    {
+        "name": "heatbullet",
+        "type": "consumable",
+        "img": "images/items/SharlaHeatBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHeatBullet"
+    },
+    {
+        "name": "lightheal",
+        "type": "consumable",
+        "img": "images/items/ShulkLightHeal.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkLightHeal"
+    },
+    {
+        "name": "playdead",
+        "type": "consumable",
+        "img": "images/items/RikiPlayDead.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiPlayDead"
+    },
+    {
+        "name": "lacerate",
+        "type": "consumable",
+        "img": "images/items/DunbanGaleSlash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanGaleSlash"
+    },
+    {
+        "name": "shadowstitch",
+        "type": "consumable",
+        "img": "images/items/MeliaShadowStitch.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaShadowStitch"
+    },
+    {
+        "name": "screwedge",
+        "type": "consumable",
+        "img": "images/items/SevenAirFang.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenAirFang"
+    },
+    {
+        "name": "herotime",
+        "type": "consumable",
+        "img": "images/items/RikiHeroTime.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiHeroTime"
+    },
+    {
+        "name": "hypnotise",
+        "type": "consumable",
+        "img": "images/items/MeliaHypnotise.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaHypnotise"
+    },
+    {
+        "name": "laststand",
+        "type": "consumable",
+        "img": "images/items/ReynLastStand.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynLastStand"
+    },
+    {
+        "name": "curebullet",
+        "type": "consumable",
+        "img": "images/items/SharlaCureBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaCureBullet"
+    },
+    {
+        "name": "summonaqua",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonAqua.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonAqua"
+    },
+    {
+        "name": "speedshift",
+        "type": "consumable",
+        "img": "images/items/SevenSpeedShift.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenSpeedShift"
+    },
+    {
+        "name": "shieldbash",
+        "type": "consumable",
+        "img": "images/items/ReynShieldBash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynShieldBash"
+    },
+    {
+        "name": "anchorchain",
+        "type": "consumable",
+        "img": "images/items/ReynAnchorChain.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynAnchorChain"
+    },
+    {
+        "name": "bedtime",
+        "type": "consumable",
+        "img": "images/items/RikiBedtime.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiBedtime"
+    },
+    {
+        "name": "healinggift",
+        "type": "consumable",
+        "img": "images/items/MeliaHealingGift.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaHealingGift"
+    },
+    {
+        "name": "spearblade",
+        "type": "consumable",
+        "img": "images/items/SevenSpearBlade.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenSpearBlade"
+    },
+    {
+        "name": "jawsofdeath",
+        "type": "consumable",
+        "img": "images/items/DunbanJawsofDeath.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanJawsofDeath"
+    },
+    {
+        "name": "blindingblossom",
+        "type": "consumable",
+        "img": "images/items/DunbanBlindingBlossom.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanBlindingBlossom"
+    },
+    {
+        "name": "finalcross",
+        "type": "consumable",
+        "img": "images/items/SevenFinalCross.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenFinalCross"
+    },
+    {
+        "name": "monadoeater",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoEater.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ShulkMonadoEater"
+    },
+    {
+        "name": "aurabullet",
+        "type": "consumable",
+        "img": "images/items/SharlaAuraBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaAuraBullet"
+    },
+    {
+        "name": "rage",
+        "type": "consumable",
+        "img": "images/items/ReynRage.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynRage"
+    },
+    {
+        "name": "shutdown",
+        "type": "consumable",
+        "img": "images/items/SevenShutdown.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenShutdown"
+    },
+    {
+        "name": "boneupper",
+        "type": "consumable",
+        "img": "images/items/ReynBoneUpper.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynBoneUpper"
+    },
+    {
+        "name": "healingenergy",
+        "type": "consumable",
+        "img": "images/items/SevenHealingEnergy.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenHealingEnergy"
+    },
+    {
+        "name": "hammerbeat",
+        "type": "consumable",
+        "img": "images/items/ReynHammerBeat.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynHammerBeat"
+    },
+    {
+        "name": "streamedge",
+        "type": "consumable",
+        "img": "images/items/ShulkStreamEdge.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkStreamEdge"
+    },
+    {
+        "name": "sworddrive",
+        "type": "consumable",
+        "img": "images/items/ReynSwordDrive.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynSwordDrive"
+    },
+    {
+        "name": "backslash",
+        "type": "consumable",
+        "img": "images/items/ShulkBackSlash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkBackSlash"
+    },
+    {
+        "name": "thunderbullet",
+        "type": "consumable",
+        "img": "images/items/SharlaThunderBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaThunderBullet"
+    },
+    {
+        "name": "magstorm",
+        "type": "consumable",
+        "img": "images/items/SevenMagStorm.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenMagStorm"
+    },
+    {
+        "name": "wilddown",
+        "type": "consumable",
+        "img": "images/items/ReynWildDown.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynWildDown"
+    },
+    {
+        "name": "doubleblade",
+        "type": "consumable",
+        "img": "images/items/SevenDoubleBlade.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenDoubleBlade"
+    },
+    {
+        "name": "worldlyslash",
+        "type": "consumable",
+        "img": "images/items/DunbanWorldlySlash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanWorldlySlash"
+    },
+    {
+        "name": "happyhappy",
+        "type": "consumable",
+        "img": "images/items/RikiHappyHappy.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiHappyHappy"
+    },
+    {
+        "name": "lurgy",
+        "type": "consumable",
+        "img": "images/items/RikiLurgy.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiLurgy"
+    },
+    {
+        "name": "shakeredge",
+        "type": "consumable",
+        "img": "images/items/ShulkShakerEdge.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkShakerEdge"
+    },
+    {
+        "name": "shadoweye",
+        "type": "consumable",
+        "img": "images/items/ShulkShadowEye.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkShadowEye"
+    },
+    {
+        "name": "headshaker",
+        "type": "consumable",
+        "img": "images/items/SharlaHeadShaker.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHeadShaker"
+    },
+    {
+        "name": "summoncopy",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonCopy.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonCopy"
+    },
+    {
+        "name": "mindblast",
+        "type": "consumable",
+        "img": "images/items/MeliaMindBlast.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaMindBlast"
+    },
+    {
+        "name": "doublewind",
+        "type": "consumable",
+        "img": "images/items/SevenDoubleWind.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenDoubleWind"
+    },
+    {
+        "name": "saysorry",
+        "type": "consumable",
+        "img": "images/items/RikiSaySorry.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiSaySorry"
+    },
+    {
+        "name": "heathaze",
+        "type": "consumable",
+        "img": "images/items/DunbanHeatHaze.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanHeatHaze"
+    },
+    {
+        "name": "sereneheart",
+        "type": "consumable",
+        "img": "images/items/DunbanSereneHeart.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanSereneHeart"
+    },
+    {
+        "name": "metalblast",
+        "type": "consumable",
+        "img": "images/items/SharlaMetalBlast.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaMetalBlast"
+    },
+    {
+        "name": "monadoshield",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoShield.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ShulkMonadoShield"
+    },
+    {
+        "name": "burstend",
+        "type": "consumable",
+        "img": "images/items/MeliaBurstEnd.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaBurstEnd"
+    },
+    {
+        "name": "battlesoul",
+        "type": "consumable",
+        "img": "images/items/ShulkBattleSoul.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkBattleSoul"
+    },
+    {
+        "name": "electricgutbuster",
+        "type": "consumable",
+        "img": "images/items/DunbanElectricGutbuster.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanElectricGutbuster"
+    },
+    {
+        "name": "monadospeed",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoSpeed.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ShulkMonadoSpeed"
+    },
+    {
+        "name": "powereffect",
+        "type": "consumable",
+        "img": "images/items/MeliaPowerEffect.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaPowerEffect"
+    },
+    {
+        "name": "warswing",
+        "type": "consumable",
+        "img": "images/items/ReynWarSwing.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynWarSwing"
+    },
+    {
+        "name": "auraburst",
+        "type": "consumable",
+        "img": "images/items/ReynAuraBurst.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynAuraBurst"
+    },
+    {
+        "name": "soaringtempest",
+        "type": "consumable",
+        "img": "images/items/DunbanSoaringTempest.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanSoaringTempest"
+    },
+    {
+        "name": "slitedge",
+        "type": "consumable",
+        "img": "images/items/ShulkSlitEdge.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkSlitEdge"
+    },
+    {
+        "name": "burninate",
+        "type": "consumable",
+        "img": "images/items/RikiBurninate.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiBurninate"
+    },
+    {
+        "name": "berserker",
+        "type": "consumable",
+        "img": "images/items/ReynBerserker.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynBerserker"
+    },
+    {
+        "name": "headshot",
+        "type": "consumable",
+        "img": "images/items/SharlaHeadShot.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHeadShot"
+    },
+    {
+        "name": "airfang",
+        "type": "consumable",
+        "img": "images/items/SevenAirFang.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenAirFang"
+    },
+    {
+        "name": "magnumcharge",
+        "type": "consumable",
+        "img": "images/items/ReynMagnumCharge.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynMagnumCharge"
+    },
+    {
+        "name": "powerdrain",
+        "type": "consumable",
+        "img": "images/items/SevenPowerDrain.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenPowerDrain"
+    },
+    {
+        "name": "monadocyclone",
+        "type": "toggle",
+        "img": "images/items/ShulkMonadoCyclone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ShulkMonadoCyclone"
+    },
+    {
+        "name": "area",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 24,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "AreaKey"
+    },
+    {
+        "name": "summonwind",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonWind.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonWind"
+    },
+    {
+        "name": "healbullet",
+        "type": "consumable",
+        "img": "images/items/SharlaHealBullet.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHealBullet"
+    },
+    {
+        "name": "youcandoit",
+        "type": "consumable",
+        "img": "images/items/RikiYouCanDoIt.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiYouCanDoIt"
+    },
+    {
+        "name": "spearbreak",
+        "type": "consumable",
+        "img": "images/items/MeliaSpearBreak.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSpearBreak"
+    },
+    {
+        "name": "airslash",
+        "type": "consumable",
+        "img": "images/items/ShulkAirSlash.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ShulkAirSlash"
+    },
+    {
+        "name": "freezinate",
+        "type": "consumable",
+        "img": "images/items/RikiFreezinate.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiFreezinate"
+    },
+    {
+        "name": "battleeye",
+        "type": "consumable",
+        "img": "images/items/DunbanBattleEye.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanBattleEye"
+    },
+    {
+        "name": "summonbolt",
+        "type": "consumable",
+        "img": "images/items/MeliaSummonBolt.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "MeliaSummonBolt"
+    },
+    {
+        "name": "tranquilliser",
+        "type": "consumable",
+        "img": "images/items/SharlaTranquilliser.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaTranquilliser"
+    },
+    {
+        "name": "crossimpact",
+        "type": "consumable",
+        "img": "images/items/SevenCrossImpact.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenCrossImpact"
+    },
+    {
+        "name": "etherdrain",
+        "type": "consumable",
+        "img": "images/items/SevenEtherDrain.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenEtherDrain"
+    },
+    {
+        "name": "roly-poly",
+        "type": "consumable",
+        "img": "images/items/RikiRoly-Poly.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "RikiRoly-Poly"
+    },
+    {
+        "name": "divesobat",
+        "type": "consumable",
+        "img": "images/items/ReynDiveSobat.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "ReynDiveSobat"
+    },
+    {
+        "name": "tempestkick",
+        "type": "consumable",
+        "img": "images/items/DunbanTempestKick.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanTempestKick"
+    },
+    {
+        "name": "secondgear",
+        "type": "consumable",
+        "img": "images/items/SevenSecondGear.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SevenSecondGear"
+    },
+    {
+        "name": "healround",
+        "type": "consumable",
+        "img": "images/items/SharlaHealRound.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHealRound"
+    },
+    {
+        "name": "healblast",
+        "type": "consumable",
+        "img": "images/items/SharlaHealBlast.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "SharlaHealBlast"
+    },
+    {
+        "name": "demonslayer",
+        "type": "consumable",
+        "img": "images/items/DunbanDemonSlayer.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 1,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "DunbanDemonSlayer"
+    },
+    {
+        "name": "Shulk",
+        "type": "static",
+        "img": "images/items/Shulk.png",
+        "codes": "ShulkIcon"
+    },
+    {
+        "name": "Reyn",
+        "type": "static",
+        "img": "images/items/Reyn.png",
+        "codes": "ReynIcon"
+    },
+    {
+        "name": "Sharla",
+        "type": "static",
+        "img": "images/items/Sharla.png",
+        "codes": "SharlaIcon"
+    },
+    {
+        "name": "Dunban",
+        "type": "static",
+        "img": "images/items/Dunban.png",
+        "codes": "DunbanIcon"
+    },
+    {
+        "name": "Riki",
+        "type": "static",
+        "img": "images/items/Riki.png",
+        "codes": "RikiIcon"
+    },
+    {
+        "name": "Melia",
+        "type": "static",
+        "img": "images/items/Melia.png",
+        "codes": "MeliaIcon"
+    },
+    {
+        "name": "Seven",
+        "type": "static",
+        "img": "images/items/Seven.png",
+        "codes": "SevenIcon"
     }
 ]
