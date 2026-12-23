@@ -1,0 +1,444 @@
+{
+    "tabbed_maps_horizontal": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "agniratha",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "agniratha"
+                    ]
+                }
+            },
+            {
+                "title": "alcamoth",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "alcamoth"
+                    ]
+                }
+            },
+            {
+                "title": "bionisinterior1",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisinterior1"
+                    ]
+                }
+            },
+            {
+                "title": "bionisinterior2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisinterior2"
+                    ]
+                }
+            },
+            {
+                "title": "bionisleg",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisleg"
+                    ]
+                }
+            },
+            {
+                "title": "centralfactory",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "centralfactory"
+                    ]
+                }
+            },
+            {
+                "title": "colony6",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "colony6"
+                    ]
+                }
+            },
+            {
+                "title": "colony9",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "colony9"
+                    ]
+                }
+            },
+            {
+                "title": "erythsea",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "erythsea"
+                    ]
+                }
+            },
+            {
+                "title": "ethermine",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ethermine"
+                    ]
+                }
+            },
+            {
+                "title": "fallenarm",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "fallenarm"
+                    ]
+                }
+            },
+            {
+                "title": "frontiervillage",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "frontiervillage"
+                    ]
+                }
+            },
+            {
+                "title": "galahadfortress",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "galahadfortress"
+                    ]
+                }
+            },
+            {
+                "title": "highentiatomb",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "highentiatomb"
+                    ]
+                }
+            },
+            {
+                "title": "maknaforest",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "maknaforest"
+                    ]
+                }
+            },
+            {
+                "title": "mechonisfield",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "mechonisfield"
+                    ]
+                }
+            },
+            {
+                "title": "memoryspace",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "memoryspace"
+                    ]
+                }
+            },
+            {
+                "title": "overview",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "overview"
+                    ]
+                }
+            },
+            {
+                "title": "prisonisland1",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "prisonisland1"
+                    ]
+                }
+            },
+            {
+                "title": "prisonisland2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "prisonisland2"
+                    ]
+                }
+            },
+            {
+                "title": "satorlmarsh",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "satorlmarsh"
+                    ]
+                }
+            },
+            {
+                "title": "swordvalley",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "swordvalley"
+                    ]
+                }
+            },
+            {
+                "title": "tephracave",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "tephracave"
+                    ]
+                }
+            },
+            {
+                "title": "valakmountain",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "valakmountain"
+                    ]
+                }
+            }
+        ]
+    },
+    "tabbed_maps_vertical": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "agniratha",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "agniratha"
+                    ]
+                }
+            },
+            {
+                "title": "alcamoth",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "alcamoth"
+                    ]
+                }
+            },
+            {
+                "title": "bionisinterior1",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisinterior1"
+                    ]
+                }
+            },
+            {
+                "title": "bionisinterior2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisinterior2"
+                    ]
+                }
+            },
+            {
+                "title": "bionisleg",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "bionisleg"
+                    ]
+                }
+            },
+            {
+                "title": "centralfactory",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "centralfactory"
+                    ]
+                }
+            },
+            {
+                "title": "colony6",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "colony6"
+                    ]
+                }
+            },
+            {
+                "title": "colony9",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "colony9"
+                    ]
+                }
+            },
+            {
+                "title": "erythsea",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "erythsea"
+                    ]
+                }
+            },
+            {
+                "title": "ethermine",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ethermine"
+                    ]
+                }
+            },
+            {
+                "title": "fallenarm",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "fallenarm"
+                    ]
+                }
+            },
+            {
+                "title": "frontiervillage",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "frontiervillage"
+                    ]
+                }
+            },
+            {
+                "title": "galahadfortress",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "galahadfortress"
+                    ]
+                }
+            },
+            {
+                "title": "highentiatomb",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "highentiatomb"
+                    ]
+                }
+            },
+            {
+                "title": "maknaforest",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "maknaforest"
+                    ]
+                }
+            },
+            {
+                "title": "mechonisfield",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "mechonisfield"
+                    ]
+                }
+            },
+            {
+                "title": "memoryspace",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "memoryspace"
+                    ]
+                }
+            },
+            {
+                "title": "overview",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "overview"
+                    ]
+                }
+            },
+            {
+                "title": "prisonisland1",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "prisonisland1"
+                    ]
+                }
+            },
+            {
+                "title": "prisonisland2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "prisonisland2"
+                    ]
+                }
+            },
+            {
+                "title": "satorlmarsh",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "satorlmarsh"
+                    ]
+                }
+            },
+            {
+                "title": "swordvalley",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "swordvalley"
+                    ]
+                }
+            },
+            {
+                "title": "tephracave",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "tephracave"
+                    ]
+                }
+            },
+            {
+                "title": "valakmountain",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "valakmountain"
+                    ]
+                }
+            }
+        ]
+    }
+}

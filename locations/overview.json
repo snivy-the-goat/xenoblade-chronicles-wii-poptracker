@@ -1,6 +1,6 @@
 [
     {
-        "name": "Overworld",
+        "name": "overview",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
@@ -18,86 +18,79 @@
                 ],
                 "sections": [
                     {
-                        "name": "FT - Factory Transporter",
-                        "ref": "agniratha/gf/landmarks/FT/Factory Transporter"
+                        "name": "Factory Transporter - Landmark",
+                        "ref": "agniratha/gf/Factory Transporter/Landmark"
                     },
                     {
-                        "name": "CT - Central Tower",
-                        "ref": "agniratha/gf/landmarks/CT/Central Tower"
+                        "name": "Central Tower - Landmark",
+                        "ref": "agniratha/gf/Central Tower/Landmark"
                     },
                     {
-                        "name": "VA - Vagabond Allocer",
-                        "ref": "agniratha/1f/uniquemonsters/VA/Vagabond Allocer"
+                        "name": "Vagabond Allocer - Unique Monster",
+                        "ref": "agniratha/1f/Vagabond Allocer/Unique Monster"
                     },
                     {
-                        "name": "WO - Wrathful Orobas",
-                        "ref": "agniratha/1f/uniquemonsters/WO/Wrathful Orobas"
+                        "name": "Wrathful Orobas - Unique Monster",
+                        "ref": "agniratha/1f/Wrathful Orobas/Unique Monster"
                     },
                     {
-                        "name": "1CP - 1st Control Platform",
-                        "ref": "agniratha/2f/landmarks/1CP/1st Control Platform"
+                        "name": "1st Control Platform - Landmark",
+                        "ref": "agniratha/2f/1st Control Platform/Landmark"
                     },
                     {
-                        "name": "4CP - 4th Control Platform",
-                        "ref": "agniratha/2f/landmarks/4CP/4th Control Platform"
+                        "name": "4th Control Platform - Landmark",
+                        "ref": "agniratha/2f/4th Control Platform/Landmark"
                     },
                     {
-                        "name": "MS - Meyneth Statue",
-                        "ref": "agniratha/2f/landmarks/MS/Meyneth Statue"
+                        "name": "Meyneth Statue - Landmark",
+                        "ref": "agniratha/2f/Meyneth Statue/Landmark"
                     },
                     {
-                        "name": "ET - Experienced Tristan",
-                        "ref": "agniratha/2f/uniquemonsters/ET/Experienced Tristan"
+                        "name": "Experienced Tristan - Unique Monster",
+                        "ref": "agniratha/2f/Experienced Tristan/Unique Monster"
                     },
                     {
-                        "name": "WG - Wise Gremory",
-                        "ref": "agniratha/2f/uniquemonsters/WG/Wise Gremory"
+                        "name": "Wise Gremory - Unique Monster",
+                        "ref": "agniratha/2f/Wise Gremory/Unique Monster"
                     },
                     {
-                        "name": "MV - Meditative Varla",
-                        "ref": "agniratha/2f/uniquemonsters/MV/Meditative Varla"
+                        "name": "Meditative Varla - Unique Monster",
+                        "ref": "agniratha/2f/Meditative Varla/Unique Monster"
                     },
                     {
-                        "name": "DB - Destructive Bors",
-                        "ref": "agniratha/2f/uniquemonsters/DB/Destructive Bors"
+                        "name": "Destructive Bors - Unique Monster",
+                        "ref": "agniratha/2f/Destructive Bors/Unique Monster"
                     },
                     {
-                        "name": "2CP - 2nd Control Platform",
-                        "ref": "agniratha/3f/landmarks/2CP/2nd Control Platform"
+                        "name": "2nd Control Platform - Landmark",
+                        "ref": "agniratha/3f/2nd Control Platform/Landmark"
                     },
                     {
-                        "name": "3CP - 3rd Control Platform",
-                        "ref": "agniratha/3f/landmarks/3CP/3rd Control Platform"
+                        "name": "3rd Control Platform - Landmark",
+                        "ref": "agniratha/3f/3rd Control Platform/Landmark"
                     },
                     {
-                        "name": "ST - Shrine Transporter",
-                        "ref": "agniratha/3f/landmarks/ST/Shrine Transporter"
+                        "name": "Shrine Transporter - Landmark",
+                        "ref": "agniratha/3f/Shrine Transporter/Landmark"
                     },
                     {
-                        "name": "MS - Meyneth Shrine",
-                        "ref": "agniratha/3f/landmarks/MS/Meyneth Shrine"
+                        "name": "Meyneth Shrine - Landmark",
+                        "ref": "agniratha/3f/Meyneth Shrine/Landmark"
                     },
                     {
-                        "name": "SSC - Seven Sage Cloister",
-                        "ref": "agniratha/3f/landmarks/SSC/Seven Sage Cloister"
+                        "name": "Seven Sage Cloister - Landmark",
+                        "ref": "agniratha/3f/Seven Sage Cloister/Landmark"
                     },
                     {
-                        "name": "SA - Soothed Aglovale",
-                        "ref": "agniratha/3f/uniquemonsters/SA/Soothed Aglovale"
+                        "name": "Soothed Aglovale - Unique Monster",
+                        "ref": "agniratha/3f/Soothed Aglovale/Unique Monster"
                     },
                     {
-                        "name": "SF - Sentimental Flamral",
-                        "ref": "agniratha/3f/uniquemonsters/SF/Sentimental Flamral"
+                        "name": "Sentimental Flamral - Unique Monster",
+                        "ref": "agniratha/3f/Sentimental Flamral/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2448,
-                        "y": 1596,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "alcamoth",
@@ -109,42 +102,35 @@
                 ],
                 "sections": [
                     {
-                        "name": "MEA - Main Entrance (Alcamoth)",
-                        "ref": "alcamoth/gf/landmarks/MEA/Main Entrance (Alcamoth)"
+                        "name": "Main Entrance (Alcamoth) - Landmark",
+                        "ref": "alcamoth/gf/Main Entrance (Alcamoth)/Landmark"
                     },
                     {
-                        "name": "FOH - Fountain of Hope",
-                        "ref": "alcamoth/gf/landmarks/FOH/Fountain of Hope"
+                        "name": "Fountain of Hope - Landmark",
+                        "ref": "alcamoth/gf/Fountain of Hope/Landmark"
                     },
                     {
-                        "name": "FOE - Fountain of Eternity",
-                        "ref": "alcamoth/gf/landmarks/FOE/Fountain of Eternity"
+                        "name": "Fountain of Eternity - Landmark",
+                        "ref": "alcamoth/gf/Fountain of Eternity/Landmark"
                     },
                     {
-                        "name": "IP - Imperial Palace",
-                        "ref": "alcamoth/1f/landmarks/IP/Imperial Palace"
+                        "name": "Imperial Palace - Landmark",
+                        "ref": "alcamoth/1f/Imperial Palace/Landmark"
                     },
                     {
-                        "name": "AH - Ascension Hall",
-                        "ref": "alcamoth/1f/landmarks/AH/Ascension Hall"
+                        "name": "Ascension Hall - Landmark",
+                        "ref": "alcamoth/1f/Ascension Hall/Landmark"
                     },
                     {
-                        "name": "WP - Whitewing Palace",
-                        "ref": "alcamoth/2f/landmarks/WP/Whitewing Palace"
+                        "name": "Whitewing Palace - Landmark",
+                        "ref": "alcamoth/2f/Whitewing Palace/Landmark"
                     },
                     {
-                        "name": "IV - Imperial Villa",
-                        "ref": "alcamoth/2f/landmarks/IV/Imperial Villa"
+                        "name": "Imperial Villa - Landmark",
+                        "ref": "alcamoth/2f/Imperial Villa/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2335,
-                        "y": 569,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "bionisinterior1",
@@ -156,22 +142,15 @@
                 ],
                 "sections": [
                     {
-                        "name": "TT - Terminal Trachea",
-                        "ref": "bionisinterior1/ll/landmarks/TT/Terminal Trachea"
+                        "name": "Terminal Trachea - Landmark",
+                        "ref": "bionisinterior1/ll/Terminal Trachea/Landmark"
                     },
                     {
-                        "name": "UT - Upper Trachea",
-                        "ref": "bionisinterior1/ul/landmarks/UT/Upper Trachea"
+                        "name": "Upper Trachea - Landmark",
+                        "ref": "bionisinterior1/ul/Upper Trachea/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 285,
-                        "y": 1800,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "bionisinterior2",
@@ -183,66 +162,59 @@
                 ],
                 "sections": [
                     {
-                        "name": "ILS - Interior Landing Site",
-                        "ref": "bionisinterior2/ll/landmarks/ILS/Interior Landing Site"
+                        "name": "Interior Landing Site - Landmark",
+                        "ref": "bionisinterior2/ll/Interior Landing Site/Landmark"
                     },
                     {
-                        "name": "SNT - Spinal Nerve Tower",
-                        "ref": "bionisinterior2/ll/landmarks/SNT/Spinal Nerve Tower"
+                        "name": "Spinal Nerve Tower - Landmark",
+                        "ref": "bionisinterior2/ll/Spinal Nerve Tower/Landmark"
                     },
                     {
-                        "name": "PST - Pars Sympathica Tower",
-                        "ref": "bionisinterior2/ll/landmarks/PST/Pars Sympathica Tower"
+                        "name": "Pars Sympathica Tower - Landmark",
+                        "ref": "bionisinterior2/ll/Pars Sympathica Tower/Landmark"
                     },
                     {
-                        "name": "TNT - Terminal Nerve Tower",
-                        "ref": "bionisinterior2/ll/landmarks/TNT/Terminal Nerve Tower"
+                        "name": "Terminal Nerve Tower - Landmark",
+                        "ref": "bionisinterior2/ll/Terminal Nerve Tower/Landmark"
                     },
                     {
-                        "name": "CA - Clandestine Apety",
-                        "ref": "bionisinterior2/ll/uniquemonsters/CA/Clandestine Apety"
+                        "name": "Clandestine Apety - Unique Monster",
+                        "ref": "bionisinterior2/ll/Clandestine Apety/Unique Monster"
                     },
                     {
-                        "name": "AI - Active Impulso",
-                        "ref": "bionisinterior2/ll/uniquemonsters/AI/Active Impulso"
+                        "name": "Active Impulso - Unique Monster",
+                        "ref": "bionisinterior2/ll/Active Impulso/Unique Monster"
                     },
                     {
-                        "name": "VA - Vivid Anstan",
-                        "ref": "bionisinterior2/ll/uniquemonsters/VA/Vivid Anstan"
+                        "name": "Vivid Anstan - Unique Monster",
+                        "ref": "bionisinterior2/ll/Vivid Anstan/Unique Monster"
                     },
                     {
-                        "name": "MK - Mystical Klesida",
-                        "ref": "bionisinterior2/ll/uniquemonsters/MK/Mystical Klesida"
+                        "name": "Mystical Klesida - Unique Monster",
+                        "ref": "bionisinterior2/ll/Mystical Klesida/Unique Monster"
                     },
                     {
-                        "name": "VG - Victorious Gross",
-                        "ref": "bionisinterior2/ll/uniquemonsters/VG/Victorious Gross"
+                        "name": "Victorious Gross - Unique Monster",
+                        "ref": "bionisinterior2/ll/Victorious Gross/Unique Monster"
                     },
                     {
-                        "name": "OR - Officer Robusto",
-                        "ref": "bionisinterior2/ll/uniquemonsters/OR/Officer Robusto"
+                        "name": "Officer Robusto - Unique Monster",
+                        "ref": "bionisinterior2/ll/Officer Robusto/Unique Monster"
                     },
                     {
-                        "name": "GM - Ghostly Mahatos",
-                        "ref": "bionisinterior2/ll/uniquemonsters/GM/Ghostly Mahatos"
+                        "name": "Ghostly Mahatos - Unique Monster",
+                        "ref": "bionisinterior2/ll/Ghostly Mahatos/Unique Monster"
                     },
                     {
-                        "name": "DKB - Dark King Barbarus",
-                        "ref": "bionisinterior2/ll/uniquemonsters/DKB/Dark King Barbarus"
+                        "name": "Dark King Barbarus - Unique Monster",
+                        "ref": "bionisinterior2/ll/Dark King Barbarus/Unique Monster"
                     },
                     {
-                        "name": "HE - Heart Entrance",
-                        "ref": "bionisinterior2/ullandmarks/HE/Heart Entrance"
+                        "name": "Heart Entrance - Landmark",
+                        "ref": "bionisinterior2/ul/Heart Entrance/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 1532,
-                        "y": 732,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "bionisleg",
@@ -254,114 +226,107 @@
                 ],
                 "sections": [
                     {
-                        "name": "RCP - Ragrinar Canyon Path",
-                        "ref": "bionisleg/ll/landmarks/RCP/Ragrinar Canyon Path"
+                        "name": "Ragrinar Canyon Path - Landmark",
+                        "ref": "bionisleg/ll/Ragrinar Canyon Path/Landmark"
                     },
                     {
-                        "name": "JRRA - Jabos Rock Rest Area",
-                        "ref": "bionisleg/ll/landmarks/JRRA/Jabos Rock Rest Area"
+                        "name": "Jabos Rock Rest Area - Landmark",
+                        "ref": "bionisleg/ll/Jabos Rock Rest Area/Landmark"
                     },
                     {
-                        "name": "KG - Kamos Guidepost",
-                        "ref": "bionisleg/ll/landmarks/KG/Kamos Guidepost"
+                        "name": "Kamos Guidepost - Landmark",
+                        "ref": "bionisleg/ll/Kamos Guidepost/Landmark"
                     },
                     {
-                        "name": "RC - Refugee Camp",
-                        "ref": "bionisleg/ll/landmarks/RC/Refugee Camp"
+                        "name": "Refugee Camp - Landmark",
+                        "ref": "bionisleg/ll/Refugee Camp/Landmark"
                     },
                     {
-                        "name": "RBS - Raguel Bridge South",
-                        "ref": "bionisleg/ll/landmarks/RBS/Raguel Bridge South"
+                        "name": "Raguel Bridge South - Landmark",
+                        "ref": "bionisleg/ll/Raguel Bridge South/Landmark"
                     },
                     {
-                        "name": "RBN - Raguel Bridge North",
-                        "ref": "bionisleg/ll/landmarks/RBN/Raguel Bridge North"
+                        "name": "Raguel Bridge North - Landmark",
+                        "ref": "bionisleg/ll/Raguel Bridge North/Landmark"
                     },
                     {
-                        "name": "NV - Napping Volfen",
-                        "ref": "bionisleg/ll/uniquemonsters/NV/Napping Volfen"
+                        "name": "Napping Volfen - Unique Monster",
+                        "ref": "bionisleg/ll/Napping Volfen/Unique Monster"
                     },
                     {
-                        "name": "VA - Vagrant Alfead",
-                        "ref": "bionisleg/ll/uniquemonsters/VA/Vagrant Alfead"
+                        "name": "Vagrant Alfead - Unique Monster",
+                        "ref": "bionisleg/ll/Vagrant Alfead/Unique Monster"
                     },
                     {
-                        "name": "VA - Violent Andante",
-                        "ref": "bionisleg/ll/uniquemonsters/VA/Violent Andante"
+                        "name": "Armoured Rockwell - Unique Monster",
+                        "ref": "bionisleg/ll/Armoured Rockwell/Unique Monster"
                     },
                     {
-                        "name": "AR - Armoured Rockwell",
-                        "ref": "bionisleg/ll/uniquemonsters/AR/Armoured Rockwell"
+                        "name": "Violent Andante - Unique Monster",
+                        "ref": "bionisleg/ll/Violent Andante/Unique Monster"
                     },
                     {
-                        "name": "WE - White Eduardo",
-                        "ref": "bionisleg/ll/uniquemonsters/WE/White Eduardo"
+                        "name": "White Eduardo - Unique Monster",
+                        "ref": "bionisleg/ll/White Eduardo/Unique Monster"
                     },
                     {
-                        "name": "CB - Clifftop Bayern",
-                        "ref": "bionisleg/ll/uniquemonsters/CB/Clifftop Bayern"
+                        "name": "Clifftop Bayern - Unique Monster",
+                        "ref": "bionisleg/ll/Clifftop Bayern/Unique Monster"
                     },
                     {
-                        "name": "MB - Mysterious Barnaby",
-                        "ref": "bionisleg/ll/uniquemonsters/MB/Mysterious Barnaby"
+                        "name": "Mysterious Barnaby - Unique Monster",
+                        "ref": "bionisleg/ll/Mysterious Barnaby/Unique Monster"
                     },
                     {
-                        "name": "SP - Sniper Paramecia",
-                        "ref": "bionisleg/ll/uniquemonsters/SP/Sniper Paramecia"
+                        "name": "Sniper Paramecia - Unique Monster",
+                        "ref": "bionisleg/ll/Sniper Paramecia/Unique Monster"
                     },
                     {
-                        "name": "TR - Territorial Rotbart",
-                        "ref": "bionisleg/ll/uniquemonsters/TR/Territorial Rotbart"
+                        "name": "Territorial Rotbart - Unique Monster",
+                        "ref": "bionisleg/ll/Territorial Rotbart/Unique Monster"
                     },
                     {
-                        "name": "FA - Field Altrich",
-                        "ref": "bionisleg/ll/uniquemonsters/FA/Field Altrich"
+                        "name": "Field Altrich - Unique Monster",
+                        "ref": "bionisleg/ll/Field Altrich/Unique Monster"
                     },
                     {
-                        "name": "SV - Spiral Valley",
-                        "ref": "bionisleg/ul/landmarks/SV/Spiral Valley"
+                        "name": "Spiral Valley - Landmark",
+                        "ref": "bionisleg/ul/Spiral Valley/Landmark"
                     },
                     {
-                        "name": "ZG - Zax Guidepost",
-                        "ref": "bionisleg/ul/landmarks/ZG/Zax Guidepost"
+                        "name": "Zax Guidepost - Landmark",
+                        "ref": "bionisleg/ul/Zax Guidepost/Landmark"
                     },
                     {
-                        "name": "BCP - Bask Cave Passage",
-                        "ref": "bionisleg/ul/landmarks/BCP/Bask Cave Passage"
+                        "name": "Bask Cave Passage - Landmark",
+                        "ref": "bionisleg/ul/Bask Cave Passage/Landmark"
                     },
                     {
-                        "name": "OP - Observation Platform",
-                        "ref": "bionisleg/ul/landmarks/OP/Observation Platform"
+                        "name": "Observation Platform - Landmark",
+                        "ref": "bionisleg/ul/Observation Platform/Landmark"
                     },
                     {
-                        "name": "BP - Believers Paradise",
-                        "ref": "bionisleg/ul/landmarks/BP/Believers Paradise"
+                        "name": "Believers Paradise - Landmark",
+                        "ref": "bionisleg/ul/Believers Paradise/Landmark"
                     },
                     {
-                        "name": "CV - Canyon Valencia",
-                        "ref": "bionisleg/ul/uniquemonsters/CV/Canyon Valencia"
+                        "name": "Canyon Valencia - Unique Monster",
+                        "ref": "bionisleg/ul/Canyon Valencia/Unique Monster"
                     },
                     {
-                        "name": "NC - Night Cardamon",
-                        "ref": "bionisleg/ul/uniquemonsters/NC/Night Cardamon"
+                        "name": "Night Cardamon - Unique Monster",
+                        "ref": "bionisleg/ul/Night Cardamon/Unique Monster"
                     },
                     {
-                        "name": "TH - Trainer Harmelon",
-                        "ref": "bionisleg/ul/uniquemonsters/TH/Trainer Harmelon"
+                        "name": "Trainer Harmelon - Unique Monster",
+                        "ref": "bionisleg/ul/Trainer Harmelon/Unique Monster"
                     },
                     {
-                        "name": "IG - Immovable Gonzalez",
-                        "ref": "bionisleg/ul/uniquemonsters/IG/Immovable Gonzalez"
+                        "name": "Immovable Gonzalez - Unique Monster",
+                        "ref": "bionisleg/ul/Immovable Gonzalez/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 866,
-                        "y": 473,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "centralfactory",
@@ -373,86 +338,79 @@
                 ],
                 "sections": [
                     {
-                        "name": "PT - Port Terminal",
-                        "ref": "centralfactory/gf/landmarks/PT/Port Terminal"
+                        "name": "Port Terminal - Landmark",
+                        "ref": "centralfactory/gf/Port Terminal/Landmark"
                     },
                     {
-                        "name": "CTCF - Control Tower (Central Factory)",
-                        "ref": "centralfactory/gf/landmarks/CTCF/Control Tower (Central Factory)"
+                        "name": "Control Tower (Central Factory) - Landmark",
+                        "ref": "centralfactory/gf/Control Tower (Central Factory)/Landmark"
                     },
                     {
-                        "name": "TG - Temporal Gawain",
-                        "ref": "centralfactory/gf/uniquemonsters/TG/Temporal Gawain"
+                        "name": "Temporal Gawain - Unique Monster",
+                        "ref": "centralfactory/gf/Temporal Gawain/Unique Monster"
                     },
                     {
-                        "name": "FL - Faithful Lancelot",
-                        "ref": "centralfactory/gf/uniquemonsters/FL/Faithful Lancelot"
+                        "name": "Faithful Lancelot - Unique Monster",
+                        "ref": "centralfactory/gf/Faithful Lancelot/Unique Monster"
                     },
                     {
-                        "name": "BV - Beautiful Vagul",
-                        "ref": "centralfactory/gf/uniquemonsters/BV/Beautiful Vagul"
+                        "name": "Beautiful Vagul - Unique Monster",
+                        "ref": "centralfactory/gf/Beautiful Vagul/Unique Monster"
                     },
                     {
-                        "name": "MF - Mild Florence",
-                        "ref": "centralfactory/1f/uniquemonsters/MF/Mild Florence"
+                        "name": "Mild Florence - Unique Monster",
+                        "ref": "centralfactory/1f/Mild Florence/Unique Monster"
                     },
                     {
-                        "name": "CWL - Central Warehouse Lift",
-                        "ref": "centralfactory/2f/landmarks/CWL/Central Warehouse Lift"
+                        "name": "Central Warehouse Lift - Landmark",
+                        "ref": "centralfactory/2f/Central Warehouse Lift/Landmark"
                     },
                     {
-                        "name": "FV - Factory Vent",
-                        "ref": "centralfactory/2f/landmarks/FV/Factory Vent"
+                        "name": "Factory Vent - Landmark",
+                        "ref": "centralfactory/2f/Factory Vent/Landmark"
                     },
                     {
-                        "name": "VF - Venerable Focalor",
-                        "ref": "centralfactory/2f/uniquemonsters/VF/Venerable Focalor"
+                        "name": "Venerable Focalor - Unique Monster",
+                        "ref": "centralfactory/2f/Venerable Focalor/Unique Monster"
                     },
                     {
-                        "name": "SG - Synchronised Gaheris",
-                        "ref": "centralfactory/2f/uniquemonsters/SG/Synchronised Gaheris"
+                        "name": "Synchronised Gaheris - Unique Monster",
+                        "ref": "centralfactory/2f/Synchronised Gaheris/Unique Monster"
                     },
                     {
-                        "name": "TBG - Tower Boarding Gate",
-                        "ref": "centralfactory/3f/landmarks/TBG/Tower Boarding Gate"
+                        "name": "Tower Boarding Gate - Landmark",
+                        "ref": "centralfactory/3f/Tower Boarding Gate/Landmark"
                     },
                     {
-                        "name": "RC - Regeneration Control",
-                        "ref": "centralfactory/3f/landmarks/RC/Regeneration Control"
+                        "name": "Regeneration Control - Landmark",
+                        "ref": "centralfactory/3f/Regeneration Control/Landmark"
                     },
                     {
-                        "name": "SL - Sinful Lamorak",
-                        "ref": "centralfactory/3f/uniquemonsters/SL/Sinful Lamorak"
+                        "name": "Sinful Lamorak - Unique Monster",
+                        "ref": "centralfactory/3f/Sinful Lamorak/Unique Monster"
                     },
                     {
-                        "name": "BP - Balanced Palamedes",
-                        "ref": "centralfactory/3f/uniquemonsters/BP/Balanced Palamedes"
+                        "name": "Balanced Palamedes - Unique Monster",
+                        "ref": "centralfactory/3f/Balanced Palamedes/Unique Monster"
                     },
                     {
-                        "name": "MM - Magestic Mordred",
-                        "ref": "centralfactory/3f/uniquemonsters/MM/Magestic Mordred"
+                        "name": "Magestic Mordred - Unique Monster",
+                        "ref": "centralfactory/3f/Magestic Mordred/Unique Monster"
                     },
                     {
-                        "name": "AT - Agniratha Transporter",
-                        "ref": "centralfactory/4f/landmarks/AT/Agniratha Transporter"
+                        "name": "Agniratha Transporter - Landmark",
+                        "ref": "centralfactory/4f/Agniratha Transporter/Landmark"
                     },
                     {
-                        "name": "VC - Ventilation Conduit",
-                        "ref": "centralfactory/5f/landmarks/VC/Ventilation Conduit"
+                        "name": "Ventilation Conduit - Landmark",
+                        "ref": "centralfactory/5f/Ventilation Conduit/Landmark"
                     },
                     {
-                        "name": "BTA - Bridge to Apocrypha",
-                        "ref": "centralfactory/5f/landmarks/BTA/Bridge to Apocrypha"
+                        "name": "Bridge to Apocrypha - Landmark",
+                        "ref": "centralfactory/5f/Bridge to Apocrypha/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 942,
-                        "y": 1074,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "colony6",
@@ -464,50 +422,43 @@
                 ],
                 "sections": [
                     {
-                        "name": "SR - Supply Road",
-                        "ref": "colony6/landmarks/SR/Supply Road"
+                        "name": "Supply Road - Landmark",
+                        "ref": "colony6/Supply Road/Landmark"
                     },
                     {
-                        "name": "WJ - Watchpoint Junction",
-                        "ref": "colony6/landmarks/WJ/Watchpoint Junction"
+                        "name": "Watchpoint Junction - Landmark",
+                        "ref": "colony6/Watchpoint Junction/Landmark"
                     },
                     {
-                        "name": "DO - Drainage Outlet",
-                        "ref": "colony6/landmarks/DO/Drainage Outlet"
+                        "name": "Drainage Outlet - Landmark",
+                        "ref": "colony6/Drainage Outlet/Landmark"
                     },
                     {
-                        "name": "FR - Freight Road",
-                        "ref": "colony6/landmarks/FR/Freight Road"
+                        "name": "Freight Road - Landmark",
+                        "ref": "colony6/Freight Road/Landmark"
                     },
                     {
-                        "name": "MP - Misty Path",
-                        "ref": "colony6/landmarks/MP/Misty Path"
+                        "name": "Misty Path - Landmark",
+                        "ref": "colony6/Misty Path/Landmark"
                     },
                     {
-                        "name": "RH - Reconstruction HQ",
-                        "ref": "colony6/landmarks/RH/Reconstruction HQ"
+                        "name": "Reconstruction HQ - Landmark",
+                        "ref": "colony6/Reconstruction HQ/Landmark"
                     },
                     {
-                        "name": "ME6 - Main Entrance (Colony 6)",
-                        "ref": "colony6/landmarks/ME6/Main Entrance (Colony 6)"
+                        "name": "Main Entrance (Colony 6) - Landmark",
+                        "ref": "colony6/Main Entrance (Colony 6)/Landmark"
                     },
                     {
-                        "name": "GH - Graceful Holand",
-                        "ref": "colony6/uniquemonsters/GH/Graceful Holand"
+                        "name": "Graceful Holand - Unique Monster",
+                        "ref": "colony6/Graceful Holand/Unique Monster"
                     },
                     {
-                        "name": "DJ - Drifter Jutard",
-                        "ref": "colony6/uniquemonsters/DJ/Drifter Jutard"
+                        "name": "Drifter Jutard - Unique Monster",
+                        "ref": "colony6/Drifter Jutard/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 1548,
-                        "y": 1971,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "colony9",
@@ -519,110 +470,103 @@
                 ],
                 "sections": [
                     {
-                        "name": "GMS - Gem Mans Stall",
-                        "ref": "colony9/landmarks/GMS/Gem Mans Stall"
+                        "name": "Gem Mans Stall - Landmark",
+                        "ref": "colony9/Gem Mans Stall/Landmark"
                     },
                     {
-                        "name": "MWS - Mechon Wreckage Site",
-                        "ref": "colony9/landmarks/MWS/Mechon Wreckage Site"
+                        "name": "Mechon Wreckage Site - Landmark",
+                        "ref": "colony9/Mechon Wreckage Site/Landmark"
                     },
                     {
-                        "name": "ME9 - Main Entrance (Colony 9)",
-                        "ref": "colony9/landmarks/ME9/Main Entrance (Colony 9)"
+                        "name": "Main Entrance (Colony 9) - Landmark",
+                        "ref": "colony9/Main Entrance (Colony 9)/Landmark"
                     },
                     {
-                        "name": "EL - Ether Light",
-                        "ref": "colony9/landmarks/EL/Ether Light"
+                        "name": "Ether Light - Landmark",
+                        "ref": "colony9/Ether Light/Landmark"
                     },
                     {
-                        "name": "CP - Central Plaza",
-                        "ref": "colony9/landmarks/CP/Central Plaza"
+                        "name": "Central Plaza - Landmark",
+                        "ref": "colony9/Central Plaza/Landmark"
                     },
                     {
-                        "name": "FE - Fortress Entrance",
-                        "ref": "colony9/landmarks/FE/Fortress Entrance"
+                        "name": "Fortress Entrance - Landmark",
+                        "ref": "colony9/Fortress Entrance/Landmark"
                     },
                     {
-                        "name": "TS - Tranquil Square",
-                        "ref": "colony9/landmarks/TS/Tranquil Square"
+                        "name": "Tranquil Square - Landmark",
+                        "ref": "colony9/Tranquil Square/Landmark"
                     },
                     {
-                        "name": "OP - Outlook Park",
-                        "ref": "colony9/landmarks/OP/Outlook Park"
+                        "name": "Outlook Park - Landmark",
+                        "ref": "colony9/Outlook Park/Landmark"
                     },
                     {
-                        "name": "TCE - Tephra Cave Entrance",
-                        "ref": "colony9/landmarks/TCE/Tephra Cave Entrance"
+                        "name": "Tephra Cave Entrance - Landmark",
+                        "ref": "colony9/Tephra Cave Entrance/Landmark"
                     },
                     {
-                        "name": "CH - Cylinder Hangar",
-                        "ref": "colony9/landmarks/CH/Cylinder Hangar"
+                        "name": "Cylinder Hangar - Landmark",
+                        "ref": "colony9/Cylinder Hangar/Landmark"
                     },
                     {
-                        "name": "ER - Evil Rhangrot",
-                        "ref": "colony9/uniquemonsters/ER/Evil Rhangrot"
+                        "name": "Evil Rhangrot - Unique Monster",
+                        "ref": "colony9/Evil Rhangrot/Unique Monster"
                     },
                     {
-                        "name": "ID - Itinerant Dorothea",
-                        "ref": "colony9/uniquemonsters/ID/Itinerant Dorothea"
+                        "name": "Itinerant Dorothea - Unique Monster",
+                        "ref": "colony9/Itinerant Dorothea/Unique Monster"
                     },
                     {
-                        "name": "IR - Impenetrable Redrob",
-                        "ref": "colony9/uniquemonsters/IR/Impenetrable Redrob"
+                        "name": "Impenetrable Redrob - Unique Monster",
+                        "ref": "colony9/Impenetrable Redrob/Unique Monster"
                     },
                     {
-                        "name": "VB - Verdant Bluchal",
-                        "ref": "colony9/uniquemonsters/VB/Verdant Bluchal"
+                        "name": "Verdant Bluchal - Unique Monster",
+                        "ref": "colony9/Verdant Bluchal/Unique Monster"
                     },
                     {
-                        "name": "LM - Lake Magdalena",
-                        "ref": "colony9/uniquemonsters/LM/Lake Magdalena"
+                        "name": "Lake Magdalena - Unique Monster",
+                        "ref": "colony9/Lake Magdalena/Unique Monster"
                     },
                     {
-                        "name": "GMA - Gentle Mother Armu",
-                        "ref": "colony9/uniquemonsters/GMA/Gentle Mother Armu"
+                        "name": "Gentle Mother Armu - Unique Monster",
+                        "ref": "colony9/Gentle Mother Armu/Unique Monster"
                     },
                     {
-                        "name": "GR - Gentle Rodriguez",
-                        "ref": "colony9/uniquemonsters/GR/Gentle Rodriguez"
+                        "name": "Gentle Rodriguez - Unique Monster",
+                        "ref": "colony9/Gentle Rodriguez/Unique Monster"
                     },
                     {
-                        "name": "FB - Flailing Bracken",
-                        "ref": "colony9/uniquemonsters/FB/Flailing Bracken"
+                        "name": "Flailing Bracken - Unique Monster",
+                        "ref": "colony9/Flailing Bracken/Unique Monster"
                     },
                     {
-                        "name": "RF - Roguish Frengel",
-                        "ref": "colony9/uniquemonsters/RF/Roguish Frengel"
+                        "name": "Roguish Frengel - Unique Monster",
+                        "ref": "colony9/Roguish Frengel/Unique Monster"
                     },
                     {
-                        "name": "DM - Dark Murakmor",
-                        "ref": "colony9/uniquemonsters/DM/Dark Murakmor"
+                        "name": "Dark Murakmor - Unique Monster",
+                        "ref": "colony9/Dark Murakmor/Unique Monster"
                     },
                     {
-                        "name": "LO - Lakebed Orthlus",
-                        "ref": "colony9/uniquemonsters/LO/Lakebed Orthlus"
+                        "name": "Lakebed Orthlus - Unique Monster",
+                        "ref": "colony9/Lakebed Orthlus/Unique Monster"
                     },
                     {
-                        "name": "EG - Enchanting Grune",
-                        "ref": "colony9/uniquemonsters/EG/Enchanting Grune"
+                        "name": "Enchanting Grune - Unique Monster",
+                        "ref": "colony9/Enchanting Grune/Unique Monster"
                     },
                     {
-                        "name": "SR - Speedy Ramshyde",
-                        "ref": "colony9/uniquemonsters/SR/Speedy Ramshyde"
+                        "name": "Speedy Ramshyde - Unique Monster",
+                        "ref": "colony9/Speedy Ramshyde/Unique Monster"
                     },
                     {
-                        "name": "SM - Shadeless Matrix",
-                        "ref": "colony9/uniquemonsters/SM/Shadeless Matrix"
+                        "name": "Shadeless Matrix - Unique Monster",
+                        "ref": "colony9/Shadeless Matrix/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 673,
-                        "y": 1899,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "erythsea",
@@ -634,106 +578,99 @@
                 ],
                 "sections": [
                     {
-                        "name": "LS - Latael Shore",
-                        "ref": "erythsea/landmarks/LS/Latael Shore"
+                        "name": "Latael Shore - Landmark",
+                        "ref": "erythsea/Latael Shore/Landmark"
                     },
                     {
-                        "name": "CG - Centre Gate",
-                        "ref": "erythsea/landmarks/CG/Centre Gate"
+                        "name": "Centre Gate - Landmark",
+                        "ref": "erythsea/Centre Gate/Landmark"
                     },
                     {
-                        "name": "HET - High Entia Tomb",
-                        "ref": "erythsea/landmarks/HET/High Entia Tomb"
+                        "name": "High Entia Tomb - Landmark",
+                        "ref": "erythsea/High Entia Tomb/Landmark"
                     },
                     {
-                        "name": "SL - Syrath Lighthouse",
-                        "ref": "erythsea/landmarks/SL/Syrath Lighthouse"
+                        "name": "Syrath Lighthouse - Landmark",
+                        "ref": "erythsea/Syrath Lighthouse/Landmark"
                     },
                     {
-                        "name": "FC - Faras Cave",
-                        "ref": "erythsea/landmarks/FC/Faras Cave"
+                        "name": "Faras Cave - Landmark",
+                        "ref": "erythsea/Faras Cave/Landmark"
                     },
                     {
-                        "name": "CSI - Central Seal Island",
-                        "ref": "erythsea/landmarks/CSI/Central Seal Island"
+                        "name": "Central Seal Island - Landmark",
+                        "ref": "erythsea/Central Seal Island/Landmark"
                     },
                     {
-                        "name": "SSI - Soltnar Seal Island",
-                        "ref": "erythsea/landmarks/SSI/Soltnar Seal Island"
+                        "name": "Soltnar Seal Island - Landmark",
+                        "ref": "erythsea/Soltnar Seal Island/Landmark"
                     },
                     {
-                        "name": "KSI - Khatorl Seal Island",
-                        "ref": "erythsea/landmarks/KSI/Khatorl Seal Island"
+                        "name": "Khatorl Seal Island - Landmark",
+                        "ref": "erythsea/Khatorl Seal Island/Landmark"
                     },
                     {
-                        "name": "EP - Ether Plant",
-                        "ref": "erythsea/landmarks/EP/Ether Plant"
+                        "name": "Ether Plant - Landmark",
+                        "ref": "erythsea/Ether Plant/Landmark"
                     },
                     {
-                        "name": "TB - Turbulent Belmo",
-                        "ref": "erythsea/uniquemonsters/TB/Turbulent Belmo"
+                        "name": "Turbulent Belmo - Unique Monster",
+                        "ref": "erythsea/Turbulent Belmo/Unique Monster"
                     },
                     {
-                        "name": "CD - Clamorous Dablon",
-                        "ref": "erythsea/uniquemonsters/CD/Clamorous Dablon"
+                        "name": "Clamorous Dablon - Unique Monster",
+                        "ref": "erythsea/Clamorous Dablon/Unique Monster"
                     },
                     {
-                        "name": "CD - Cumulus Danaemos",
-                        "ref": "erythsea/uniquemonsters/CD/Cumulus Danaemos"
+                        "name": "Proper Bandaz - Unique Monster",
+                        "ref": "erythsea/Proper Bandaz/Unique Monster"
                     },
                     {
-                        "name": "PB - Proper Bandaz",
-                        "ref": "erythsea/uniquemonsters/PB/Proper Bandaz"
+                        "name": "Stormy Belagon - Unique Monster",
+                        "ref": "erythsea/Stormy Belagon/Unique Monster"
                     },
                     {
-                        "name": "SB - Stormy Belagon",
-                        "ref": "erythsea/uniquemonsters/SB/Stormy Belagon"
+                        "name": "Bizarre Ragoel - Unique Monster",
+                        "ref": "erythsea/Bizarre Ragoel/Unique Monster"
                     },
                     {
-                        "name": "BR - Bizarre Ragoel",
-                        "ref": "erythsea/uniquemonsters/BR/Bizarre Ragoel"
+                        "name": "Funeral Gozra - Unique Monster",
+                        "ref": "erythsea/Funeral Gozra/Unique Monster"
                     },
                     {
-                        "name": "FG - Funeral Gozra",
-                        "ref": "erythsea/uniquemonsters/FG/Funeral Gozra"
+                        "name": "Flabbergasted Jerome - Unique Monster",
+                        "ref": "erythsea/Flabbergasted Jerome/Unique Monster"
                     },
                     {
-                        "name": "FJ - Flabbergasted Jerome",
-                        "ref": "erythsea/uniquemonsters/FJ/Flabbergasted Jerome"
+                        "name": "Lightspeed Sonid - Unique Monster",
+                        "ref": "erythsea/Lightspeed Sonid/Unique Monster"
                     },
                     {
-                        "name": "LS - Lightspeed Sonid",
-                        "ref": "erythsea/uniquemonsters/LS/Lightspeed Sonid"
+                        "name": "Cumulus Danaemos - Unique Monster",
+                        "ref": "erythsea/Cumulus Danaemos/Unique Monster"
                     },
                     {
-                        "name": "SZ - Sacred Zagamei",
-                        "ref": "erythsea/uniquemonsters/SZ/Sacred Zagamei"
+                        "name": "Sacred Zagamei - Unique Monster",
+                        "ref": "erythsea/Sacred Zagamei/Unique Monster"
                     },
                     {
-                        "name": "SZ - Subterranean Zomar",
-                        "ref": "erythsea/uniquemonsters/SZ/Subterranean Zomar"
+                        "name": "Subterranean Zomar - Unique Monster",
+                        "ref": "erythsea/Subterranean Zomar/Unique Monster"
                     },
                     {
-                        "name": "PK - Peeling Kircheis",
-                        "ref": "erythsea/uniquemonsters/PK/Peeling Kircheis"
+                        "name": "Peeling Kircheis - Unique Monster",
+                        "ref": "erythsea/Peeling Kircheis/Unique Monster"
                     },
                     {
-                        "name": "TE - Tempestuous Edegia",
-                        "ref": "erythsea/uniquemonsters/TE/Tempestuous Edegia"
+                        "name": "Tempestuous Edegia - Unique Monster",
+                        "ref": "erythsea/Tempestuous Edegia/Unique Monster"
                     },
                     {
-                        "name": "DM - Deadly Medorlo",
-                        "ref": "erythsea/uniquemonsters/DM/Deadly Medorlo"
+                        "name": "Deadly Medorlo - Unique Monster",
+                        "ref": "erythsea/Deadly Medorlo/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 1051,
-                        "y": 864,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "ethermine",
@@ -745,66 +682,59 @@
                 ],
                 "sections": [
                     {
-                        "name": "CPBL - Central Pit - Base Level",
-                        "ref": "ethermine/b4f/landmarks/CPBL/Central Pit - Base Level"
+                        "name": "Central Pit - Base Level - Landmark",
+                        "ref": "ethermine/b4f/Central Pit - Base Level/Landmark"
                     },
                     {
-                        "name": "PL3 - Personnel Lift 3",
-                        "ref": "ethermine/b3f/landmarks/PL3/Personnel Lift 3"
+                        "name": "Personnel Lift 3 - Landmark",
+                        "ref": "ethermine/b3f/Personnel Lift 3/Landmark"
                     },
                     {
-                        "name": "FE - Freight Elevator",
-                        "ref": "ethermine/b3f/landmarks/FE/Freight Elevator"
+                        "name": "Freight Elevator - Landmark",
+                        "ref": "ethermine/b3f/Freight Elevator/Landmark"
                     },
                     {
-                        "name": "RP - Regulation Piston",
-                        "ref": "ethermine/b1f/landmarks/RP/Regulation Piston"
+                        "name": "Regulation Piston - Landmark",
+                        "ref": "ethermine/b1f/Regulation Piston/Landmark"
                     },
                     {
-                        "name": "DT - Drainage Tunnel",
-                        "ref": "ethermine/gf/landmarks/DT/Drainage Tunnel"
+                        "name": "Drainage Tunnel - Landmark",
+                        "ref": "ethermine/gf/Drainage Tunnel/Landmark"
                     },
                     {
-                        "name": "DCR - Drainage Control Room",
-                        "ref": "ethermine/gf/landmarks/DCR/Drainage Control Room"
+                        "name": "Drainage Control Room - Landmark",
+                        "ref": "ethermine/gf/Drainage Control Room/Landmark"
                     },
                     {
-                        "name": "MB - Mining Base",
-                        "ref": "ethermine/gf/landmarks/MB/Mining Base"
+                        "name": "Mining Base - Landmark",
+                        "ref": "ethermine/gf/Mining Base/Landmark"
                     },
                     {
-                        "name": "CPE - Central Pit - Entrance",
-                        "ref": "ethermine/gf/landmarks/CPE/Central Pit - Entrance"
+                        "name": "Central Pit - Entrance - Landmark",
+                        "ref": "ethermine/gf/Central Pit - Entrance/Landmark"
                     },
                     {
-                        "name": "PL2 - Personnel Lift 2",
-                        "ref": "ethermine/gf/landmarks/PL2/Personnel Lift 2"
+                        "name": "Personnel Lift 2 - Landmark",
+                        "ref": "ethermine/gf/Personnel Lift 2/Landmark"
                     },
                     {
-                        "name": "GL - Glowmoss Lake",
-                        "ref": "ethermine/gf/landmarks/GL/Glowmoss Lake"
+                        "name": "Glowmoss Lake - Landmark",
+                        "ref": "ethermine/gf/Glowmoss Lake/Landmark"
                     },
                     {
-                        "name": "EM - Elegant Marin",
-                        "ref": "ethermine/gf/uniquemonsters/EM/Elegant Marin"
+                        "name": "Elegant Marin - Unique Monster",
+                        "ref": "ethermine/gf/Elegant Marin/Unique Monster"
                     },
                     {
-                        "name": "VD - Vengeful Daulton",
-                        "ref": "ethermine/gf/uniquemonsters/VD/Vengeful Daulton"
+                        "name": "Vengeful Daulton - Unique Monster",
+                        "ref": "ethermine/gf/Vengeful Daulton/Unique Monster"
                     },
                     {
-                        "name": "DK - Dark Kisling",
-                        "ref": "ethermine/gf/uniquemonsters/DK/Dark Kisling"
+                        "name": "Dark Kisling - Unique Monster",
+                        "ref": "ethermine/gf/Dark Kisling/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 266,
-                        "y": 2004,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "fallenarm",
@@ -816,90 +746,83 @@
                 ],
                 "sections": [
                     {
-                        "name": "WB - Wreckage Beach",
-                        "ref": "fallenarm/ll/landmarks/WB/Wreckage Beach"
+                        "name": "Wreckage Beach - Landmark",
+                        "ref": "fallenarm/ll/Wreckage Beach/Landmark"
                     },
                     {
-                        "name": "UP - Ulna Passage",
-                        "ref": "fallenarm/ll/landmarks/UP/Ulna Passage"
+                        "name": "Ulna Passage - Landmark",
+                        "ref": "fallenarm/ll/Ulna Passage/Landmark"
                     },
                     {
-                        "name": "IB - Inlet Beach",
-                        "ref": "fallenarm/ll/landmarks/IB/Inlet Beach"
+                        "name": "Inlet Beach - Landmark",
+                        "ref": "fallenarm/ll/Inlet Beach/Landmark"
                     },
                     {
-                        "name": "J - Junks",
-                        "ref": "fallenarm/ll/landmarks/J/Junks"
+                        "name": "Junks - Landmark",
+                        "ref": "fallenarm/ll/Junks/Landmark"
                     },
                     {
-                        "name": "GMD - Giant Mechon Debris",
-                        "ref": "fallenarm/ll/landmarks/GMD/Giant Mechon Debris"
+                        "name": "Giant Mechon Debris - Landmark",
+                        "ref": "fallenarm/ll/Giant Mechon Debris/Landmark"
                     },
                     {
-                        "name": "BW - Black Wreckage",
-                        "ref": "fallenarm/ll/landmarks/BW/Black Wreckage"
+                        "name": "Black Wreckage - Landmark",
+                        "ref": "fallenarm/ll/Black Wreckage/Landmark"
                     },
                     {
-                        "name": "CB - Connecting Bridge",
-                        "ref": "fallenarm/ll/landmarks/CB/Connecting Bridge"
+                        "name": "Connecting Bridge - Landmark",
+                        "ref": "fallenarm/ll/Connecting Bridge/Landmark"
                     },
                     {
-                        "name": "D2P - Digit 2 Plain",
-                        "ref": "fallenarm/ll/landmarks/D2P/Digit 2 Plain"
+                        "name": "Digit 2 Plain - Landmark",
+                        "ref": "fallenarm/ll/Digit 2 Plain/Landmark"
                     },
                     {
-                        "name": "PZ - Prosperous Zepar",
-                        "ref": "fallenarm/ll/uniquemonsters/PZ/Prosperous Zepar"
+                        "name": "Prosperous Zepar - Unique Monster",
+                        "ref": "fallenarm/ll/Prosperous Zepar/Unique Monster"
                     },
                     {
-                        "name": "AB - Affluent Beleth",
-                        "ref": "fallenarm/ll/uniquemonsters/AB/Affluent Beleth"
+                        "name": "Affluent Beleth - Unique Monster",
+                        "ref": "fallenarm/ll/Affluent Beleth/Unique Monster"
                     },
                     {
-                        "name": "AL - Aged Leraje",
-                        "ref": "fallenarm/ll/uniquemonsters/AL/Aged Leraje"
+                        "name": "Aged Leraje - Unique Monster",
+                        "ref": "fallenarm/ll/Aged Leraje/Unique Monster"
                     },
                     {
-                        "name": "PE - Powerful Eligos",
-                        "ref": "fallenarm/ll/uniquemonsters/PE/Powerful Eligos"
+                        "name": "Powerful Eligos - Unique Monster",
+                        "ref": "fallenarm/ll/Powerful Eligos/Unique Monster"
                     },
                     {
-                        "name": "SB - Splendid Botis",
-                        "ref": "fallenarm/ll/uniquemonsters/SB/Splendid Botis"
+                        "name": "Splendid Botis - Unique Monster",
+                        "ref": "fallenarm/ll/Splendid Botis/Unique Monster"
                     },
                     {
-                        "name": "EB - Evil Bathin",
-                        "ref": "fallenarm/ll/uniquemonsters/EB/Evil Bathin"
+                        "name": "Evil Bathin - Unique Monster",
+                        "ref": "fallenarm/ll/Evil Bathin/Unique Monster"
                     },
                     {
-                        "name": "AD - Ancient Daedala",
-                        "ref": "fallenarm/ll/uniquemonsters/AD/Ancient Daedala"
+                        "name": "Ancient Daedala - Unique Monster",
+                        "ref": "fallenarm/ll/Ancient Daedala/Unique Monster"
                     },
                     {
-                        "name": "R - Radiocarpea",
-                        "ref": "fallenarm/ul/landmarks/R/Radiocarpea"
+                        "name": "Radiocarpea - Landmark",
+                        "ref": "fallenarm/ul/Radiocarpea/Landmark"
                     },
                     {
-                        "name": "RB - Rotating Bulkhead",
-                        "ref": "fallenarm/ul/landmarks/RB/Rotating Bulkhead"
+                        "name": "Rotating Bulkhead - Landmark",
+                        "ref": "fallenarm/ul/Rotating Bulkhead/Landmark"
                     },
                     {
-                        "name": "DF - Distant Fingertip",
-                        "ref": "fallenarm/ul/landmarks/DF/Distant Fingertip"
+                        "name": "Distant Fingertip - Landmark",
+                        "ref": "fallenarm/ul/Distant Fingertip/Landmark"
                     },
                     {
-                        "name": "WS - Wicked Sallos",
-                        "ref": "fallenarm/ul/uniquemonsters/WS/Wicked Sallos"
+                        "name": "Wicked Sallos - Unique Monster",
+                        "ref": "fallenarm/ul/Wicked Sallos/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 353,
-                        "y": 1615,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "frontiervillage",
@@ -911,46 +834,39 @@
                 ],
                 "sections": [
                     {
-                        "name": "EB - Entry Bridge",
-                        "ref": "frontiervillage/bf1/landmarks/EB/Entry Bridge"
+                        "name": "Entry Bridge - Landmark",
+                        "ref": "frontiervillage/bf1/Entry Bridge/Landmark"
                     },
                     {
-                        "name": "NT - Nopon Tower",
-                        "ref": "frontiervillage/gf/landmarks/NT/Nopon Tower"
+                        "name": "Nopon Tower - Landmark",
+                        "ref": "frontiervillage/gf/Nopon Tower/Landmark"
                     },
                     {
-                        "name": "SA - Sacred Altar",
-                        "ref": "frontiervillage/gf/landmarks/SA/Sacred Altar"
+                        "name": "Sacred Altar - Landmark",
+                        "ref": "frontiervillage/gf/Sacred Altar/Landmark"
                     },
                     {
-                        "name": "PW - Pollen Works",
-                        "ref": "frontiervillage/4f/landmarks/PW/Pollen Works"
+                        "name": "Pollen Works - Landmark",
+                        "ref": "frontiervillage/4f/Pollen Works/Landmark"
                     },
                     {
-                        "name": "RH - Rikis House",
-                        "ref": "frontiervillage/4f/landmarks/RH/Rikis House"
+                        "name": "Rikis House - Landmark",
+                        "ref": "frontiervillage/4f/Rikis House/Landmark"
                     },
                     {
-                        "name": "CR - Chiefs Residence",
-                        "ref": "frontiervillage/6f/landmarks/CR/Chiefs Residence"
+                        "name": "Chiefs Residence - Landmark",
+                        "ref": "frontiervillage/6f/Chiefs Residence/Landmark"
                     },
                     {
-                        "name": "PH - Prophecy Hut",
-                        "ref": "frontiervillage/7f/landmarks/PH/Prophecy Hut"
+                        "name": "Prophecy Hut - Landmark",
+                        "ref": "frontiervillage/7f/Prophecy Hut/Landmark"
                     },
                     {
-                        "name": "CT - Contemplation Terrace",
-                        "ref": "frontiervillage/8f/landmarks/CT/Contemplation Terrace"
+                        "name": "Contemplation Terrace - Landmark",
+                        "ref": "frontiervillage/8f/Contemplation Terrace/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2338,
-                        "y": 1537,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "galahadfortress",
@@ -962,46 +878,39 @@
                 ],
                 "sections": [
                     {
-                        "name": "FD - Fortress Depths",
-                        "ref": "galahadfortress/bf4/landmarks/FD/Fortress Depths"
+                        "name": "Fortress Depths - Landmark",
+                        "ref": "galahadfortress/bf4/Fortress Depths/Landmark"
                     },
                     {
-                        "name": "EBF - Ether Blast Furnace",
-                        "ref": "galahadfortress/bf2/landmarks/EBF/Ether Blast Furnace"
+                        "name": "Ether Blast Furnace - Landmark",
+                        "ref": "galahadfortress/bf2/Ether Blast Furnace/Landmark"
                     },
                     {
-                        "name": "PB - Preparation Bay",
-                        "ref": "galahadfortress/bf2/landmarks/PB/Preparation Bay"
+                        "name": "Preparation Bay - Landmark",
+                        "ref": "galahadfortress/bf2/Preparation Bay/Landmark"
                     },
                     {
-                        "name": "GJ - Glorious Jurom",
-                        "ref": "galahadfortress/bf2/uniquemonsters/GJ/Glorious Jurom"
+                        "name": "Glorious Jurom - Unique Monster",
+                        "ref": "galahadfortress/bf2/Glorious Jurom/Unique Monster"
                     },
                     {
-                        "name": "MCR - Main Control Room",
-                        "ref": "galahadfortress/bf1/landmarks/MCR/Main Control Room"
+                        "name": "Main Control Room - Landmark",
+                        "ref": "galahadfortress/bf1/Main Control Room/Landmark"
                     },
                     {
-                        "name": "GA - Glacier Acon",
-                        "ref": "galahadfortress/bf1/uniquemonsters/GA/Glacier Acon"
+                        "name": "Glacier Acon - Unique Monster",
+                        "ref": "galahadfortress/bf1/Glacier Acon/Unique Monster"
                     },
                     {
-                        "name": "EIC - Ether Influx Conduit",
-                        "ref": "galahadfortress/gf/landmarks/EIC/Ether Influx Conduit"
+                        "name": "Ether Influx Conduit - Landmark",
+                        "ref": "galahadfortress/gf/Ether Influx Conduit/Landmark"
                     },
                     {
-                        "name": "PR - Precious Retrato",
-                        "ref": "galahadfortress/gf/uniquemonsters/PR/Precious Retrato"
+                        "name": "Precious Retrato - Unique Monster",
+                        "ref": "galahadfortress/gf/Precious Retrato/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2046,
-                        "y": 1148,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "highentiatomb",
@@ -1013,46 +922,39 @@
                 ],
                 "sections": [
                     {
-                        "name": "TA - Tomb Approach",
-                        "ref": "highentiatomb/gf/landmarks/TA/Tomb Approach"
+                        "name": "Tomb Approach - Landmark",
+                        "ref": "highentiatomb/gf/Tomb Approach/Landmark"
                     },
                     {
-                        "name": "SC - Sealed Chamber",
-                        "ref": "highentiatomb/gf/landmarks/SC/Sealed Chamber"
+                        "name": "Sealed Chamber - Landmark",
+                        "ref": "highentiatomb/gf/Sealed Chamber/Landmark"
                     },
                     {
-                        "name": "FJ - Furious Jozan",
-                        "ref": "highentiatomb/gf/uniquemonsters/FJ/Furious Jozan"
+                        "name": "Furious Jozan - Unique Monster",
+                        "ref": "highentiatomb/gf/Furious Jozan/Unique Monster"
                     },
                     {
-                        "name": "CH - Ceremony Hall",
-                        "ref": "highentiatomb/1f/landmarks/CH/Ceremony Hall"
+                        "name": "Ceremony Hall - Landmark",
+                        "ref": "highentiatomb/1f/Ceremony Hall/Landmark"
                     },
                     {
-                        "name": "TRP - Tomb Robber Pool",
-                        "ref": "highentiatomb/1f/landmarks/TRP/Tomb Robber Pool"
+                        "name": "Tomb Robber Pool - Landmark",
+                        "ref": "highentiatomb/1f/Tomb Robber Pool/Landmark"
                     },
                     {
-                        "name": "VOE - Valley of Emperors",
-                        "ref": "highentiatomb/2f/landmarks/VOE/Valley of Emperors"
+                        "name": "Valley of Emperors - Landmark",
+                        "ref": "highentiatomb/2f/Valley of Emperors/Landmark"
                     },
                     {
-                        "name": "TOTB - Tower of Trials - Bridge",
-                        "ref": "highentiatomb/2f/landmarks/TOTB/Tower of Trials - Bridge"
+                        "name": "Tower of Trials - Bridge - Landmark",
+                        "ref": "highentiatomb/2f/Tower of Trials - Bridge/Landmark"
                     },
                     {
-                        "name": "CA - Calm Anzabi",
-                        "ref": "highentiatomb/2f/uniquemonsters/CA/Calm Anzabi"
+                        "name": "Calm Anzabi - Unique Monster",
+                        "ref": "highentiatomb/2f/Calm Anzabi/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 1375,
-                        "y": 1364,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "maknaforest",
@@ -1064,114 +966,107 @@
                 ],
                 "sections": [
                     {
-                        "name": "MP - Makna Path",
-                        "ref": "maknaforest/landmarks/MP/Makna Path"
+                        "name": "Makna Path - Landmark",
+                        "ref": "maknaforest/Makna Path/Landmark"
                     },
                     {
-                        "name": "AT - Agni Tablet",
-                        "ref": "maknaforest/landmarks/AT/Agni Tablet"
+                        "name": "Agni Tablet - Landmark",
+                        "ref": "maknaforest/Agni Tablet/Landmark"
                     },
                     {
-                        "name": "WB - Waypoint Beacon",
-                        "ref": "maknaforest/landmarks/WB/Waypoint Beacon"
+                        "name": "Waypoint Beacon - Landmark",
+                        "ref": "maknaforest/Waypoint Beacon/Landmark"
                     },
                     {
-                        "name": "L - Lakeside",
-                        "ref": "maknaforest/landmarks/L/Lakeside"
+                        "name": "Lakeside - Landmark",
+                        "ref": "maknaforest/Lakeside/Landmark"
                     },
                     {
-                        "name": "DS - Divine Sanctuary",
-                        "ref": "maknaforest/landmarks/DS/Divine Sanctuary"
+                        "name": "Divine Sanctuary - Landmark",
+                        "ref": "maknaforest/Divine Sanctuary/Landmark"
                     },
                     {
-                        "name": "SI - Seahorse Islet",
-                        "ref": "maknaforest/landmarks/SI/Seahorse Islet"
+                        "name": "Seahorse Islet - Landmark",
+                        "ref": "maknaforest/Seahorse Islet/Landmark"
                     },
                     {
-                        "name": "NA - Nopon Arch",
-                        "ref": "maknaforest/landmarks/NA/Nopon Arch"
+                        "name": "Nopon Arch - Landmark",
+                        "ref": "maknaforest/Nopon Arch/Landmark"
                     },
                     {
-                        "name": "TTG - Twisted Tree Gate",
-                        "ref": "maknaforest/landmarks/TTG/Twisted Tree Gate"
+                        "name": "Twisted Tree Gate - Landmark",
+                        "ref": "maknaforest/Twisted Tree Gate/Landmark"
                     },
                     {
-                        "name": "VE - Village Entrance",
-                        "ref": "maknaforest/landmarks/VE/Village Entrance"
+                        "name": "Village Entrance - Landmark",
+                        "ref": "maknaforest/Village Entrance/Landmark"
                     },
                     {
-                        "name": "WP - Windmill Pavilion",
-                        "ref": "maknaforest/landmarks/WP/Windmill Pavilion"
+                        "name": "Windmill Pavilion - Landmark",
+                        "ref": "maknaforest/Windmill Pavilion/Landmark"
                     },
                     {
-                        "name": "GT - Glowmoss Trihenge",
-                        "ref": "maknaforest/landmarks/GT/Glowmoss Trihenge"
+                        "name": "Glowmoss Trihenge - Landmark",
+                        "ref": "maknaforest/Glowmoss Trihenge/Landmark"
                     },
                     {
-                        "name": "SP - Sparkling Pool",
-                        "ref": "maknaforest/landmarks/SP/Sparkling Pool"
+                        "name": "Sparkling Pool - Landmark",
+                        "ref": "maknaforest/Sparkling Pool/Landmark"
                     },
                     {
-                        "name": "PLS - Pod Landing Site",
-                        "ref": "maknaforest/landmarks/PLS/Pod Landing Site"
+                        "name": "Pod Landing Site - Landmark",
+                        "ref": "maknaforest/Pod Landing Site/Landmark"
                     },
                     {
-                        "name": "VP - Valak Pass",
-                        "ref": "maknaforest/landmarks/VP/Valak Pass"
+                        "name": "Valak Pass - Landmark",
+                        "ref": "maknaforest/Valak Pass/Landmark"
                     },
                     {
-                        "name": "KAT - King Agnis Tomb",
-                        "ref": "maknaforest/landmarks/KAT/King Agnis Tomb"
+                        "name": "King Agnis Tomb - Landmark",
+                        "ref": "maknaforest/King Agnis Tomb/Landmark"
                     },
                     {
-                        "name": "AA - Agile Albatro",
-                        "ref": "maknaforest/uniquemonsters/AA/Agile Albatro"
+                        "name": "Agile Albatro - Unique Monster",
+                        "ref": "maknaforest/Agile Albatro/Unique Monster"
                     },
                     {
-                        "name": "LB - Lazy Bluco",
-                        "ref": "maknaforest/uniquemonsters/LB/Lazy Bluco"
+                        "name": "Lazy Bluco - Unique Monster",
+                        "ref": "maknaforest/Lazy Bluco/Unique Monster"
                     },
                     {
-                        "name": "SF - Shimmering Forte",
-                        "ref": "maknaforest/uniquemonsters/SF/Shimmering Forte"
+                        "name": "Shimmering Forte - Unique Monster",
+                        "ref": "maknaforest/Shimmering Forte/Unique Monster"
                     },
                     {
-                        "name": "OG - Obsessive Galgaron",
-                        "ref": "maknaforest/uniquemonsters/OG/Obsessive Galgaron"
+                        "name": "Obsessive Galgaron - Unique Monster",
+                        "ref": "maknaforest/Obsessive Galgaron/Unique Monster"
                     },
                     {
-                        "name": "BZ - Breezy Zolos",
-                        "ref": "maknaforest/uniquemonsters/BZ/Breezy Zolos"
+                        "name": "Breezy Zolos - Unique Monster",
+                        "ref": "maknaforest/Breezy Zolos/Unique Monster"
                     },
                     {
-                        "name": "MD - Magnificent Digalus",
-                        "ref": "maknaforest/uniquemonsters/MD/Magnificent Digalus"
+                        "name": "Magnificent Digalus - Unique Monster",
+                        "ref": "maknaforest/Magnificent Digalus/Unique Monster"
                     },
                     {
-                        "name": "IG - Illustrious Golteus",
-                        "ref": "maknaforest/uniquemonsters/IG/Illustrious Golteus"
+                        "name": "Illustrious Golteus - Unique Monster",
+                        "ref": "maknaforest/Illustrious Golteus/Unique Monster"
                     },
                     {
-                        "name": "UR - Unreliable Rezno",
-                        "ref": "maknaforest/uniquemonsters/UR/Unreliable Rezno"
+                        "name": "Unreliable Rezno - Unique Monster",
+                        "ref": "maknaforest/Unreliable Rezno/Unique Monster"
                     },
                     {
-                        "name": "EG - Elder Gragus",
-                        "ref": "maknaforest/uniquemonsters/EG/Elder Gragus"
+                        "name": "Elder Gragus - Unique Monster",
+                        "ref": "maknaforest/Elder Gragus/Unique Monster"
                     },
                     {
-                        "name": "BG - Brutal Gravar",
-                        "ref": "maknaforest/uniquemonsters/BG/Brutal Gravar"
+                        "name": "Brutal Gravar - Unique Monster",
+                        "ref": "maknaforest/Brutal Gravar/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 219,
-                        "y": 863,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "mechonisfield",
@@ -1183,78 +1078,71 @@
                 ],
                 "sections": [
                     {
-                        "name": "CO - Commander Oracion",
-                        "ref": "mechonisfield/bf1/uniquemonsters/CO/Commander Oracion"
+                        "name": "Commander Oracion - Unique Monster",
+                        "ref": "mechonisfield/bf1/Commander Oracion/Unique Monster"
                     },
                     {
-                        "name": "LLCO - Left Leg Cooling Outlet",
-                        "ref": "mechonisfield/gf/landmarks/LLCO/Left Leg Cooling Outlet"
+                        "name": "Left Leg Cooling Outlet - Landmark",
+                        "ref": "mechonisfield/gf/Left Leg Cooling Outlet/Landmark"
                     },
                     {
-                        "name": "GMPS - GF Main Power Switch",
-                        "ref": "mechonisfield/gf/landmarks/GMPS/GF Main Power Switch"
+                        "name": "GF Main Power Switch - Landmark",
+                        "ref": "mechonisfield/gf/GF Main Power Switch/Landmark"
                     },
                     {
-                        "name": "1MPS - 1F Main Power Switch",
-                        "ref": "mechonisfield/1f/landmarks/1MPS/1F Main Power Switch"
+                        "name": "1F Main Power Switch - Landmark",
+                        "ref": "mechonisfield/1f/1F Main Power Switch/Landmark"
                     },
                     {
-                        "name": "DS - Destroyer Salvacion",
-                        "ref": "mechonisfield/2f/uniquemonsters/DS/Destroyer Salvacion"
+                        "name": "Destroyer Salvacion - Unique Monster",
+                        "ref": "mechonisfield/2f/Destroyer Salvacion/Unique Monster"
                     },
                     {
-                        "name": "3MPS - 3F Main Power Switch",
-                        "ref": "mechonisfield/3f/landmarks/3MPS/3F Main Power Switch"
+                        "name": "3F Main Power Switch - Landmark",
+                        "ref": "mechonisfield/3f/3F Main Power Switch/Landmark"
                     },
                     {
-                        "name": "LBB - Lower Bulkhead Bridge",
-                        "ref": "mechonisfield/3f/landmarks/LBB/Lower Bulkhead Bridge"
+                        "name": "Lower Bulkhead Bridge - Landmark",
+                        "ref": "mechonisfield/3f/Lower Bulkhead Bridge/Landmark"
                     },
                     {
-                        "name": "AA - Amorous Arca",
-                        "ref": "mechonisfield/3f/uniquemonsters/AA/Amorous Arca"
+                        "name": "Amorous Arca - Unique Monster",
+                        "ref": "mechonisfield/3f/Amorous Arca/Unique Monster"
                     },
                     {
-                        "name": "UBB - Upper Bulkhead Bridge",
-                        "ref": "mechonisfield/4f/landmarks/UBB/Upper Bulkhead Bridge"
+                        "name": "Upper Bulkhead Bridge - Landmark",
+                        "ref": "mechonisfield/4f/Upper Bulkhead Bridge/Landmark"
                     },
                     {
-                        "name": "4MPS - 4F Main Power Switch",
-                        "ref": "mechonisfield/4f/landmarks/4MPS/4F Main Power Switch"
+                        "name": "4F Main Power Switch - Landmark",
+                        "ref": "mechonisfield/4f/4F Main Power Switch/Landmark"
                     },
                     {
-                        "name": "GBS - Great Battle Scar",
-                        "ref": "mechonisfield/4f/landmarks/GBS/Great Battle Scar"
+                        "name": "Great Battle Scar - Landmark",
+                        "ref": "mechonisfield/4f/Great Battle Scar/Landmark"
                     },
                     {
-                        "name": "MR - Machina Refuge",
-                        "ref": "mechonisfield/4f/landmarks/MR/Machina Refuge"
+                        "name": "Machina Refuge - Landmark",
+                        "ref": "mechonisfield/4f/Machina Refuge/Landmark"
                     },
                     {
-                        "name": "RB - Revolutionary Bifrons",
-                        "ref": "mechonisfield/4f/uniquemonsters/RB/Revolutionary Bifrons"
+                        "name": "Revolutionary Bifrons - Unique Monster",
+                        "ref": "mechonisfield/4f/Revolutionary Bifrons/Unique Monster"
                     },
                     {
-                        "name": "IC - Infernal Crocell",
-                        "ref": "mechonisfield/4f/uniquemonsters/IC/Infernal Crocell"
+                        "name": "Infernal Crocell - Unique Monster",
+                        "ref": "mechonisfield/4f/Infernal Crocell/Unique Monster"
                     },
                     {
-                        "name": "1ZB - 1st Zebrai Bulkhead",
-                        "ref": "mechonisfield/5f/landmarks/1ZB/1st Zebrai Bulkhead"
+                        "name": "1st Zebrai Bulkhead - Landmark",
+                        "ref": "mechonisfield/5f/1st Zebrai Bulkhead/Landmark"
                     },
                     {
-                        "name": "2GB - 2nd Gamalt Bulkhead",
-                        "ref": "mechonisfield/5f/landmarks/2GB/2nd Gamalt Bulkhead"
+                        "name": "2nd Gamalt Bulkhead - Landmark",
+                        "ref": "mechonisfield/5f/2nd Gamalt Bulkhead/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 108,
-                        "y": 1698,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "memoryspace",
@@ -1266,34 +1154,27 @@
                 ],
                 "sections": [
                     {
-                        "name": "S - Saturn",
-                        "ref": "memoryspace/landmarks/S/Saturn"
+                        "name": "Saturn - Landmark",
+                        "ref": "memoryspace/Saturn/Landmark"
                     },
                     {
-                        "name": "J - Jupiter",
-                        "ref": "memoryspace/landmarks/J/Jupiter"
+                        "name": "Jupiter - Landmark",
+                        "ref": "memoryspace/Jupiter/Landmark"
                     },
                     {
-                        "name": "Ma - Mars",
-                        "ref": "memoryspace/landmarks/Ma/Mars"
+                        "name": "Mars - Landmark",
+                        "ref": "memoryspace/Mars/Landmark"
                     },
                     {
-                        "name": "Mo - Moon",
-                        "ref": "memoryspace/landmarks/Mo/Moon"
+                        "name": "Moon - Landmark",
+                        "ref": "memoryspace/Moon/Landmark"
                     },
                     {
-                        "name": "SG - Sentient Genesis",
-                        "ref": "memoryspace/landmarks/SG/Sentient Genesis"
+                        "name": "Sentient Genesis - Landmark",
+                        "ref": "memoryspace/Sentient Genesis/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 522,
-                        "y": 1393,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "overview",
@@ -1305,158 +1186,151 @@
                 ],
                 "sections": [
                     {
-                        "name": "bosses - Ancient Machines",
-                        "ref": "overview/bosses/Ancient Machines"
+                        "name": "Ancient Machines - Story Boss",
+                        "ref": "overview/Ancient Machines/Story Boss"
                     },
                     {
-                        "name": "bosses - Mechon M82",
-                        "ref": "overview/bosses/Mechon M82"
+                        "name": "Mechon M82 - Story Boss",
+                        "ref": "overview/Mechon M82/Story Boss"
                     },
                     {
-                        "name": "bosses - Metal Face (Colony 9)",
-                        "ref": "overview/bosses/Metal Face (Colony 9)"
+                        "name": "Metal Face (Colony 9) - Story Boss",
+                        "ref": "overview/Metal Face (Colony 9)/Story Boss"
                     },
                     {
-                        "name": "bosses - Arachno Queen",
-                        "ref": "overview/bosses/Arachno Queen"
+                        "name": "Arachno Queen - Story Boss",
+                        "ref": "overview/Arachno Queen/Story Boss"
                     },
                     {
-                        "name": "bosses - Mechon M71",
-                        "ref": "overview/bosses/Mechon M71"
+                        "name": "Mechon M71 - Story Boss",
+                        "ref": "overview/Mechon M71/Story Boss"
                     },
                     {
-                        "name": "bosses - Mysterious Face",
-                        "ref": "overview/bosses/Mysterious Face"
+                        "name": "Mysterious Face - Story Boss",
+                        "ref": "overview/Mysterious Face/Story Boss"
                     },
                     {
-                        "name": "bosses - Xord",
-                        "ref": "overview/bosses/Xord"
+                        "name": "Xord - Story Boss",
+                        "ref": "overview/Xord/Story Boss"
                     },
                     {
-                        "name": "bosses - Satorl Guardian",
-                        "ref": "overview/bosses/Satorl Guardian"
+                        "name": "Satorl Guardian - Story Boss",
+                        "ref": "overview/Satorl Guardian/Story Boss"
                     },
                     {
-                        "name": "bosses - Puera Telethia",
-                        "ref": "overview/bosses/Puera Telethia"
+                        "name": "Puera Telethia - Story Boss",
+                        "ref": "overview/Puera Telethia/Story Boss"
                     },
                     {
-                        "name": "bosses - Leone Telethia",
-                        "ref": "overview/bosses/Leone Telethia"
+                        "name": "Leone Telethia - Story Boss",
+                        "ref": "overview/Leone Telethia/Story Boss"
                     },
                     {
-                        "name": "bosses - Orluga Rufus",
-                        "ref": "overview/bosses/Orluga Rufus"
+                        "name": "Orluga Rufus - Story Boss",
+                        "ref": "overview/Orluga Rufus/Story Boss"
                     },
                     {
-                        "name": "bosses - Tyrea",
-                        "ref": "overview/bosses/Tyrea"
+                        "name": "Tyrea - Story Boss",
+                        "ref": "overview/Tyrea/Story Boss"
                     },
                     {
-                        "name": "bosses - Solidum Telethia",
-                        "ref": "overview/bosses/Solidum Telethia"
+                        "name": "Solidum Telethia - Story Boss",
+                        "ref": "overview/Solidum Telethia/Story Boss"
                     },
                     {
-                        "name": "bosses - Skyray",
-                        "ref": "overview/bosses/Skyray"
+                        "name": "Skyray - Story Boss",
+                        "ref": "overview/Skyray/Story Boss"
                     },
                     {
-                        "name": "bosses - Metal Face (Prison Island)",
-                        "ref": "overview/bosses/Metal Face (Prison Island)"
+                        "name": "Metal Face (Prison Island) - Story Boss",
+                        "ref": "overview/Metal Face (Prison Island)/Story Boss"
                     },
                     {
-                        "name": "bosses - Mumkhar (Valak Mountain)",
-                        "ref": "overview/bosses/Mumkhar (Valak Mountain)"
+                        "name": "Mumkhar (Valak Mountain) - Story Boss",
+                        "ref": "overview/Mumkhar (Valak Mountain)/Story Boss"
                     },
                     {
-                        "name": "bosses - Mumkhar (Sword Valley)",
-                        "ref": "overview/bosses/Mumkhar (Sword Valley)"
+                        "name": "Mumkhar (Sword Valley) - Story Boss",
+                        "ref": "overview/Mumkhar (Sword Valley)/Story Boss"
                     },
                     {
-                        "name": "bosses - Face Nemesis",
-                        "ref": "overview/bosses/Face Nemesis"
+                        "name": "Face Nemesis - Story Boss",
+                        "ref": "overview/Face Nemesis/Story Boss"
                     },
                     {
-                        "name": "bosses - Gold Face",
-                        "ref": "overview/bosses/Gold Face"
+                        "name": "Gold Face - Story Boss",
+                        "ref": "overview/Gold Face/Story Boss"
                     },
                     {
-                        "name": "bosses - Jade Face",
-                        "ref": "overview/bosses/Jade Face"
+                        "name": "Jade Face - Story Boss",
+                        "ref": "overview/Jade Face/Story Boss"
                     },
                     {
-                        "name": "bosses - Gadolt",
-                        "ref": "overview/bosses/Gadolt"
+                        "name": "Gadolt - Story Boss",
+                        "ref": "overview/Gadolt/Story Boss"
                     },
                     {
-                        "name": "bosses - Egil",
-                        "ref": "overview/bosses/Egil"
+                        "name": "Egil - Story Boss",
+                        "ref": "overview/Egil/Story Boss"
                     },
                     {
-                        "name": "bosses - Yaldabaoth (Agniratha)",
-                        "ref": "overview/bosses/Yaldabaoth (Agniratha)"
+                        "name": "Yaldabaoth (Agniratha) - Story Boss",
+                        "ref": "overview/Yaldabaoth (Agniratha)/Story Boss"
                     },
                     {
-                        "name": "bosses - Apocrypha Generator",
-                        "ref": "overview/bosses/Apocrypha Generator"
+                        "name": "Apocrypha Generator - Story Boss",
+                        "ref": "overview/Apocrypha Generator/Story Boss"
                     },
                     {
-                        "name": "bosses - Yaldabaoth (Mechonis Core)",
-                        "ref": "overview/bosses/Yaldabaoth (Mechonis Core)"
+                        "name": "Yaldabaoth (Mechonis Core) - Story Boss",
+                        "ref": "overview/Yaldabaoth (Mechonis Core)/Story Boss"
                     },
                     {
-                        "name": "bosses - Zanza (Mechonis Core)",
-                        "ref": "overview/bosses/Zanza (Mechonis Core)"
+                        "name": "Zanza (Mechonis Core) - Story Boss",
+                        "ref": "overview/Zanza (Mechonis Core)/Story Boss"
                     },
                     {
-                        "name": "bosses - Sureny Telethia (Mechonis Core)",
-                        "ref": "overview/bosses/Sureny Telethia (Mechonis Core)"
+                        "name": "Sureny Telethia (Mechonis Core) - Story Boss",
+                        "ref": "overview/Sureny Telethia (Mechonis Core)/Story Boss"
                     },
                     {
-                        "name": "bosses - Sureny Telethia (Colony 6)",
-                        "ref": "overview/bosses/Sureny Telethia (Colony 6)"
+                        "name": "Sureny Telethia (Colony 6) - Story Boss",
+                        "ref": "overview/Sureny Telethia (Colony 6)/Story Boss"
                     },
                     {
-                        "name": "bosses - Sani Telethia",
-                        "ref": "overview/bosses/Sani Telethia"
+                        "name": "Sani Telethia - Story Boss",
+                        "ref": "overview/Sani Telethia/Story Boss"
                     },
                     {
-                        "name": "bosses - Disciple Lorithia",
-                        "ref": "overview/bosses/Disciple Lorithia"
+                        "name": "Disciple Lorithia - Story Boss",
+                        "ref": "overview/Disciple Lorithia/Story Boss"
                     },
                     {
-                        "name": "bosses - Obelis Obart",
-                        "ref": "overview/bosses/Obelis Obart"
+                        "name": "Obelis Obart - Story Boss",
+                        "ref": "overview/Obelis Obart/Story Boss"
                     },
                     {
-                        "name": "bosses - Demon Pavlovsk",
-                        "ref": "overview/bosses/Demon Pavlovsk"
+                        "name": "Demon Pavlovsk - Story Boss",
+                        "ref": "overview/Demon Pavlovsk/Story Boss"
                     },
                     {
-                        "name": "bosses - Master Obart",
-                        "ref": "overview/bosses/Master Obart"
+                        "name": "Master Obart - Story Boss",
+                        "ref": "overview/Master Obart/Story Boss"
                     },
                     {
-                        "name": "bosses - Dragon King Alcar",
-                        "ref": "overview/bosses/Dragon King Alcar"
+                        "name": "Dragon King Alcar - Story Boss",
+                        "ref": "overview/Dragon King Alcar/Story Boss"
                     },
                     {
-                        "name": "bosses - Disciple Dickson",
-                        "ref": "overview/bosses/Disciple Dickson"
+                        "name": "Disciple Dickson - Story Boss",
+                        "ref": "overview/Disciple Dickson/Story Boss"
                     },
                     {
-                        "name": "bosses - Zanza (Memory Space)",
-                        "ref": "overview/bosses/Zanza (Memory Space)"
+                        "name": "Zanza (Memory Space) - Story Boss",
+                        "ref": "overview/Zanza (Memory Space)/Story Boss"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2114,
-                        "y": 973,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "prisonisland1",
@@ -1468,26 +1342,19 @@
                 ],
                 "sections": [
                     {
-                        "name": "HET - High Entia Transporter",
-                        "ref": "prisonisland1/gf/landmarks/HET/High Entia Transporter"
+                        "name": "High Entia Transporter - Landmark",
+                        "ref": "prisonisland1/gf/High Entia Transporter/Landmark"
                     },
                     {
-                        "name": "PG - Prison Gate",
-                        "ref": "prisonisland1/gf/landmarks/PG/Prison Gate"
+                        "name": "Prison Gate - Landmark",
+                        "ref": "prisonisland1/gf/Prison Gate/Landmark"
                     },
                     {
-                        "name": "PT - Prison Terrace",
-                        "ref": "prisonisland1/6f/landmarks/PT/Prison Terrace"
+                        "name": "Prison Terrace - Landmark",
+                        "ref": "prisonisland1/6f/Prison Terrace/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 972,
-                        "y": 645,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "prisonisland2",
@@ -1499,66 +1366,59 @@
                 ],
                 "sections": [
                     {
-                        "name": "BOG - Bridge of Grief",
-                        "ref": "prisonisland2/gf/landmarks/BOG/Bridge of Grief"
+                        "name": "Bridge of Grief - Landmark",
+                        "ref": "prisonisland2/gf/Bridge of Grief/Landmark"
                     },
                     {
-                        "name": "PGS - Prison Gate (Sunken)",
-                        "ref": "prisonisland2/gf/landmarks/PGS/Prison Gate (Sunken)"
+                        "name": "Prison Gate (Sunken) - Landmark",
+                        "ref": "prisonisland2/gf/Prison Gate (Sunken)/Landmark"
                     },
                     {
-                        "name": "ACB - Abnormal Clone Barg",
-                        "ref": "prisonisland2/gf/uniquemonsters/ACB/Abnormal Clone Barg"
+                        "name": "Abnormal Clone Barg - Unique Monster",
+                        "ref": "prisonisland2/gf/Abnormal Clone Barg/Unique Monster"
                     },
                     {
-                        "name": "MCB - Majestic Clone Barg",
-                        "ref": "prisonisland2/gf/uniquemonsters/MCB/Majestic Clone Barg"
+                        "name": "Majestic Clone Barg - Unique Monster",
+                        "ref": "prisonisland2/gf/Majestic Clone Barg/Unique Monster"
                     },
                     {
-                        "name": "AM - Ageless Moabit",
-                        "ref": "prisonisland2/gf/uniquemonsters/AM/Ageless Moabit"
+                        "name": "Ageless Moabit - Unique Monster",
+                        "ref": "prisonisland2/gf/Ageless Moabit/Unique Monster"
                     },
                     {
-                        "name": "SI - Serene Imlaly",
-                        "ref": "prisonisland2/1f/uniquemonsters/SI/Serene Imlaly"
+                        "name": "Serene Imlaly - Unique Monster",
+                        "ref": "prisonisland2/1f/Serene Imlaly/Unique Monster"
                     },
                     {
-                        "name": "CA - Cold Ageshu",
-                        "ref": "prisonisland2/1f/uniquemonsters/CA/Cold Ageshu"
+                        "name": "Cold Ageshu - Unique Monster",
+                        "ref": "prisonisland2/1f/Cold Ageshu/Unique Monster"
                     },
                     {
-                        "name": "IH - Inferno Heinrich",
-                        "ref": "prisonisland2/1f/uniquemonsters/IH/Inferno Heinrich"
+                        "name": "Inferno Heinrich - Unique Monster",
+                        "ref": "prisonisland2/1f/Inferno Heinrich/Unique Monster"
                     },
                     {
-                        "name": "ET - Empty Throne",
-                        "ref": "prisonisland2/3f/landmarks/ET/Empty Throne"
+                        "name": "Empty Throne - Landmark",
+                        "ref": "prisonisland2/3f/Empty Throne/Landmark"
                     },
                     {
-                        "name": "FA - Fiendish Auburn",
-                        "ref": "prisonisland2/4f/uniquemonsters/FA/Fiendish Auburn"
+                        "name": "Fiendish Auburn - Unique Monster",
+                        "ref": "prisonisland2/4f/Fiendish Auburn/Unique Monster"
                     },
                     {
-                        "name": "GC - Gondorl Cathedral",
-                        "ref": "prisonisland2/5f/landmarks/GC/Gondorl Cathedral"
+                        "name": "Gondorl Cathedral - Landmark",
+                        "ref": "prisonisland2/5f/Gondorl Cathedral/Landmark"
                     },
                     {
-                        "name": "MG - Masterful Gigapur",
-                        "ref": "prisonisland2/5f/uniquemonsters/MG/Masterful Gigapur"
+                        "name": "Masterful Gigapur - Unique Monster",
+                        "ref": "prisonisland2/5f/Masterful Gigapur/Unique Monster"
                     },
                     {
-                        "name": "PTS - Prison Terrace (Sunken)",
-                        "ref": "prisonisland2/6f/landmarks/PTS/Prison Terrace (Sunken)"
+                        "name": "Prison Terrace (Sunken) - Landmark",
+                        "ref": "prisonisland2/6f/Prison Terrace (Sunken)/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 1248,
-                        "y": 1322,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "satorlmarsh",
@@ -1570,94 +1430,87 @@
                 ],
                 "sections": [
                     {
-                        "name": "KW - Kelsher Wetland",
-                        "ref": "satorlmarsh/landmarks/KW/Kelsher Wetland"
+                        "name": "Kelsher Wetland - Landmark",
+                        "ref": "satorlmarsh/Kelsher Wetland/Landmark"
                     },
                     {
-                        "name": "NMC - Nopon Merchant Camp",
-                        "ref": "satorlmarsh/landmarks/NMC/Nopon Merchant Camp"
+                        "name": "Nopon Merchant Camp - Landmark",
+                        "ref": "satorlmarsh/Nopon Merchant Camp/Landmark"
                     },
                     {
-                        "name": "CT - Crown Tree",
-                        "ref": "satorlmarsh/landmarks/CT/Crown Tree"
+                        "name": "Crown Tree - Landmark",
+                        "ref": "satorlmarsh/Crown Tree/Landmark"
                     },
                     {
-                        "name": "SO - Silent Obelisk",
-                        "ref": "satorlmarsh/landmarks/SO/Silent Obelisk"
+                        "name": "Silent Obelisk - Landmark",
+                        "ref": "satorlmarsh/Silent Obelisk/Landmark"
                     },
                     {
-                        "name": "GO - Glowing Obelisk",
-                        "ref": "satorlmarsh/landmarks/GO/Glowing Obelisk"
+                        "name": "Glowing Obelisk - Landmark",
+                        "ref": "satorlmarsh/Glowing Obelisk/Landmark"
                     },
                     {
-                        "name": "SS - Sororal Statues",
-                        "ref": "satorlmarsh/landmarks/SS/Sororal Statues"
+                        "name": "Sororal Statues - Landmark",
+                        "ref": "satorlmarsh/Sororal Statues/Landmark"
                     },
                     {
-                        "name": "SS - Statue Summit",
-                        "ref": "satorlmarsh/landmarks/SS/Statue Summit"
+                        "name": "Statue Summit - Landmark",
+                        "ref": "satorlmarsh/Statue Summit/Landmark"
                     },
                     {
-                        "name": "SP - Shining Pond",
-                        "ref": "satorlmarsh/landmarks/SP/Shining Pond"
+                        "name": "Shining Pond - Landmark",
+                        "ref": "satorlmarsh/Shining Pond/Landmark"
                     },
                     {
-                        "name": "EP - Eternal Palsadia",
-                        "ref": "satorlmarsh/uniquemonsters/EP/Eternal Palsadia"
+                        "name": "Eternal Palsadia - Unique Monster",
+                        "ref": "satorlmarsh/Eternal Palsadia/Unique Monster"
                     },
                     {
-                        "name": "CB - Cautious Balteid",
-                        "ref": "satorlmarsh/uniquemonsters/CB/Cautious Balteid"
+                        "name": "Cautious Balteid - Unique Monster",
+                        "ref": "satorlmarsh/Cautious Balteid/Unique Monster"
                     },
                     {
-                        "name": "AF - Amber Fischer",
-                        "ref": "satorlmarsh/uniquemonsters/AF/Amber Fischer"
+                        "name": "Amber Fischer - Unique Monster",
+                        "ref": "satorlmarsh/Amber Fischer/Unique Monster"
                     },
                     {
-                        "name": "SZ - Swift Zektol",
-                        "ref": "satorlmarsh/uniquemonsters/SZ/Swift Zektol"
+                        "name": "Swift Zektol - Unique Monster",
+                        "ref": "satorlmarsh/Swift Zektol/Unique Monster"
                     },
                     {
-                        "name": "ID - Indomitable Daulton",
-                        "ref": "satorlmarsh/uniquemonsters/ID/Indomitable Daulton"
+                        "name": "Indomitable Daulton - Unique Monster",
+                        "ref": "satorlmarsh/Indomitable Daulton/Unique Monster"
                     },
                     {
-                        "name": "SW - Stormy Widardun",
-                        "ref": "satorlmarsh/uniquemonsters/SW/Stormy Widardun"
+                        "name": "Stormy Widardun - Unique Monster",
+                        "ref": "satorlmarsh/Stormy Widardun/Unique Monster"
                     },
                     {
-                        "name": "RG - Reckless Godwin",
-                        "ref": "satorlmarsh/uniquemonsters/RG/Reckless Godwin"
+                        "name": "Reckless Godwin - Unique Monster",
+                        "ref": "satorlmarsh/Reckless Godwin/Unique Monster"
                     },
                     {
-                        "name": "TF - Tumultuous Felix",
-                        "ref": "satorlmarsh/uniquemonsters/TF/Tumultuous Felix"
+                        "name": "Tumultuous Felix - Unique Monster",
+                        "ref": "satorlmarsh/Tumultuous Felix/Unique Monster"
                     },
                     {
-                        "name": "AC - Aggressive Cornelius",
-                        "ref": "satorlmarsh/uniquemonsters/AC/Aggressive Cornelius"
+                        "name": "Aggressive Cornelius - Unique Monster",
+                        "ref": "satorlmarsh/Aggressive Cornelius/Unique Monster"
                     },
                     {
-                        "name": "VY - Veteran Yozel",
-                        "ref": "satorlmarsh/uniquemonsters/VY/Veteran Yozel"
+                        "name": "Veteran Yozel - Unique Monster",
+                        "ref": "satorlmarsh/Veteran Yozel/Unique Monster"
                     },
                     {
-                        "name": "SS - Sunlight Schvaik",
-                        "ref": "satorlmarsh/uniquemonsters/SS/Sunlight Schvaik"
+                        "name": "Sunlight Schvaik - Unique Monster",
+                        "ref": "satorlmarsh/Sunlight Schvaik/Unique Monster"
                     },
                     {
-                        "name": "DA - Despotic Arsene",
-                        "ref": "satorlmarsh/uniquemonsters/DA/Despotic Arsene"
+                        "name": "Despotic Arsene - Unique Monster",
+                        "ref": "satorlmarsh/Despotic Arsene/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2056,
-                        "y": 2382,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "swordvalley",
@@ -1669,86 +1522,79 @@
                 ],
                 "sections": [
                     {
-                        "name": "BT - Bionis Thumb",
-                        "ref": "swordvalley/landmarks/BT/Bionis Thumb"
+                        "name": "Bionis Thumb - Landmark",
+                        "ref": "swordvalley/Bionis Thumb/Landmark"
                     },
                     {
-                        "name": "SC - Supply Convoy",
-                        "ref": "swordvalley/landmarks/SC/Supply Convoy"
+                        "name": "Supply Convoy - Landmark",
+                        "ref": "swordvalley/Supply Convoy/Landmark"
                     },
                     {
-                        "name": "GF - Ged Fortress",
-                        "ref": "swordvalley/landmarks/GF/Ged Fortress"
+                        "name": "Ged Fortress - Landmark",
+                        "ref": "swordvalley/Ged Fortress/Landmark"
                     },
                     {
-                        "name": "DO - Dolgan Outpost",
-                        "ref": "swordvalley/landmarks/DO/Dolgan Outpost"
+                        "name": "Dolgan Outpost - Landmark",
+                        "ref": "swordvalley/Dolgan Outpost/Landmark"
                     },
                     {
-                        "name": "ECB - Enalda Control Base",
-                        "ref": "swordvalley/landmarks/ECB/Enalda Control Base"
+                        "name": "Enalda Control Base - Landmark",
+                        "ref": "swordvalley/Enalda Control Base/Landmark"
                     },
                     {
-                        "name": "HMD - Heavy Machine Depot",
-                        "ref": "swordvalley/landmarks/HMD/Heavy Machine Depot"
+                        "name": "Heavy Machine Depot - Landmark",
+                        "ref": "swordvalley/Heavy Machine Depot/Landmark"
                     },
                     {
-                        "name": "CTSV - Control Tower (Sword Valley)",
-                        "ref": "swordvalley/landmarks/CTSV/Control Tower (Sword Valley)"
+                        "name": "Control Tower (Sword Valley) - Landmark",
+                        "ref": "swordvalley/Control Tower (Sword Valley)/Landmark"
                     },
                     {
-                        "name": "RT - Radio Tower",
-                        "ref": "swordvalley/landmarks/RT/Radio Tower"
+                        "name": "Radio Tower - Landmark",
+                        "ref": "swordvalley/Radio Tower/Landmark"
                     },
                     {
-                        "name": "FRE - Fortress Rear Entrance",
-                        "ref": "swordvalley/landmarks/FRE/Fortress Rear Entrance"
+                        "name": "Fortress Rear Entrance - Landmark",
+                        "ref": "swordvalley/Fortress Rear Entrance/Landmark"
                     },
                     {
-                        "name": "MW - Monado Wound",
-                        "ref": "swordvalley/landmarks/MW/Monado Wound"
+                        "name": "Monado Wound - Landmark",
+                        "ref": "swordvalley/Monado Wound/Landmark"
                     },
                     {
-                        "name": "PP - Prudent Purson",
-                        "ref": "swordvalley/uniquemonsters/PP/Prudent Purson"
+                        "name": "Prudent Purson - Unique Monster",
+                        "ref": "swordvalley/Prudent Purson/Unique Monster"
                     },
                     {
-                        "name": "TM - Tranquil Morax",
-                        "ref": "swordvalley/uniquemonsters/TM/Tranquil Morax"
+                        "name": "Tranquil Morax - Unique Monster",
+                        "ref": "swordvalley/Tranquil Morax/Unique Monster"
                     },
                     {
-                        "name": "DI - Defective Ipos",
-                        "ref": "swordvalley/uniquemonsters/DI/Defective Ipos"
+                        "name": "Defective Ipos - Unique Monster",
+                        "ref": "swordvalley/Defective Ipos/Unique Monster"
                     },
                     {
-                        "name": "BA - Benevolent Aim",
-                        "ref": "swordvalley/uniquemonsters/BA/Benevolent Aim"
+                        "name": "Benevolent Aim - Unique Monster",
+                        "ref": "swordvalley/Benevolent Aim/Unique Monster"
                     },
                     {
-                        "name": "MN - Mischievious Naberius",
-                        "ref": "swordvalley/uniquemonsters/MN/Mischievious Naberius"
+                        "name": "Mischievious Naberius - Unique Monster",
+                        "ref": "swordvalley/Mischievious Naberius/Unique Monster"
                     },
                     {
-                        "name": "FL - Fate Labolas",
-                        "ref": "swordvalley/uniquemonsters/FL/Fate Labolas"
+                        "name": "Fate Labolas - Unique Monster",
+                        "ref": "swordvalley/Fate Labolas/Unique Monster"
                     },
                     {
-                        "name": "KB - Kamikaze Bune",
-                        "ref": "swordvalley/uniquemonsters/KB/Kamikaze Bune"
+                        "name": "Kamikaze Bune - Unique Monster",
+                        "ref": "swordvalley/Kamikaze Bune/Unique Monster"
                     },
                     {
-                        "name": "LR - Lightning Ronove",
-                        "ref": "swordvalley/uniquemonsters/LR/Lightning Ronove"
+                        "name": "Lightning Ronove - Unique Monster",
+                        "ref": "swordvalley/Lightning Ronove/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2341,
-                        "y": 132,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "tephracave",
@@ -1760,102 +1606,95 @@
                 ],
                 "sections": [
                     {
-                        "name": "TP - Tephra Path",
-                        "ref": "tephracave/gf/landmarks/TP/Tephra Path"
+                        "name": "Tephra Path - Landmark",
+                        "ref": "tephracave/gf/Tephra Path/Landmark"
                     },
                     {
-                        "name": "MMR - Mag Mell Ruins",
-                        "ref": "tephracave/gf/landmarks/MMR/Mag Mell Ruins"
+                        "name": "Mag Mell Ruins - Landmark",
+                        "ref": "tephracave/gf/Mag Mell Ruins/Landmark"
                     },
                     {
-                        "name": "RE - Rear Entrance",
-                        "ref": "tephracave/gf/landmarks/RE/Rear Entrance"
+                        "name": "Rear Entrance - Landmark",
+                        "ref": "tephracave/gf/Rear Entrance/Landmark"
                     },
                     {
-                        "name": "SoG - Spring of Grief",
-                        "ref": "tephracave/gf/landmarks/SoG/Spring of Grief"
+                        "name": "Spring of Grief - Landmark",
+                        "ref": "tephracave/gf/Spring of Grief/Landmark"
                     },
                     {
-                        "name": "CB - Cellar Bugworm",
-                        "ref": "tephracave/gf/uniquemonsters/CB/Cellar Bugworm"
+                        "name": "Cellar Bugworm - Unique Monster",
+                        "ref": "tephracave/gf/Cellar Bugworm/Unique Monster"
                     },
                     {
-                        "name": "WG - Wallslide Gwynry",
-                        "ref": "tephracave/gf/uniquemonsters/WG/Wallslide Gwynry"
+                        "name": "Wallslide Gwynry - Unique Monster",
+                        "ref": "tephracave/gf/Wallslide Gwynry/Unique Monster"
                     },
                     {
-                        "name": "MP - Mining Patrichev",
-                        "ref": "tephracave/gf/uniquemonsters/MP/Mining Patrichev"
+                        "name": "Mining Patrichev - Unique Monster",
+                        "ref": "tephracave/gf/Mining Patrichev/Unique Monster"
                     },
                     {
-                        "name": "SK - Solid Konev",
-                        "ref": "tephracave/gf/uniquemonsters/SK/Solid Konev"
+                        "name": "Solid Konev - Unique Monster",
+                        "ref": "tephracave/gf/Solid Konev/Unique Monster"
                     },
                     {
-                        "name": "RG - Reckless Galdon",
-                        "ref": "tephracave/gf/uniquemonsters/RG/Reckless Galdon"
+                        "name": "Reckless Galdon - Unique Monster",
+                        "ref": "tephracave/gf/Reckless Galdon/Unique Monster"
                     },
                     {
-                        "name": "JB - Judicious Bunnitzol",
-                        "ref": "tephracave/gf/uniquemonsters/JB/Judicious Bunnitzol"
+                        "name": "Judicious Bunnitzol - Unique Monster",
+                        "ref": "tephracave/gf/Judicious Bunnitzol/Unique Monster"
                     },
                     {
-                        "name": "VL - Vilia Lake",
-                        "ref": "tephracave/1f/landmarks/VL/Vilia Lake"
+                        "name": "Vilia Lake - Landmark",
+                        "ref": "tephracave/1f/Vilia Lake/Landmark"
                     },
                     {
-                        "name": "BT - Bafalgar Tomb",
-                        "ref": "tephracave/1f/landmarks/BT/Bafalgar Tomb"
+                        "name": "Bafalgar Tomb - Landmark",
+                        "ref": "tephracave/1f/Bafalgar Tomb/Landmark"
                     },
                     {
-                        "name": "GE - Gluttonous Eugen",
-                        "ref": "tephracave/1f/uniquemonsters/GE/Gluttonous Eugen"
+                        "name": "Gluttonous Eugen - Unique Monster",
+                        "ref": "tephracave/1f/Gluttonous Eugen/Unique Monster"
                     },
                     {
-                        "name": "PS - Plump Sprahda",
-                        "ref": "tephracave/1f/uniquemonsters/PS/Plump Sprahda"
+                        "name": "Plump Sprahda - Unique Monster",
+                        "ref": "tephracave/1f/Plump Sprahda/Unique Monster"
                     },
                     {
-                        "name": "HW - HeavenlyWindow",
-                        "ref": "tephracave/2f/landmarks/HW/HeavenlyWindow"
+                        "name": "HeavenlyWindow - Landmark",
+                        "ref": "tephracave/2f/HeavenlyWindow/Landmark"
                     },
                     {
-                        "name": "MV - Musical Vanflare",
-                        "ref": "tephracave/2f/uniquemonsters/MV/Musical Vanflare"
+                        "name": "Musical Vanflare - Unique Monster",
+                        "ref": "tephracave/2f/Musical Vanflare/Unique Monster"
                     },
                     {
-                        "name": "DT - Dazzling Tolosnia",
-                        "ref": "tephracave/2f/uniquemonsters/DT/Dazzling Tolosnia"
+                        "name": "Dazzling Tolosnia - Unique Monster",
+                        "ref": "tephracave/2f/Dazzling Tolosnia/Unique Monster"
                     },
                     {
-                        "name": "PT - Protective Torquidon",
-                        "ref": "tephracave/2f/uniquemonsters/PT/Protective Torquidon"
+                        "name": "Protective Torquidon - Unique Monster",
+                        "ref": "tephracave/2f/Protective Torquidon/Unique Monster"
                     },
                     {
-                        "name": "EG - Erratic Goliante",
-                        "ref": "tephracave/2f/uniquemonsters/EG/Erratic Goliante"
+                        "name": "Erratic Goliante - Unique Monster",
+                        "ref": "tephracave/2f/Erratic Goliante/Unique Monster"
                     },
                     {
-                        "name": "RZ - Reckless Zanden",
-                        "ref": "tephracave/2f/uniquemonsters/RZ/Reckless Zanden"
+                        "name": "Reckless Zanden - Unique Monster",
+                        "ref": "tephracave/2f/Reckless Zanden/Unique Monster"
                     },
                     {
-                        "name": "FG - Firework Geldesia",
-                        "ref": "tephracave/2f/uniquemonsters/FG/Firework Geldesia"
+                        "name": "Firework Geldesia - Unique Monster",
+                        "ref": "tephracave/2f/Firework Geldesia/Unique Monster"
                     },
                     {
-                        "name": "LP - Leg Pass",
-                        "ref": "tephracave/3f/landmarks/LP/Leg Pass"
+                        "name": "Leg Pass - Landmark",
+                        "ref": "tephracave/3f/Leg Pass/Landmark"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 12,
-                        "y": 225,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             },
             {
                 "name": "valakmountain",
@@ -1867,114 +1706,107 @@
                 ],
                 "sections": [
                     {
-                        "name": "NC - Nopon Camp",
-                        "ref": "valakmountain/ll/landmarks/NC/Nopon Camp"
+                        "name": "Nopon Camp - Landmark",
+                        "ref": "valakmountain/ll/Nopon Camp/Landmark"
                     },
                     {
-                        "name": "HC - Harict Chapel",
-                        "ref": "valakmountain/ll/landmarks/HC/Harict Chapel"
+                        "name": "Harict Chapel - Landmark",
+                        "ref": "valakmountain/ll/Harict Chapel/Landmark"
                     },
                     {
-                        "name": "LC - Lava Cave",
-                        "ref": "valakmountain/ll/landmarks/LC/Lava Cave"
+                        "name": "Lava Cave - Landmark",
+                        "ref": "valakmountain/ll/Lava Cave/Landmark"
                     },
                     {
-                        "name": "LLC - La Luz Church",
-                        "ref": "valakmountain/ll/landmarks/LLC/La Luz Church"
+                        "name": "La Luz Church - Landmark",
+                        "ref": "valakmountain/ll/La Luz Church/Landmark"
                     },
                     {
-                        "name": "NT - Nofol Tower",
-                        "ref": "valakmountain/ll/landmarks/NT/Nofol Tower"
+                        "name": "Nofol Tower - Landmark",
+                        "ref": "valakmountain/ll/Nofol Tower/Landmark"
                     },
                     {
-                        "name": "BW - Bionis Wrist",
-                        "ref": "valakmountain/ll/landmarks/BW/Bionis Wrist"
+                        "name": "Bionis Wrist - Landmark",
+                        "ref": "valakmountain/ll/Bionis Wrist/Landmark"
                     },
                     {
-                        "name": "AB - Agile Barbatos",
-                        "ref": "valakmountain/ll/uniquemonsters/AB/Agile Barbatos"
+                        "name": "Agile Barbatos - Unique Monster",
+                        "ref": "valakmountain/ll/Agile Barbatos/Unique Monster"
                     },
                     {
-                        "name": "BV - Banquet Vassago",
-                        "ref": "valakmountain/ll/uniquemonsters/BV/Banquet Vassago"
+                        "name": "Banquet Vassago - Unique Monster",
+                        "ref": "valakmountain/ll/Banquet Vassago/Unique Monster"
                     },
                     {
-                        "name": "HG - Hidden Gamigin",
-                        "ref": "valakmountain/ll/uniquemonsters/HG/Hidden Gamigin"
+                        "name": "Hidden Gamigin - Unique Monster",
+                        "ref": "valakmountain/ll/Hidden Gamigin/Unique Monster"
                     },
                     {
-                        "name": "EW - Exposure Wolfol",
-                        "ref": "valakmountain/ll/uniquemonsters/EW/Exposure Wolfol"
+                        "name": "Exposure Wolfol - Unique Monster",
+                        "ref": "valakmountain/ll/Exposure Wolfol/Unique Monster"
                     },
                     {
-                        "name": "MP - Moonlight Paimon",
-                        "ref": "valakmountain/ll/uniquemonsters/MP/Moonlight Paimon"
+                        "name": "Moonlight Paimon - Unique Monster",
+                        "ref": "valakmountain/ll/Moonlight Paimon/Unique Monster"
                     },
                     {
-                        "name": "GB - Glorious Buer",
-                        "ref": "valakmountain/ll/uniquemonsters/GB/Glorious Buer"
+                        "name": "Glorious Buer - Unique Monster",
+                        "ref": "valakmountain/ll/Glorious Buer/Unique Monster"
                     },
                     {
-                        "name": "BS - Barbaric Sitri",
-                        "ref": "valakmountain/ll/uniquemonsters/BS/Barbaric Sitri"
+                        "name": "Barbaric Sitri - Unique Monster",
+                        "ref": "valakmountain/ll/Barbaric Sitri/Unique Monster"
                     },
                     {
-                        "name": "BB - Blizzard Belgazas",
-                        "ref": "valakmountain/ll/uniquemonsters/BB/Blizzard Belgazas"
+                        "name": "Blizzard Belgazas - Unique Monster",
+                        "ref": "valakmountain/ll/Blizzard Belgazas/Unique Monster"
                     },
                     {
-                        "name": "CR - Conflagrant Raxeal",
-                        "ref": "valakmountain/ll/uniquemonsters/CR/Conflagrant Raxeal"
+                        "name": "Conflagrant Raxeal - Unique Monster",
+                        "ref": "valakmountain/ll/Conflagrant Raxeal/Unique Monster"
                     },
                     {
-                        "name": "ZP - Zokhed Pass",
-                        "ref": "valakmountain/ul/landmarks/ZP/Zokhed Pass"
+                        "name": "Zokhed Pass - Landmark",
+                        "ref": "valakmountain/ul/Zokhed Pass/Landmark"
                     },
                     {
-                        "name": "MW - Mechonis Wound",
-                        "ref": "valakmountain/ul/landmarks/MW/Mechonis Wound"
+                        "name": "Mechonis Wound - Landmark",
+                        "ref": "valakmountain/ul/Mechonis Wound/Landmark"
                     },
                     {
-                        "name": "HB - Hollow Bone",
-                        "ref": "valakmountain/ul/landmarks/HB/Hollow Bone"
+                        "name": "Hollow Bone - Landmark",
+                        "ref": "valakmountain/ul/Hollow Bone/Landmark"
                     },
                     {
-                        "name": "BP - Befalgar Pedestal",
-                        "ref": "valakmountain/ul/landmarks/BP/Befalgar Pedestal"
+                        "name": "Befalgar Pedestal - Landmark",
+                        "ref": "valakmountain/ul/Befalgar Pedestal/Landmark"
                     },
                     {
-                        "name": "TSS - Three Sage Summit",
-                        "ref": "valakmountain/ul/landmarks/TSS/Three Sage Summit"
+                        "name": "Three Sage Summit - Landmark",
+                        "ref": "valakmountain/ul/Three Sage Summit/Landmark"
                     },
                     {
-                        "name": "FM - Final Marcus",
-                        "ref": "valakmountain/ul/uniquemonsters/FM/Final Marcus"
+                        "name": "Final Marcus - Unique Monster",
+                        "ref": "valakmountain/ul/Final Marcus/Unique Monster"
                     },
                     {
-                        "name": "VB - Vague Barbas",
-                        "ref": "valakmountain/ul/uniquemonsters/VB/Vague Barbas"
+                        "name": "Vague Barbas - Unique Monster",
+                        "ref": "valakmountain/ul/Vague Barbas/Unique Monster"
                     },
                     {
-                        "name": "WA - Wandering Amon",
-                        "ref": "valakmountain/ul/uniquemonsters/WA/Wandering Amon"
+                        "name": "Wandering Amon - Unique Monster",
+                        "ref": "valakmountain/ul/Wandering Amon/Unique Monster"
                     },
                     {
-                        "name": "NSG - North Star Gusion",
-                        "ref": "valakmountain/ul/uniquemonsters/NSG/North Star Gusion"
+                        "name": "North Star Gusion - Unique Monster",
+                        "ref": "valakmountain/ul/North Star Gusion/Unique Monster"
                     },
                     {
-                        "name": "AA - Avalanche Abaasy",
-                        "ref": "valakmountain/ul/uniquemonsters/AA/Avalanche Abaasy"
+                        "name": "Avalanche Abaasy - Unique Monster",
+                        "ref": "valakmountain/ul/Avalanche Abaasy/Unique Monster"
                     }
                 ],
-                "map_locations": [
-                    {
-                        "map": "Overworld",
-                        "x": 2224,
-                        "y": 1275,
-                        "size": 6
-                    }
-                ]
+                "map_locations": []
             }
         ]
     }

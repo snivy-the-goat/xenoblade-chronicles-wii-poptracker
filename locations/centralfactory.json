@@ -18,151 +18,94 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Port Terminal",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "PT",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Port Terminal",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 2304,
-                                        "y": 552,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "CTCF",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Control Tower (Central Factory)",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1320,
-                                        "y": 532,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     },
                     {
-                        "name": "uniquemonsters",
+                        "name": "Control Tower (Central Factory)",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "TG",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Temporal Gawain",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1677,
-                                        "y": 34,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "FL",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Faithful Lancelot",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 710,
-                                        "y": 1687,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "BV",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Beautiful Vagul",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 230,
-                                        "y": 1489,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Temporal Gawain",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Faithful Lancelot",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Beautiful Vagul",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -176,40 +119,22 @@
                 ],
                 "children": [
                     {
-                        "name": "uniquemonsters",
+                        "name": "Mild Florence",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "MF",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Mild Florence",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1243,
-                                        "y": 890,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -223,126 +148,76 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Central Warehouse Lift",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "CWL",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Central Warehouse Lift",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 125,
-                                        "y": 790,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "FV",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Factory Vent",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 78,
-                                        "y": 1335,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     },
                     {
-                        "name": "uniquemonsters",
+                        "name": "Factory Vent",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "VF",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Venerable Focalor",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1245,
-                                        "y": 1262,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "SG",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Synchronised Gaheris",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 2101,
-                                        "y": 213,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Venerable Focalor",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Synchronised Gaheris",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -356,151 +231,94 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Tower Boarding Gate",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "TBG",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Tower Boarding Gate",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1568,
-                                        "y": 1729,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "RC",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Regeneration Control",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 2002,
-                                        "y": 1302,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     },
                     {
-                        "name": "uniquemonsters",
+                        "name": "Regeneration Control",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "SL",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Sinful Lamorak",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 382,
-                                        "y": 1969,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "BP",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Balanced Palamedes",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 254,
-                                        "y": 284,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "MM",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Magestic Mordred",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 2244,
-                                        "y": 2444,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Sinful Lamorak",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Balanced Palamedes",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Magestic Mordred",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -514,40 +332,22 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Agniratha Transporter",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "AT",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Agniratha Transporter",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 259,
-                                        "y": 1460,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -561,65 +361,40 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Ventilation Conduit",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "VC",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Ventilation Conduit",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 1549,
-                                        "y": 1599,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "BTA",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Bridge to Apocrypha",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "centralfactory",
-                                        "x": 982,
-                                        "y": 483,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Bridge to Apocrypha",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             }

@@ -18,101 +18,58 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Tomb Approach",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "TA",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Tomb Approach",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 676,
-                                        "y": 1657,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "SC",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Sealed Chamber",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1034,
-                                        "y": 601,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     },
                     {
-                        "name": "uniquemonsters",
+                        "name": "Sealed Chamber",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "FJ",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Furious Jozan",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 2010,
-                                        "y": 2117,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Furious Jozan",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -126,65 +83,40 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Ceremony Hall",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "CH",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Ceremony Hall",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1150,
-                                        "y": 594,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "TRP",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Tomb Robber Pool",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1160,
-                                        "y": 1615,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Tomb Robber Pool",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             },
@@ -198,101 +130,58 @@
                 ],
                 "children": [
                     {
-                        "name": "landmarks",
+                        "name": "Valley of Emperors",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "VOE",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Valley of Emperors",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1640,
-                                        "y": 1343,
-                                        "size": 6
-                                    }
-                                ]
-                            },
-                            {
-                                "name": "TOTB",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Tower of Trials - Bridge",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1582,
-                                        "y": 514,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
                     },
                     {
-                        "name": "uniquemonsters",
+                        "name": "Tower of Trials - Bridge",
                         "chest_unopened_img": "/images/items/close.png",
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
                         ],
-                        "children": [
+                        "sections": [
                             {
-                                "name": "CA",
-                                "chest_unopened_img": "/images/items/close.png",
-                                "chest_opened_img": "/images/items/open.png",
-                                "overlay_background": "#000000",
-                                "access_rules": [
-                                    " "
-                                ],
-                                "sections": [
-                                    {
-                                        "name": "Calm Anzabi",
-                                        "access_rules": [],
-                                        "visibility_rules": [],
-                                        "item_count": 1
-                                    }
-                                ],
-                                "map_locations": [
-                                    {
-                                        "map": "highentiatomb",
-                                        "x": 1198,
-                                        "y": 2012,
-                                        "size": 6
-                                    }
-                                ]
+                                "name": "Landmark",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
                             }
-                        ]
+                        ],
+                        "map_locations": []
+                    },
+                    {
+                        "name": "Calm Anzabi",
+                        "chest_unopened_img": "/images/items/close.png",
+                        "chest_opened_img": "/images/items/open.png",
+                        "overlay_background": "#000000",
+                        "access_rules": [
+                            " "
+                        ],
+                        "sections": [
+                            {
+                                "name": "Unique Monster",
+                                "access_rules": [],
+                                "visibility_rules": [],
+                                "item_count": 1
+                            }
+                        ],
+                        "map_locations": []
                     }
                 ]
             }

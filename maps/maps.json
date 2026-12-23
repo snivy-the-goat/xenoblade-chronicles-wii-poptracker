@@ -1,146 +1,236 @@
 [
-    {
-        "name": "agniratha",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/agniratha.png"
-    },
-    {
-        "name": "alcamoth",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/alcamoth.png"
-    },
-    {
-        "name": "bionisinterior1",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/bionisinterior1.png"
-    },
-    {
-        "name": "bionisinterior2",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/bionisinterior2.png"
-    },
-    {
-        "name": "bionisleg",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/bionisleg.png"
-    },
-    {
-        "name": "centralfactory",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/centralfactory.png"
-    },
-    {
-        "name": "colony6",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/colony6.png"
-    },
-    {
-        "name": "colony9",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/colony9.png"
-    },
-    {
-        "name": "erythsea",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/erythsea.png"
-    },
-    {
-        "name": "ethermine",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/ethermine.png"
-    },
-    {
-        "name": "fallenarm",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/fallenarm.png"
-    },
-    {
-        "name": "frontiervillage",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/frontiervillage.png"
-    },
-    {
-        "name": "galahadfortress",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/galahadfortress.png"
-    },
-    {
-        "name": "highentiatomb",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/highentiatomb.png"
-    },
-    {
-        "name": "maknaforest",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/maknaforest.png"
-    },
-    {
-        "name": "mechonisfield",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/mechonisfield.png"
-    },
-    {
-        "name": "memoryspace",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/memoryspace.png"
-    },
-    {
-        "name": "overview",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/overview.png"
-    },
-    {
-        "name": "prisonisland1",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/prisonisland1.png"
-    },
-    {
-        "name": "prisonisland2",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/prisonisland2.png"
-    },
-    {
-        "name": "satorlmarsh",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/satorlmarsh.png"
-    },
-    {
-        "name": "swordvalley",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/swordvalley.png"
-    },
-    {
-        "name": "tephracave",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/tephracave.png"
-    },
-    {
-        "name": "valakmountain",
-        "location_size": 6,
-        "location_border_thickness": 1,
-        "img": "images/maps/valakmountain.png"
-    }
+	{
+		"name": "agniratha_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_1F.png"
+	},
+	{
+		"name": "agniratha_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_2F.png"
+	},
+	{
+		"name": "agniratha_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_3F.png"
+	},
+	{
+		"name": "agniratha_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_GF.png"
+	},
+	{
+		"name": "agniratha_mc",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Agniratha_MC.png"
+	},
+	{
+		"name": "alcamoth_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_1F.png"
+	},
+	{
+		"name": "alcamoth_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_2F.png"
+	},
+	{
+		"name": "alcamoth_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Alcamoth_GF.png"
+	},
+	{
+		"name": "areaaffinitymap",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/AreaAffinityMap.png"
+	},
+	{
+		"name": "bionisinterior_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisInterior_LL.png"
+	},
+	{
+		"name": "bionisinterior_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisInterior_UL.png"
+	},
+	{
+		"name": "bionisleg_ll",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisLeg_LL.png"
+	},
+	{
+		"name": "bionisleg_ul",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/BionisLeg_UL.png"
+	},
+	{
+		"name": "centralfactory_1f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_1F.png"
+	},
+	{
+		"name": "centralfactory_2f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_2F.png"
+	},
+	{
+		"name": "centralfactory_3f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_3F.png"
+	},
+	{
+		"name": "centralfactory_4f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_4F.png"
+	},
+	{
+		"name": "centralfactory_5f",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_5F.png"
+	},
+	{
+		"name": "centralfactory_gf",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/CentralFactory_GF.png"
+	},
+	{
+		"name": "colony6",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Colony6.png"
+	},
+	{
+		"name": "colony9",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Colony9.png"
+	},
+	{
+		"name": "erythsea",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ErythSea.png"
+	},
+	{
+		"name": "ethermine",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/EtherMine.png"
+	},
+	{
+		"name": "fallenarm",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FallenArm.png"
+	},
+	{
+		"name": "frontiervillage",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/FrontierVillage.png"
+	},
+	{
+		"name": "galahadfortress",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/GalahadFortress.png"
+	},
+	{
+		"name": "highentiatomb",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/HighEntiaTomb.png"
+	},
+	{
+		"name": "maknaforest",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MaknaForest.png"
+	},
+	{
+		"name": "mechonisfield",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MechonisField.png"
+	},
+	{
+		"name": "memoryspace",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/MemorySpace.png"
+	},
+	{
+		"name": "prisonisland",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIsland.png"
+	},
+	{
+		"name": "prisonislandendgame",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/PrisonIslandEndGame.png"
+	},
+	{
+		"name": "satorlmarsh",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/SatorlMarsh.png"
+	},
+	{
+		"name": "summary",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/Summary.png"
+	},
+	{
+		"name": "swordvalley",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/SwordValley.png"
+	},
+	{
+		"name": "tephracave",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/TephraCave.png"
+	},
+	{
+		"name": "valakmountain",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/ValakMountain.png"
+	},
+	{
+		"name": "map",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/map.png"
+	},
+	{
+		"name": "map_2",
+		"location_size": 6,
+		"location_border_thickness": 1,
+		"img": "images/maps/map_2.png"
+	}
 ]
