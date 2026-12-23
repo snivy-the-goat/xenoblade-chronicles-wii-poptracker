@@ -2,7 +2,7 @@
     {
         "name": "Steel Strike",
         "type": "consumable",
-        "img": "images/items/DunbanSteelStrike.png",
+        "img": "images/items/characters/DunbanSteelStrike.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -16,7 +16,7 @@
     {
         "name": "Behave",
         "type": "consumable",
-        "img": "images/items/RikiBehave.png",
+        "img": "images/items/characters/RikiBehave.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -30,7 +30,7 @@
     {
         "name": "Shield Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaShieldBullet.png",
+        "img": "images/items/characters/SharlaShieldBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -44,7 +44,7 @@
     {
         "name": "Shaker Edge",
         "type": "consumable",
-        "img": "images/items/ShulkShakerEdge.png",
+        "img": "images/items/characters/ShulkShakerEdge.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -58,7 +58,7 @@
     {
         "name": "Power Smash",
         "type": "toggle",
-        "img": "images/items/SevenDoubleBlade.png",
+        "img": "images/items/characters/FioraPowerSmash.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "FioraPowerSmash"
@@ -66,7 +66,7 @@
     {
         "name": "Drive Boost",
         "type": "consumable",
-        "img": "images/items/SharlaDriveBoost.png",
+        "img": "images/items/characters/SharlaDriveBoost.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -80,7 +80,7 @@
     {
         "name": "Peekaboo",
         "type": "consumable",
-        "img": "images/items/RikiPeekaboo.png",
+        "img": "images/items/characters/RikiPeekaboo.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -94,7 +94,7 @@
     {
         "name": "Monado Enchant",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoEnchant.png",
+        "img": "images/items/characters/ShulkMonadoEnchant.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoEnchant"
@@ -102,7 +102,7 @@
     {
         "name": "Peerless",
         "type": "consumable",
-        "img": "images/items/DunbanPeerless.png",
+        "img": "images/items/characters/DunbanPeerless.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -116,7 +116,7 @@
     {
         "name": "Monado Purge",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoPurge.png",
+        "img": "images/items/characters/ShulkMonadoPurge.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoPurge"
@@ -124,7 +124,7 @@
     {
         "name": "Final Flicker",
         "type": "consumable",
-        "img": "images/items/DunbanFinalFlicker.png",
+        "img": "images/items/characters/DunbanFinalFlicker.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -138,7 +138,7 @@
     {
         "name": "Monado Armour",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoArmour.png",
+        "img": "images/items/characters/ShulkMonadoArmour.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoArmour"
@@ -146,7 +146,7 @@
     {
         "name": "Lacerate",
         "type": "toggle",
-        "img": "images/items/DunbanGaleSlash.png",
+        "img": "images/items/characters/FioraLacerate.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "FioraLacerate"
@@ -154,7 +154,7 @@
     {
         "name": "Summon Ice",
         "type": "consumable",
-        "img": "images/items/MeliaSummonIce.png",
+        "img": "images/items/characters/MeliaSummonIce.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -168,7 +168,7 @@
     {
         "name": "Heal Counter",
         "type": "consumable",
-        "img": "images/items/SharlaHealCounter.png",
+        "img": "images/items/characters/SharlaHealCounter.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -182,7 +182,7 @@
     {
         "name": "Cure Round",
         "type": "consumable",
-        "img": "images/items/SharlaCureRound.png",
+        "img": "images/items/characters/SharlaCureRound.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -196,7 +196,7 @@
     {
         "name": "Covert Stance",
         "type": "consumable",
-        "img": "images/items/SharlaCovertStance.png",
+        "img": "images/items/characters/SharlaCovertStance.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -210,7 +210,7 @@
     {
         "name": "Reflection",
         "type": "consumable",
-        "img": "images/items/MeliaReflection.png",
+        "img": "images/items/characters/MeliaReflection.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -224,7 +224,7 @@
     {
         "name": "Zero Gravity",
         "type": "consumable",
-        "img": "images/items/SevenZeroGravity.png",
+        "img": "images/items/characters/SevenZeroGravity.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -238,7 +238,7 @@
     {
         "name": "Summon Earth",
         "type": "consumable",
-        "img": "images/items/MeliaSummonEarth.png",
+        "img": "images/items/characters/MeliaSummonEarth.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -252,7 +252,7 @@
     {
         "name": "Bitey Bitey",
         "type": "consumable",
-        "img": "images/items/RikiBiteyBitey.png",
+        "img": "images/items/characters/RikiBiteyBitey.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -266,7 +266,7 @@
     {
         "name": "Guard Shift",
         "type": "consumable",
-        "img": "images/items/SevenGuardShift.png",
+        "img": "images/items/characters/SevenGuardShift.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -280,7 +280,7 @@
     {
         "name": "Engage",
         "type": "consumable",
-        "img": "images/items/ReynEngage.png",
+        "img": "images/items/characters/ReynEngage.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -294,7 +294,7 @@
     {
         "name": "Starlight Kick",
         "type": "consumable",
-        "img": "images/items/MeliaStarlightKick.png",
+        "img": "images/items/characters/MeliaStarlightKick.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -308,7 +308,7 @@
     {
         "name": "Monado Buster",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoBuster.png",
+        "img": "images/items/characters/ShulkMonadoBuster.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoBuster"
@@ -316,7 +316,7 @@
     {
         "name": "Lock- On",
         "type": "consumable",
-        "img": "images/items/SevenLock-On.png",
+        "img": "images/items/characters/SevenLock-On.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -330,7 +330,7 @@
     {
         "name": "Lariat",
         "type": "consumable",
-        "img": "images/items/ReynLariat.png",
+        "img": "images/items/characters/ReynLariat.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -344,7 +344,7 @@
     {
         "name": "Spirit Breath",
         "type": "consumable",
-        "img": "images/items/DunbanSpiritBreath.png",
+        "img": "images/items/characters/DunbanSpiritBreath.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -358,7 +358,7 @@
     {
         "name": "Rikiis Angry",
         "type": "consumable",
-        "img": "images/items/RikiRikiisAngry.png",
+        "img": "images/items/characters/RikiRikiisAngry.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -372,7 +372,7 @@
     {
         "name": "Sneaky",
         "type": "consumable",
-        "img": "images/items/RikiSneaky.png",
+        "img": "images/items/characters/RikiSneaky.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -386,7 +386,7 @@
     {
         "name": "Summon Flare",
         "type": "consumable",
-        "img": "images/items/MeliaSummonFlare.png",
+        "img": "images/items/characters/MeliaSummonFlare.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -400,7 +400,7 @@
     {
         "name": "Thunder",
         "type": "consumable",
-        "img": "images/items/DunbanThunder.png",
+        "img": "images/items/characters/DunbanThunder.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -414,7 +414,7 @@
     {
         "name": "Tantrum",
         "type": "consumable",
-        "img": "images/items/RikiTantrum.png",
+        "img": "images/items/characters/RikiTantrum.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -428,7 +428,7 @@
     {
         "name": "Guard Shift",
         "type": "consumable",
-        "img": "images/items/ReynGuardShift.png",
+        "img": "images/items/characters/ReynGuardShift.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -442,7 +442,7 @@
     {
         "name": "Heat Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaHeatBullet.png",
+        "img": "images/items/characters/SharlaHeatBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -456,7 +456,7 @@
     {
         "name": "Light Heal",
         "type": "consumable",
-        "img": "images/items/ShulkLightHeal.png",
+        "img": "images/items/characters/ShulkLightHeal.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -470,7 +470,7 @@
     {
         "name": "Play Dead",
         "type": "consumable",
-        "img": "images/items/RikiPlayDead.png",
+        "img": "images/items/characters/RikiPlayDead.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -484,7 +484,7 @@
     {
         "name": "Gale Slash",
         "type": "consumable",
-        "img": "images/items/DunbanGaleSlash.png",
+        "img": "images/items/characters/DunbanGaleSlash.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -498,7 +498,7 @@
     {
         "name": "Shadow Stitch",
         "type": "consumable",
-        "img": "images/items/MeliaShadowStitch.png",
+        "img": "images/items/characters/MeliaShadowStitch.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -512,7 +512,7 @@
     {
         "name": "Air Fang",
         "type": "consumable",
-        "img": "images/items/SevenAirFang.png",
+        "img": "images/items/characters/SevenAirFang.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -526,7 +526,7 @@
     {
         "name": "Hero Time",
         "type": "consumable",
-        "img": "images/items/RikiHeroTime.png",
+        "img": "images/items/characters/RikiHeroTime.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -540,7 +540,7 @@
     {
         "name": "Hypnotise",
         "type": "consumable",
-        "img": "images/items/MeliaHypnotise.png",
+        "img": "images/items/characters/MeliaHypnotise.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -554,7 +554,7 @@
     {
         "name": "Last Stand",
         "type": "consumable",
-        "img": "images/items/ReynLastStand.png",
+        "img": "images/items/characters/ReynLastStand.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -568,7 +568,7 @@
     {
         "name": "Cure Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaCureBullet.png",
+        "img": "images/items/characters/SharlaCureBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -582,7 +582,7 @@
     {
         "name": "Summon Aqua",
         "type": "consumable",
-        "img": "images/items/MeliaSummonAqua.png",
+        "img": "images/items/characters/MeliaSummonAqua.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -596,7 +596,7 @@
     {
         "name": "Speed Shift",
         "type": "consumable",
-        "img": "images/items/SevenSpeedShift.png",
+        "img": "images/items/characters/SevenSpeedShift.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -610,7 +610,7 @@
     {
         "name": "Shield Bash",
         "type": "consumable",
-        "img": "images/items/ReynShieldBash.png",
+        "img": "images/items/characters/ReynShieldBash.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -624,7 +624,7 @@
     {
         "name": "Anchor Chain",
         "type": "consumable",
-        "img": "images/items/ReynAnchorChain.png",
+        "img": "images/items/characters/ReynAnchorChain.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -638,7 +638,7 @@
     {
         "name": "Bedtime",
         "type": "consumable",
-        "img": "images/items/RikiBedtime.png",
+        "img": "images/items/characters/RikiBedtime.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -652,7 +652,7 @@
     {
         "name": "Healing Gift",
         "type": "consumable",
-        "img": "images/items/MeliaHealingGift.png",
+        "img": "images/items/characters/MeliaHealingGift.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -666,7 +666,7 @@
     {
         "name": "Spear Blade",
         "type": "consumable",
-        "img": "images/items/SevenSpearBlade.png",
+        "img": "images/items/characters/SevenSpearBlade.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -680,7 +680,7 @@
     {
         "name": "Jawsof Death",
         "type": "consumable",
-        "img": "images/items/DunbanJawsofDeath.png",
+        "img": "images/items/characters/DunbanJawsofDeath.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -694,7 +694,7 @@
     {
         "name": "Blinding Blossom",
         "type": "consumable",
-        "img": "images/items/DunbanBlindingBlossom.png",
+        "img": "images/items/characters/DunbanBlindingBlossom.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -708,7 +708,7 @@
     {
         "name": "Final Cross",
         "type": "consumable",
-        "img": "images/items/SevenFinalCross.png",
+        "img": "images/items/characters/SevenFinalCross.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -722,7 +722,7 @@
     {
         "name": "Monado Eater",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoEater.png",
+        "img": "images/items/characters/ShulkMonadoEater.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoEater"
@@ -730,7 +730,7 @@
     {
         "name": "Aura Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaAuraBullet.png",
+        "img": "images/items/characters/SharlaAuraBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -744,7 +744,7 @@
     {
         "name": "Rage",
         "type": "consumable",
-        "img": "images/items/ReynRage.png",
+        "img": "images/items/characters/ReynRage.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -758,7 +758,7 @@
     {
         "name": "Shutdown",
         "type": "consumable",
-        "img": "images/items/SevenShutdown.png",
+        "img": "images/items/characters/SevenShutdown.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -772,7 +772,7 @@
     {
         "name": "Bone Upper",
         "type": "consumable",
-        "img": "images/items/ReynBoneUpper.png",
+        "img": "images/items/characters/ReynBoneUpper.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -786,7 +786,7 @@
     {
         "name": "Healing Energy",
         "type": "consumable",
-        "img": "images/items/SevenHealingEnergy.png",
+        "img": "images/items/characters/SevenHealingEnergy.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -800,7 +800,7 @@
     {
         "name": "Hammer Beat",
         "type": "consumable",
-        "img": "images/items/ReynHammerBeat.png",
+        "img": "images/items/characters/ReynHammerBeat.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -814,7 +814,7 @@
     {
         "name": "Stream Edge",
         "type": "consumable",
-        "img": "images/items/ShulkStreamEdge.png",
+        "img": "images/items/characters/ShulkStreamEdge.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -828,7 +828,7 @@
     {
         "name": "Sword Drive",
         "type": "consumable",
-        "img": "images/items/ReynSwordDrive.png",
+        "img": "images/items/characters/ReynSwordDrive.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -842,7 +842,7 @@
     {
         "name": "Back Slash",
         "type": "consumable",
-        "img": "images/items/ShulkBackSlash.png",
+        "img": "images/items/characters/ShulkBackSlash.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -856,7 +856,7 @@
     {
         "name": "Thunder Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaThunderBullet.png",
+        "img": "images/items/characters/SharlaThunderBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -870,7 +870,7 @@
     {
         "name": "Mag Storm",
         "type": "consumable",
-        "img": "images/items/SevenMagStorm.png",
+        "img": "images/items/characters/SevenMagStorm.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -884,7 +884,7 @@
     {
         "name": "Wild Down",
         "type": "consumable",
-        "img": "images/items/ReynWildDown.png",
+        "img": "images/items/characters/ReynWildDown.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -898,7 +898,7 @@
     {
         "name": "Double Blade",
         "type": "consumable",
-        "img": "images/items/SevenDoubleBlade.png",
+        "img": "images/items/characters/SevenDoubleBlade.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -912,7 +912,7 @@
     {
         "name": "Worldly Slash",
         "type": "consumable",
-        "img": "images/items/DunbanWorldlySlash.png",
+        "img": "images/items/characters/DunbanWorldlySlash.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -926,7 +926,7 @@
     {
         "name": "Happy Happy",
         "type": "consumable",
-        "img": "images/items/RikiHappyHappy.png",
+        "img": "images/items/characters/RikiHappyHappy.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -940,7 +940,7 @@
     {
         "name": "Lurgy",
         "type": "consumable",
-        "img": "images/items/RikiLurgy.png",
+        "img": "images/items/characters/RikiLurgy.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -954,7 +954,7 @@
     {
         "name": "Hidden Thorn",
         "type": "toggle",
-        "img": "images/items/ShulkShakerEdge.png",
+        "img": "images/items/characters/FioraHiddenThorn.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "FioraHiddenThorn"
@@ -962,7 +962,7 @@
     {
         "name": "Shadow Eye",
         "type": "consumable",
-        "img": "images/items/ShulkShadowEye.png",
+        "img": "images/items/characters/ShulkShadowEye.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -976,7 +976,7 @@
     {
         "name": "Head Shaker",
         "type": "consumable",
-        "img": "images/items/SharlaHeadShaker.png",
+        "img": "images/items/characters/SharlaHeadShaker.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -990,7 +990,7 @@
     {
         "name": "Summon Copy",
         "type": "consumable",
-        "img": "images/items/MeliaSummonCopy.png",
+        "img": "images/items/characters/MeliaSummonCopy.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1004,7 +1004,7 @@
     {
         "name": "Mind Blast",
         "type": "consumable",
-        "img": "images/items/MeliaMindBlast.png",
+        "img": "images/items/characters/MeliaMindBlast.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1018,7 +1018,7 @@
     {
         "name": "Double Wind",
         "type": "consumable",
-        "img": "images/items/SevenDoubleWind.png",
+        "img": "images/items/characters/SevenDoubleWind.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1032,7 +1032,7 @@
     {
         "name": "Say Sorry",
         "type": "consumable",
-        "img": "images/items/RikiSaySorry.png",
+        "img": "images/items/characters/RikiSaySorry.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1046,7 +1046,7 @@
     {
         "name": "Heat Haze",
         "type": "consumable",
-        "img": "images/items/DunbanHeatHaze.png",
+        "img": "images/items/characters/DunbanHeatHaze.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1060,7 +1060,7 @@
     {
         "name": "Serene Heart",
         "type": "consumable",
-        "img": "images/items/DunbanSereneHeart.png",
+        "img": "images/items/characters/DunbanSereneHeart.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1074,7 +1074,7 @@
     {
         "name": "Metal Blast",
         "type": "consumable",
-        "img": "images/items/SharlaMetalBlast.png",
+        "img": "images/items/characters/SharlaMetalBlast.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1088,7 +1088,7 @@
     {
         "name": "Monado Shield",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoShield.png",
+        "img": "images/items/characters/ShulkMonadoShield.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoShield"
@@ -1096,7 +1096,7 @@
     {
         "name": "Burst End",
         "type": "consumable",
-        "img": "images/items/MeliaBurstEnd.png",
+        "img": "images/items/characters/MeliaBurstEnd.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1110,7 +1110,7 @@
     {
         "name": "Battle Soul",
         "type": "consumable",
-        "img": "images/items/ShulkBattleSoul.png",
+        "img": "images/items/characters/ShulkBattleSoul.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1124,7 +1124,7 @@
     {
         "name": "Electric Gutbuster",
         "type": "consumable",
-        "img": "images/items/DunbanElectricGutbuster.png",
+        "img": "images/items/characters/DunbanElectricGutbuster.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1138,7 +1138,7 @@
     {
         "name": "Monado Speed",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoSpeed.png",
+        "img": "images/items/characters/ShulkMonadoSpeed.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoSpeed"
@@ -1146,7 +1146,7 @@
     {
         "name": "Power Effect",
         "type": "consumable",
-        "img": "images/items/MeliaPowerEffect.png",
+        "img": "images/items/characters/MeliaPowerEffect.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1160,7 +1160,7 @@
     {
         "name": "War Swing",
         "type": "consumable",
-        "img": "images/items/ReynWarSwing.png",
+        "img": "images/items/characters/ReynWarSwing.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1174,7 +1174,7 @@
     {
         "name": "Aura Burst",
         "type": "consumable",
-        "img": "images/items/ReynAuraBurst.png",
+        "img": "images/items/characters/ReynAuraBurst.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1188,7 +1188,7 @@
     {
         "name": "Soaring Tempest",
         "type": "consumable",
-        "img": "images/items/DunbanSoaringTempest.png",
+        "img": "images/items/characters/DunbanSoaringTempest.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1202,7 +1202,7 @@
     {
         "name": "Slit Edge",
         "type": "consumable",
-        "img": "images/items/ShulkSlitEdge.png",
+        "img": "images/items/characters/ShulkSlitEdge.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1216,7 +1216,7 @@
     {
         "name": "Burninate",
         "type": "consumable",
-        "img": "images/items/RikiBurninate.png",
+        "img": "images/items/characters/RikiBurninate.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1230,7 +1230,7 @@
     {
         "name": "Berserker",
         "type": "consumable",
-        "img": "images/items/ReynBerserker.png",
+        "img": "images/items/characters/ReynBerserker.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1244,7 +1244,7 @@
     {
         "name": "Head Shot",
         "type": "consumable",
-        "img": "images/items/SharlaHeadShot.png",
+        "img": "images/items/characters/SharlaHeadShot.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1258,7 +1258,7 @@
     {
         "name": "Screw Edge",
         "type": "toggle",
-        "img": "images/items/SevenAirFang.png",
+        "img": "images/items/characters/FioraScrewEdge.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "FioraScrewEdge"
@@ -1266,7 +1266,7 @@
     {
         "name": "Magnum Charge",
         "type": "consumable",
-        "img": "images/items/ReynMagnumCharge.png",
+        "img": "images/items/characters/ReynMagnumCharge.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1280,7 +1280,7 @@
     {
         "name": "Power Drain",
         "type": "consumable",
-        "img": "images/items/SevenPowerDrain.png",
+        "img": "images/items/characters/SevenPowerDrain.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1294,7 +1294,7 @@
     {
         "name": "Monado Cyclone",
         "type": "toggle",
-        "img": "images/items/ShulkMonadoCyclone.png",
+        "img": "images/items/characters/ShulkMonadoCyclone.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "ShulkMonadoCyclone"
@@ -1316,7 +1316,7 @@
     {
         "name": "Summon Wind",
         "type": "consumable",
-        "img": "images/items/MeliaSummonWind.png",
+        "img": "images/items/characters/MeliaSummonWind.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1330,7 +1330,7 @@
     {
         "name": "Heal Bullet",
         "type": "consumable",
-        "img": "images/items/SharlaHealBullet.png",
+        "img": "images/items/characters/SharlaHealBullet.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1344,7 +1344,7 @@
     {
         "name": "You Can Do It",
         "type": "consumable",
-        "img": "images/items/RikiYouCanDoIt.png",
+        "img": "images/items/characters/RikiYouCanDoIt.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1358,7 +1358,7 @@
     {
         "name": "Spear Break",
         "type": "consumable",
-        "img": "images/items/MeliaSpearBreak.png",
+        "img": "images/items/characters/MeliaSpearBreak.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1372,7 +1372,7 @@
     {
         "name": "Air Slash",
         "type": "consumable",
-        "img": "images/items/ShulkAirSlash.png",
+        "img": "images/items/characters/ShulkAirSlash.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1386,7 +1386,7 @@
     {
         "name": "Freezinate",
         "type": "consumable",
-        "img": "images/items/RikiFreezinate.png",
+        "img": "images/items/characters/RikiFreezinate.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1400,7 +1400,7 @@
     {
         "name": "Battle Eye",
         "type": "consumable",
-        "img": "images/items/DunbanBattleEye.png",
+        "img": "images/items/characters/DunbanBattleEye.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1414,7 +1414,7 @@
     {
         "name": "Summon Bolt",
         "type": "consumable",
-        "img": "images/items/MeliaSummonBolt.png",
+        "img": "images/items/characters/MeliaSummonBolt.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1428,7 +1428,7 @@
     {
         "name": "Tranquilliser",
         "type": "consumable",
-        "img": "images/items/SharlaTranquilliser.png",
+        "img": "images/items/characters/SharlaTranquilliser.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1442,7 +1442,7 @@
     {
         "name": "Cross Impact",
         "type": "consumable",
-        "img": "images/items/SevenCrossImpact.png",
+        "img": "images/items/characters/SevenCrossImpact.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1456,7 +1456,7 @@
     {
         "name": "Ether Drain",
         "type": "consumable",
-        "img": "images/items/SevenEtherDrain.png",
+        "img": "images/items/characters/SevenEtherDrain.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1470,7 +1470,7 @@
     {
         "name": "Roly- Poly",
         "type": "consumable",
-        "img": "images/items/RikiRoly-Poly.png",
+        "img": "images/items/characters/RikiRoly-Poly.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1484,7 +1484,7 @@
     {
         "name": "Dive Sobat",
         "type": "consumable",
-        "img": "images/items/ReynDiveSobat.png",
+        "img": "images/items/characters/ReynDiveSobat.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1498,7 +1498,7 @@
     {
         "name": "Tempest Kick",
         "type": "consumable",
-        "img": "images/items/DunbanTempestKick.png",
+        "img": "images/items/characters/DunbanTempestKick.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1512,7 +1512,7 @@
     {
         "name": "Second Gear",
         "type": "consumable",
-        "img": "images/items/SevenSecondGear.png",
+        "img": "images/items/characters/SevenSecondGear.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1526,7 +1526,7 @@
     {
         "name": "Heal Round",
         "type": "consumable",
-        "img": "images/items/SharlaHealRound.png",
+        "img": "images/items/characters/SharlaHealRound.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1540,7 +1540,7 @@
     {
         "name": "Heal Blast",
         "type": "consumable",
-        "img": "images/items/SharlaHealBlast.png",
+        "img": "images/items/characters/SharlaHealBlast.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1554,7 +1554,7 @@
     {
         "name": "Demon Slayer",
         "type": "consumable",
-        "img": "images/items/DunbanDemonSlayer.png",
+        "img": "images/items/characters/DunbanDemonSlayer.png",
         "min_quantity": 0,
         "max_quantity": 10,
         "increment": 1,
@@ -1568,49 +1568,49 @@
     {
         "name": "Shulk",
         "type": "static",
-        "img": "images/items/Shulk.png",
+        "img": "images/items/characters/Shulk.png",
         "codes": "ShulkIcon"
     },
     {
         "name": "Reyn",
         "type": "static",
-        "img": "images/items/Reyn.png",
+        "img": "images/items/characters/Reyn.png",
         "codes": "ReynIcon"
     },
     {
         "name": "Sharla",
         "type": "static",
-        "img": "images/items/Sharla.png",
+        "img": "images/items/characters/Sharla.png",
         "codes": "SharlaIcon"
     },
     {
         "name": "Dunban",
         "type": "static",
-        "img": "images/items/Dunban.png",
+        "img": "images/items/characters/Dunban.png",
         "codes": "DunbanIcon"
     },
     {
         "name": "Riki",
         "type": "static",
-        "img": "images/items/Riki.png",
+        "img": "images/items/characters/Riki.png",
         "codes": "RikiIcon"
     },
     {
         "name": "Melia",
         "type": "static",
-        "img": "images/items/Melia.png",
+        "img": "images/items/characters/Melia.png",
         "codes": "MeliaIcon"
     },
     {
         "name": "Seven",
         "type": "static",
-        "img": "images/items/Seven.png",
+        "img": "images/items/characters/Seven.png",
         "codes": "SevenIcon"
     },
     {
         "name": "Fiora",
         "type": "static",
-        "img": "images/items/Fiora.png",
+        "img": "images/items/characters/Fiora.png",
         "codes": "FioraIcon"
     }
 ]
