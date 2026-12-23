@@ -1,0 +1,25 @@
+{
+	"name": "Xenoblade Chronicles Wii Archipelago",
+	"game_name": "Xenoblade Chronicles Wii",
+	"package_version": "0.1.0",
+	"package_uid": "xenoblade_chronicles_wii_ap",
+	"author": "snivy-the-goat",
+	"min_poptracker_version": "0.36.0",
+	"target_poptracker_version": "0.36.0",
+	"variants": {
+		"standard": {
+			"display_name": "Map Tracker - Wii",
+			"flags": ["ap"]
+		},
+		"var_DEMaps": {
+			"display_name": "Map Tracker - DE",
+			"flags": ["ap"]
+		},
+		"var_ItemsOnly": {
+			"display_name": "Items Only",
+			"flags": ["ap"]
+		}
+	},
+	"versions_url": "https://raw.githubusercontent.com/snivy-the-goat/xenoblade-chronicles-wii-archipelago/main/versions.json",
+	"description": "A tracker for Xenoblade Chronicles Wii Archipelago."
+}

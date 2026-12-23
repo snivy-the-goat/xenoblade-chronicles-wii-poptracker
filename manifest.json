@@ -10,14 +10,6 @@
 		"standard": {
 			"display_name": "Map Tracker - Wii",
 			"flags": ["ap"]
-		},
-		"var_DEMaps": {
-			"display_name": "Map Tracker - DE",
-			"flags": ["ap"]
-		},
-		"var_ItemsOnly": {
-			"display_name": "Items Only",
-			"flags": ["ap"]
 		}
 	},
 	"versions_url": "https://raw.githubusercontent.com/snivy-the-goat/xenoblade-chronicles-wii-archipelago/main/versions.json",
