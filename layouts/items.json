@@ -1,985 +1,1026 @@
 {
-	"tracker_default": {
+	"tabbed_items_horizontal": {
 		"type": "tabbed",
 		"tabs": [
 			{
-				"title": "Characters",
-				"type": "container",
-				"background": "#00000000",
-				"content": [
-					{
-						"type": "array",
-						"orientation": "vertical",
-						"margin": "0,0",
-						"content": [
-							{
-								"type": "array",
-								"orientation": "vertical",
-								"margin": "0,0",
-								"content": [
-									{
-										"type": "canvas",
-										"width": 376,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "ShulkIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "ShulkAirSlash",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkBackSlash",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkBattleSoul",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkLightHeal",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkShadowEye",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkShakerEdge",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkSlitEdge",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkStreamEdge",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoArmour",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoBuster",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoCyclone",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoEater",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoEnchant",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoPurge",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoShield",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ShulkMonadoSpeed",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 355,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "ReynIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "ReynEngage",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynLariat",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynGuardShift",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynLastStand",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynShieldBash",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynAnchorChain",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynRage",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynBoneUpper",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynHammerBeat",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynSwordDrive",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynWildDown",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynWarSwing",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynAuraBurst",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynBerserker",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynMagnumCharge",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "ReynDiveSobat",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 340,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "SharlaIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "SharlaShieldBullet",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaDriveBoost",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHealCounter",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaCureRound",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaCovertStance",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHeatBullet",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaCureBullet",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaAuraBullet",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaThunderBullet",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHeadShaker",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaMetalBlast",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHeadShot",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHealBullet",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaTranquilliser",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHealRound",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SharlaHealBlast",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 340,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "DunbanIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "DunbanSteelStrike",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanPeerless",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanFinalFlicker",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanGaleSlash",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanSpiritBreath",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanThunder",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanJawsofDeath",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanBlindingBlossom",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanWorldlySlash",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanHeatHaze",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanSereneHeart",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanElectricGutbuster",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanSoaringTempest",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanBattleEye",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanTempestKick",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "DunbanDemonSlayer",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 340,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "RikiIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "RikiBehave",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiPeekaboo",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiBiteyBitey",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiRikiisAngry",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiSneaky",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiTantrum",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiPlayDead",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiHeroTime",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiBedtime",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiHappyHappy",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiLurgy",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiSaySorry",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiBurninate",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiYouCanDoIt",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiFreezinate",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "RikiRoly-Poly",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 340,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "MeliaIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonIce",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaReflection",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonEarth",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaStarlightKick",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonFlare",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaShadowStitch",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaHypnotise",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonAqua",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaHealingGift",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonCopy",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaMindBlast",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaBurstEnd",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaPowerEffect",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonWind",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSpearBreak",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "MeliaSummonBolt",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									},
-									{
-										"type": "canvas",
-										"width": 340,
-										"height": 72,
-										"margin": "1,5",
-										"content": [
-											{
-												"type": "item",
-												"item": "SevenIcon",
-												"width": 65,
-												"height": 65
-											},
-											{
-												"type": "item",
-												"item": "SevenDoubleBlade",
-												"canvas_left": 71,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenZeroGravity",
-												"canvas_left": 107,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenGuardShift",
-												"canvas_left": 143,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenLock-On",
-												"canvas_left": 179,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenAirFang",
-												"canvas_left": 215,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenSpeedShift",
-												"canvas_left": 251,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenSpearBlade",
-												"canvas_left": 287,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenFinalCross",
-												"canvas_left": 323,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenShutdown",
-												"canvas_left": 71,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenHealingEnergy",
-												"canvas_left": 107,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenMagStorm",
-												"canvas_left": 143,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenDoubleWind",
-												"canvas_left": 179,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenPowerDrain",
-												"canvas_left": 215,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenCrossImpact",
-												"canvas_left": 251,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenEtherDrain",
-												"canvas_left": 287,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											},
-											{
-												"type": "item",
-												"item": "SevenSecondGear",
-												"canvas_left": 323,
-												"canvas_top": 33,
-												"width": 30,
-												"height": 30
-											}
-										]
-									}
-								]
-							}
-						]
-					}
-				]
+				"title": "Logic Items",
+				"content": {
+					"type": "array",
+					"orientation": "horizontal",
+					"margin": "1,1",
+					"content": [
+						{
+							"type": "item",
+							"item": "AreaKey",
+							"width": 75,
+							"height": 75
+						}
+					]
+				}
 			},
 			{
-				"title": "Logic",
-				"type": "container",
-				"background": "#00000000",
-				"content": [
-					{
-						"type": "array",
-						"orientation": "horizontal",
-						"margin": "1,1",
-						"content": [
-							{
-								"type": "item",
-								"item": "AreaKey",
-								"width": 75,
-								"height": 75
-							}
-						]
-					}
-				]
+				"title": "Characters",
+				"content": {
+					"type": "container",
+					"background": "#00000000",
+					"content": [
+						{
+							"type": "array",
+							"orientation": "horizontal",
+							"margin": "0,0,10",
+							"content": [
+								{
+									"type": "array",
+									"orientation": "horizontal",
+									"margin": "0,0",
+									"content": [
+										{
+											"type": "canvas",
+											"width": 500,
+											"height": 345,
+											"margin": "1,5",
+											"content": [
+												{
+													"type": "item",
+													"item": "ShulkIcon",
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "ShulkAirSlash",
+													"canvas_left": 71,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkBackSlash",
+													"canvas_left": 107,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkBattleSoul",
+													"canvas_left": 143,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkLightHeal",
+													"canvas_left": 179,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkShadowEye",
+													"canvas_left": 215,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkShakerEdge",
+													"canvas_left": 251,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkSlitEdge",
+													"canvas_left": 287,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkStreamEdge",
+													"canvas_left": 323,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoArmour",
+													"canvas_left": 71,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoBuster",
+													"canvas_left": 107,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoCyclone",
+													"canvas_left": 143,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoEater",
+													"canvas_left": 179,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoEnchant",
+													"canvas_left": 215,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoPurge",
+													"canvas_left": 251,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoShield",
+													"canvas_left": 287,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ShulkMonadoSpeed",
+													"canvas_left": 323,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynIcon",
+													"canvas_top": 82,
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "ReynEngage",
+													"canvas_left": 71,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynLariat",
+													"canvas_left": 107,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynGuardShift",
+													"canvas_left": 143,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynLastStand",
+													"canvas_left": 179,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynShieldBash",
+													"canvas_left": 215,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynAnchorChain",
+													"canvas_left": 251,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynRage",
+													"canvas_left": 287,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynBoneUpper",
+													"canvas_left": 323,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynHammerBeat",
+													"canvas_left": 71,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynSwordDrive",
+													"canvas_left": 107,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynWildDown",
+													"canvas_left": 143,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynWarSwing",
+													"canvas_left": 179,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynAuraBurst",
+													"canvas_left": 215,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynBerserker",
+													"canvas_left": 251,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynMagnumCharge",
+													"canvas_left": 287,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "ReynDiveSobat",
+													"canvas_left": 323,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaIcon",
+													"canvas_top": 164,
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "SharlaShieldBullet",
+													"canvas_left": 71,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaDriveBoost",
+													"canvas_left": 107,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHealCounter",
+													"canvas_left": 143,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaCureRound",
+													"canvas_left": 179,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaCovertStance",
+													"canvas_left": 215,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHeatBullet",
+													"canvas_left": 251,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaCureBullet",
+													"canvas_left": 287,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaAuraBullet",
+													"canvas_left": 323,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaThunderBullet",
+													"canvas_left": 71,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHeadShaker",
+													"canvas_left": 107,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaMetalBlast",
+													"canvas_left": 143,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHeadShot",
+													"canvas_left": 179,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHealBullet",
+													"canvas_left": 215,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaTranquilliser",
+													"canvas_left": 251,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHealRound",
+													"canvas_left": 287,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SharlaHealBlast",
+													"canvas_left": 323,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												}
+											]
+										},
+										{
+											"type": "canvas",
+											"width": 500,
+											"height": 245,
+											"margin": "0,0",
+											"content": [
+												{
+													"type": "item",
+													"item": "DunbanIcon",
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "DunbanSteelStrike",
+													"canvas_left": 71,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanPeerless",
+													"canvas_left": 107,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanFinalFlicker",
+													"canvas_left": 143,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanGaleSlash",
+													"canvas_left": 179,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanSpiritBreath",
+													"canvas_left": 215,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanThunder",
+													"canvas_left": 251,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanJawsofDeath",
+													"canvas_left": 287,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanBlindingBlossom",
+													"canvas_left": 323,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanWorldlySlash",
+													"canvas_left": 71,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanHeatHaze",
+													"canvas_left": 107,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanSereneHeart",
+													"canvas_left": 143,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanElectricGutbuster",
+													"canvas_left": 179,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanSoaringTempest",
+													"canvas_left": 215,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanBattleEye",
+													"canvas_left": 251,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanTempestKick",
+													"canvas_left": 287,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "DunbanDemonSlayer",
+													"canvas_left": 323,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiIcon",
+													"canvas_top": 82,
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "RikiBehave",
+													"canvas_left": 71,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiPeekaboo",
+													"canvas_left": 107,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiBiteyBitey",
+													"canvas_left": 143,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiRikiisAngry",
+													"canvas_left": 179,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiSneaky",
+													"canvas_left": 215,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiTantrum",
+													"canvas_left": 251,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiPlayDead",
+													"canvas_left": 287,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiHeroTime",
+													"canvas_left": 323,
+													"canvas_top": 82,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiBedtime",
+													"canvas_left": 71,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiHappyHappy",
+													"canvas_left": 107,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiLurgy",
+													"canvas_left": 143,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiSaySorry",
+													"canvas_left": 179,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiBurninate",
+													"canvas_left": 215,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiYouCanDoIt",
+													"canvas_left": 251,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiFreezinate",
+													"canvas_left": 287,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "RikiRoly-Poly",
+													"canvas_left": 323,
+													"canvas_top": 115,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaIcon",
+													"canvas_top": 164,
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonIce",
+													"canvas_left": 71,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaReflection",
+													"canvas_left": 107,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonEarth",
+													"canvas_left": 143,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaStarlightKick",
+													"canvas_left": 179,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonFlare",
+													"canvas_left": 215,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaShadowStitch",
+													"canvas_left": 251,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaHypnotise",
+													"canvas_left": 287,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonAqua",
+													"canvas_left": 323,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaHealingGift",
+													"canvas_left": 71,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonCopy",
+													"canvas_left": 107,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaMindBlast",
+													"canvas_left": 143,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaBurstEnd",
+													"canvas_left": 179,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaPowerEffect",
+													"canvas_left": 215,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonWind",
+													"canvas_left": 251,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSpearBreak",
+													"canvas_left": 287,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "MeliaSummonBolt",
+													"canvas_left": 323,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												}
+											]
+										},
+										{
+											"type": "canvas",
+											"width": 500,
+											"height": 72,
+											"margin": "0,0",
+											"content": [
+												{
+													"type": "item",
+													"item": "SevenIcon",
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "SevenDoubleBlade",
+													"canvas_left": 71,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenZeroGravity",
+													"canvas_left": 107,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenGuardShift",
+													"canvas_left": 143,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenLock-On",
+													"canvas_left": 179,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenAirFang",
+													"canvas_left": 215,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenSpeedShift",
+													"canvas_left": 251,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenSpearBlade",
+													"canvas_left": 287,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenFinalCross",
+													"canvas_left": 323,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenShutdown",
+													"canvas_left": 71,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenHealingEnergy",
+													"canvas_left": 107,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenMagStorm",
+													"canvas_left": 143,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenDoubleWind",
+													"canvas_left": 179,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenPowerDrain",
+													"canvas_left": 215,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenCrossImpact",
+													"canvas_left": 251,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenEtherDrain",
+													"canvas_left": 287,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "SevenSecondGear",
+													"canvas_left": 323,
+													"canvas_top": 33,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "FioraIcon",
+													"canvas_top": 164,
+													"width": 65,
+													"height": 65
+												},
+												{
+													"type": "item",
+													"item": "FioraPowerSmash",
+													"canvas_left": 71,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "FioraScrewEdge",
+													"canvas_left": 107,
+													"canvas_top": 164,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "FioraHiddenThorn",
+													"canvas_left": 71,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												},
+												{
+													"type": "item",
+													"item": "FioraLacerate",
+													"canvas_left": 107,
+													"canvas_top": 197,
+													"width": 30,
+													"height": 30
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
 			}
 		]
 	}
