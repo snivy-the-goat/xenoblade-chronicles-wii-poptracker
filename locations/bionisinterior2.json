@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 81,
+                                "y": 85,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Spinal Nerve Tower",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 171,
+                                "y": 249,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Pars Sympathica Tower",
@@ -69,7 +87,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 350,
+                                "y": 165,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Terminal Nerve Tower",
@@ -87,7 +114,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 318,
+                                "y": 354,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Clandestine Apety",
@@ -105,7 +141,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 105,
+                                "y": 267,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Active Impulso",
@@ -123,7 +168,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 107,
+                                "y": 301,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Vivid Anstan",
@@ -141,7 +195,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 304,
+                                "y": 449,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Mystical Klesida",
@@ -159,7 +222,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 288,
+                                "y": 459,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Victorious Gross",
@@ -177,7 +249,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 353,
+                                "y": 180,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Officer Robusto",
@@ -195,7 +276,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 385,
+                                "y": 265,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Ghostly Mahatos",
@@ -213,7 +303,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 225,
+                                "y": 335,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Dark King Barbarus",
@@ -231,7 +330,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 200,
+                                "y": 345,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -260,7 +368,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ul",
+                                "x": 125,
+                                "y": 118,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

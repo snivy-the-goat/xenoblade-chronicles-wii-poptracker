@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_gf",
+                                "x": 268,
+                                "y": 545,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Central Tower",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_gf",
+                                "x": 405,
+                                "y": 319,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -80,7 +98,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_1f",
+                                "x": 210,
+                                "y": 121,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Wrathful Orobas",
@@ -98,7 +125,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_1f",
+                                "x": 227,
+                                "y": 613,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -127,7 +163,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 366,
+                                "y": 70,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "4th Control Platform",
@@ -145,7 +190,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 367,
+                                "y": 568,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Meyneth Statue",
@@ -163,7 +217,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 262,
+                                "y": 317,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Experienced Tristan",
@@ -181,7 +244,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 254,
+                                "y": 162,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Wise Gremory",
@@ -199,7 +271,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 155,
+                                "y": 319,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Meditative Varla",
@@ -217,7 +298,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 194,
+                                "y": 346,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Destructive Bors",
@@ -235,7 +325,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_2f",
+                                "x": 247,
+                                "y": 458,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -264,7 +363,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 578,
+                                "y": 113,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "3rd Control Platform",
@@ -282,7 +390,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 578,
+                                "y": 285,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Shrine Transporter",
@@ -300,7 +417,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 498,
+                                "y": 198,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Meyneth Shrine",
@@ -318,7 +444,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 77,
+                                "y": 199,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Seven Sage Cloister",
@@ -336,7 +471,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 746,
+                                "y": 198,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Soothed Aglovale",
@@ -354,7 +498,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 515,
+                                "y": 84,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Sentimental Flamral",
@@ -372,7 +525,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "agniratha_3f",
+                                "x": 508,
+                                "y": 282,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

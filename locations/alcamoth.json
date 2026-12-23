@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_gf",
+                                "x": 34,
+                                "y": 443,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Fountain of Hope",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_gf",
+                                "x": 263,
+                                "y": 631,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Fountain of Eternity",
@@ -69,7 +87,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_gf",
+                                "x": 262,
+                                "y": 259,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -98,7 +125,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_1f",
+                                "x": 318,
+                                "y": 397,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Ascension Hall",
@@ -116,7 +152,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_1f",
+                                "x": 598,
+                                "y": 397,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -145,7 +190,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_2f",
+                                "x": 99,
+                                "y": 235,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Imperial Villa",
@@ -163,7 +217,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "alcamoth_2f",
+                                "x": 305,
+                                "y": 162,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

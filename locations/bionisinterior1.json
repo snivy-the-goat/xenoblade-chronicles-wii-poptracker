@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ll",
+                                "x": 216,
+                                "y": 538,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -62,7 +71,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisinterior_ul",
+                                "x": 377,
+                                "y": 330,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

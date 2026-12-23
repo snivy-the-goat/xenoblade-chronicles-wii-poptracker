@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_gf",
+                                "x": 569,
+                                "y": 208,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Control Tower (Central Factory)",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_gf",
+                                "x": 180,
+                                "y": 388,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Temporal Gawain",
@@ -69,7 +87,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_gf",
+                                "x": 179,
+                                "y": 424,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Faithful Lancelot",
@@ -87,7 +114,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_gf",
+                                "x": 189,
+                                "y": 387,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Beautiful Vagul",
@@ -105,7 +141,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_gf",
+                                "x": 75,
+                                "y": 285,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -134,7 +179,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_1f",
+                                "x": 356,
+                                "y": 159,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -163,7 +217,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_2f",
+                                "x": 334,
+                                "y": 178,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Factory Vent",
@@ -181,7 +244,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_2f",
+                                "x": 154,
+                                "y": 366,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Venerable Focalor",
@@ -199,7 +271,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_2f",
+                                "x": 321,
+                                "y": 68,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Synchronised Gaheris",
@@ -217,7 +298,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_2f",
+                                "x": 280,
+                                "y": 171,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -246,7 +336,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_3f",
+                                "x": 284,
+                                "y": 445,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Regeneration Control",
@@ -264,7 +363,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_3f",
+                                "x": 250,
+                                "y": 292,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Sinful Lamorak",
@@ -282,7 +390,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_3f",
+                                "x": 257,
+                                "y": 469,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Balanced Palamedes",
@@ -300,7 +417,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_3f",
+                                "x": 199,
+                                "y": 393,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Magestic Mordred",
@@ -318,7 +444,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_3f",
+                                "x": 336,
+                                "y": 116,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -347,7 +482,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_4f",
+                                "x": 81,
+                                "y": 118,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -376,7 +520,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_5f",
+                                "x": 293,
+                                "y": 488,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Bridge to Apocrypha",
@@ -394,7 +547,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "centralfactory_5f",
+                                "x": 278,
+                                "y": 58,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }

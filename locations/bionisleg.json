@@ -33,7 +33,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 66,
+                                "y": 194,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Jabos Rock Rest Area",
@@ -51,7 +60,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 188,
+                                "y": 212,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Kamos Guidepost",
@@ -69,7 +87,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 393,
+                                "y": 172,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Refugee Camp",
@@ -87,7 +114,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 411,
+                                "y": 339,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Raguel Bridge South",
@@ -105,7 +141,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 628,
+                                "y": 303,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Raguel Bridge North",
@@ -123,7 +168,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 682,
+                                "y": 248,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Napping Volfen",
@@ -141,7 +195,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 266,
+                                "y": 209,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Vagrant Alfead",
@@ -159,7 +222,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 289,
+                                "y": 66,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Armoured Rockwell",
@@ -177,7 +249,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 469,
+                                "y": 168,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Violent Andante",
@@ -195,7 +276,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 511,
+                                "y": 237,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "White Eduardo",
@@ -213,7 +303,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 648,
+                                "y": 230,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Clifftop Bayern",
@@ -231,7 +330,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 674,
+                                "y": 90,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Mysterious Barnaby",
@@ -249,7 +357,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 925,
+                                "y": 225,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Sniper Paramecia",
@@ -267,7 +384,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 189,
+                                "y": 312,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Territorial Rotbart",
@@ -285,7 +411,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 231,
+                                "y": 194,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Field Altrich",
@@ -303,7 +438,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ll",
+                                "x": 871,
+                                "y": 11,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             },
@@ -332,7 +476,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 387,
+                                "y": 152,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Zax Guidepost",
@@ -350,7 +503,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 286,
+                                "y": 47,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Bask Cave Passage",
@@ -368,7 +530,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 452,
+                                "y": 297,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Observation Platform",
@@ -386,7 +557,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 153,
+                                "y": 140,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Believers Paradise",
@@ -404,7 +584,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 481,
+                                "y": 136,
+                                "size": 10,
+                                "shape": "rect",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Canyon Valencia",
@@ -422,7 +611,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 147,
+                                "y": 152,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Night Cardamon",
@@ -440,7 +638,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 429,
+                                "y": 249,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Trainer Harmelon",
@@ -458,7 +665,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 369,
+                                "y": 59,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     },
                     {
                         "name": "Immovable Gonzalez",
@@ -476,7 +692,16 @@
                                 "item_count": 1
                             }
                         ],
-                        "map_locations": []
+                        "map_locations": [
+                            {
+                                "map": "bionisleg_ul",
+                                "x": 375,
+                                "y": 152,
+                                "size": 10,
+                                "shape": "diamond",
+                                "orientation": "north"
+                            }
+                        ]
                     }
                 ]
             }
