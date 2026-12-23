@@ -24,7 +24,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 426,
+                        "y": 86,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Watchpoint Junction",
@@ -42,7 +51,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 390,
+                        "y": 167,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Drainage Outlet",
@@ -60,7 +78,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 170,
+                        "y": 403,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Freight Road",
@@ -68,7 +95,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "&EtherMineAccess"
                 ],
                 "sections": [
                     {
@@ -78,7 +105,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 148,
+                        "y": 685,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Misty Path",
@@ -86,7 +122,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "&EtherMineAccess"
                 ],
                 "sections": [
                     {
@@ -96,7 +132,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 319,
+                        "y": 981,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Reconstruction HQ",
@@ -104,7 +149,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$SatorlMarshAccess"
                 ],
                 "sections": [
                     {
@@ -114,7 +159,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 74,
+                        "y": 549,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Main Entrance (Colony 6)",
@@ -122,7 +176,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$SatorlMarshAccess"
                 ],
                 "sections": [
                     {
@@ -132,7 +186,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 236,
+                        "y": 507,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Graceful Holand",
@@ -150,7 +213,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 220,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Drifter Jutard",
@@ -158,7 +230,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "&EtherMineAccess"
                 ],
                 "sections": [
                     {
@@ -168,7 +240,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "colony6",
+                        "x": 211,
+                        "y": 685,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             }
         ]
     }
