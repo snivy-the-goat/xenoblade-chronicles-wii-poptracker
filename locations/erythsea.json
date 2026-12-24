@@ -10,8 +10,8 @@
         "children": [
             {
                 "name": "Latael Shore",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -28,8 +28,8 @@
             },
             {
                 "name": "Centre Gate",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -46,8 +46,8 @@
             },
             {
                 "name": "High Entia Tomb",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -64,8 +64,8 @@
             },
             {
                 "name": "Syrath Lighthouse",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -82,8 +82,8 @@
             },
             {
                 "name": "Faras Cave",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -100,8 +100,8 @@
             },
             {
                 "name": "Central Seal Island",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -118,8 +118,8 @@
             },
             {
                 "name": "Soltnar Seal Island",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -136,8 +136,8 @@
             },
             {
                 "name": "Khatorl Seal Island",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -154,8 +154,8 @@
             },
             {
                 "name": "Ether Plant",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -172,8 +172,8 @@
             },
             {
                 "name": "Turbulent Belmo",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -190,8 +190,8 @@
             },
             {
                 "name": "Clamorous Dablon",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -208,8 +208,8 @@
             },
             {
                 "name": "Proper Bandaz",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -226,8 +226,8 @@
             },
             {
                 "name": "Stormy Belagon",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -244,8 +244,8 @@
             },
             {
                 "name": "Bizarre Ragoel",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -262,8 +262,8 @@
             },
             {
                 "name": "Funeral Gozra",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -280,8 +280,8 @@
             },
             {
                 "name": "Flabbergasted Jerome",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -298,8 +298,8 @@
             },
             {
                 "name": "Lightspeed Sonid",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -316,8 +316,8 @@
             },
             {
                 "name": "Cumulus Danaemos",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -334,8 +334,8 @@
             },
             {
                 "name": "Sacred Zagamei",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -352,8 +352,8 @@
             },
             {
                 "name": "Subterranean Zomar",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -370,8 +370,8 @@
             },
             {
                 "name": "Peeling Kircheis",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -388,8 +388,8 @@
             },
             {
                 "name": "Tempestuous Edegia",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -406,8 +406,8 @@
             },
             {
                 "name": "Deadly Medorlo",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "

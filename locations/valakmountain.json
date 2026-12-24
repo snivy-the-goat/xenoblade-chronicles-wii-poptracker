@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "Nopon Camp",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -37,8 +37,8 @@
                     },
                     {
                         "name": "Harict Chapel",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -55,8 +55,8 @@
                     },
                     {
                         "name": "Lava Cave",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -73,8 +73,8 @@
                     },
                     {
                         "name": "La Luz Church",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -91,8 +91,8 @@
                     },
                     {
                         "name": "Nofol Tower",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -109,8 +109,8 @@
                     },
                     {
                         "name": "Bionis Wrist",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -127,8 +127,8 @@
                     },
                     {
                         "name": "Agile Barbatos",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -145,8 +145,8 @@
                     },
                     {
                         "name": "Banquet Vassago",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -163,8 +163,8 @@
                     },
                     {
                         "name": "Hidden Gamigin",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -181,8 +181,8 @@
                     },
                     {
                         "name": "Exposure Wolfol",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -199,8 +199,8 @@
                     },
                     {
                         "name": "Moonlight Paimon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -217,8 +217,8 @@
                     },
                     {
                         "name": "Glorious Buer",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -235,8 +235,8 @@
                     },
                     {
                         "name": "Barbaric Sitri",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -253,8 +253,8 @@
                     },
                     {
                         "name": "Blizzard Belgazas",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -271,8 +271,8 @@
                     },
                     {
                         "name": "Conflagrant Raxeal",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -300,8 +300,8 @@
                 "children": [
                     {
                         "name": "Zokhed Pass",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -318,8 +318,8 @@
                     },
                     {
                         "name": "Mechonis Wound",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -336,8 +336,8 @@
                     },
                     {
                         "name": "Hollow Bone",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -354,8 +354,8 @@
                     },
                     {
                         "name": "Befalgar Pedestal",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -372,8 +372,8 @@
                     },
                     {
                         "name": "Three Sage Summit",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -390,8 +390,8 @@
                     },
                     {
                         "name": "Final Marcus",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -408,8 +408,8 @@
                     },
                     {
                         "name": "Vague Barbas",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -426,8 +426,8 @@
                     },
                     {
                         "name": "Wandering Amon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -444,8 +444,8 @@
                     },
                     {
                         "name": "North Star Gusion",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -462,8 +462,8 @@
                     },
                     {
                         "name": "Avalanche Abaasy",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

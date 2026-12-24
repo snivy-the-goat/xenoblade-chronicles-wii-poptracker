@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "Commander Oracion",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -48,8 +48,8 @@
                 "children": [
                     {
                         "name": "Left Leg Cooling Outlet",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -66,8 +66,8 @@
                     },
                     {
                         "name": "GF Main Power Switch",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -95,8 +95,8 @@
                 "children": [
                     {
                         "name": "1F Main Power Switch",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -124,8 +124,8 @@
                 "children": [
                     {
                         "name": "Destroyer Salvacion",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -153,8 +153,8 @@
                 "children": [
                     {
                         "name": "3F Main Power Switch",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -171,8 +171,8 @@
                     },
                     {
                         "name": "Lower Bulkhead Bridge",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -189,8 +189,8 @@
                     },
                     {
                         "name": "Amorous Arca",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -218,8 +218,8 @@
                 "children": [
                     {
                         "name": "Upper Bulkhead Bridge",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -236,8 +236,8 @@
                     },
                     {
                         "name": "4F Main Power Switch",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -254,8 +254,8 @@
                     },
                     {
                         "name": "Great Battle Scar",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -272,8 +272,8 @@
                     },
                     {
                         "name": "Machina Refuge",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -290,8 +290,8 @@
                     },
                     {
                         "name": "Revolutionary Bifrons",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -308,8 +308,8 @@
                     },
                     {
                         "name": "Infernal Crocell",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -337,8 +337,8 @@
                 "children": [
                     {
                         "name": "1st Zebrai Bulkhead",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -355,8 +355,8 @@
                     },
                     {
                         "name": "2nd Gamalt Bulkhead",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

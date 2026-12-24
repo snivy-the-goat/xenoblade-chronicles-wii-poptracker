@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "Tomb Approach",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -37,8 +37,8 @@
                     },
                     {
                         "name": "Sealed Chamber",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -55,8 +55,8 @@
                     },
                     {
                         "name": "Furious Jozan",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -84,8 +84,8 @@
                 "children": [
                     {
                         "name": "Ceremony Hall",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -102,8 +102,8 @@
                     },
                     {
                         "name": "Tomb Robber Pool",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -131,8 +131,8 @@
                 "children": [
                     {
                         "name": "Valley of Emperors",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -149,8 +149,8 @@
                     },
                     {
                         "name": "Tower of Trials - Bridge",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -167,8 +167,8 @@
                     },
                     {
                         "name": "Calm Anzabi",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

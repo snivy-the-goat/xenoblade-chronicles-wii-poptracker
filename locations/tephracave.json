@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "Tephra Path",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -37,8 +37,8 @@
                     },
                     {
                         "name": "Mag Mell Ruins",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -55,8 +55,8 @@
                     },
                     {
                         "name": "Rear Entrance",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -73,8 +73,8 @@
                     },
                     {
                         "name": "Spring of Grief",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -91,8 +91,8 @@
                     },
                     {
                         "name": "Cellar Bugworm",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -109,8 +109,8 @@
                     },
                     {
                         "name": "Wallslide Gwynry",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -127,8 +127,8 @@
                     },
                     {
                         "name": "Mining Patrichev",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -145,8 +145,8 @@
                     },
                     {
                         "name": "Solid Konev",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -163,8 +163,8 @@
                     },
                     {
                         "name": "Reckless Galdon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -181,8 +181,8 @@
                     },
                     {
                         "name": "Judicious Bunnitzol",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -210,8 +210,8 @@
                 "children": [
                     {
                         "name": "Vilia Lake",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -228,8 +228,8 @@
                     },
                     {
                         "name": "Bafalgar Tomb",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -246,8 +246,8 @@
                     },
                     {
                         "name": "Gluttonous Eugen",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -264,8 +264,8 @@
                     },
                     {
                         "name": "Plump Sprahda",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -293,8 +293,8 @@
                 "children": [
                     {
                         "name": "HeavenlyWindow",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -311,8 +311,8 @@
                     },
                     {
                         "name": "Musical Vanflare",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -329,8 +329,8 @@
                     },
                     {
                         "name": "Dazzling Tolosnia",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -347,8 +347,8 @@
                     },
                     {
                         "name": "Protective Torquidon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -365,8 +365,8 @@
                     },
                     {
                         "name": "Erratic Goliante",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -383,8 +383,8 @@
                     },
                     {
                         "name": "Reckless Zanden",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -401,8 +401,8 @@
                     },
                     {
                         "name": "Firework Geldesia",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -430,8 +430,8 @@
                 "children": [
                     {
                         "name": "Leg Pass",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

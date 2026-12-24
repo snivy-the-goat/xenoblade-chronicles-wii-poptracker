@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "High Entia Transporter",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -37,8 +37,8 @@
                     },
                     {
                         "name": "Prison Gate",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -66,8 +66,8 @@
                 "children": [
                     {
                         "name": "Prison Terrace",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

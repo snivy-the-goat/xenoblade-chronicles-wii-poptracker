@@ -19,8 +19,8 @@
                 "children": [
                     {
                         "name": "Ragrinar Canyon Path",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -46,8 +46,8 @@
                     },
                     {
                         "name": "Jabos Rock Rest Area",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -73,8 +73,8 @@
                     },
                     {
                         "name": "Kamos Guidepost",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -100,8 +100,8 @@
                     },
                     {
                         "name": "Refugee Camp",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -127,8 +127,8 @@
                     },
                     {
                         "name": "Raguel Bridge South",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -154,8 +154,8 @@
                     },
                     {
                         "name": "Raguel Bridge North",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -181,8 +181,8 @@
                     },
                     {
                         "name": "Napping Volfen",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -208,8 +208,8 @@
                     },
                     {
                         "name": "Vagrant Alfead",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -235,8 +235,8 @@
                     },
                     {
                         "name": "Armoured Rockwell",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -262,8 +262,8 @@
                     },
                     {
                         "name": "Violent Andante",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -289,8 +289,8 @@
                     },
                     {
                         "name": "White Eduardo",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -316,8 +316,8 @@
                     },
                     {
                         "name": "Clifftop Bayern",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -343,8 +343,8 @@
                     },
                     {
                         "name": "Mysterious Barnaby",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -370,8 +370,8 @@
                     },
                     {
                         "name": "Sniper Paramecia",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -397,8 +397,8 @@
                     },
                     {
                         "name": "Territorial Rotbart",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -424,8 +424,8 @@
                     },
                     {
                         "name": "Field Altrich",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -462,8 +462,8 @@
                 "children": [
                     {
                         "name": "Spiral Valley",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -489,8 +489,8 @@
                     },
                     {
                         "name": "Zax Guidepost",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -516,8 +516,8 @@
                     },
                     {
                         "name": "Bask Cave Passage",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -543,8 +543,8 @@
                     },
                     {
                         "name": "Observation Platform",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -570,8 +570,8 @@
                     },
                     {
                         "name": "Believers Paradise",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/Landmark.png",
+                        "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -597,8 +597,8 @@
                     },
                     {
                         "name": "Canyon Valencia",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -624,8 +624,8 @@
                     },
                     {
                         "name": "Night Cardamon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -651,8 +651,8 @@
                     },
                     {
                         "name": "Trainer Harmelon",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "
@@ -678,8 +678,8 @@
                     },
                     {
                         "name": "Immovable Gonzalez",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
+                        "chest_unopened_img": "/images/mapicons/UM.png",
+                        "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
                             " "

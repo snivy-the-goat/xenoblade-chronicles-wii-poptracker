@@ -10,8 +10,8 @@
         "children": [
             {
                 "name": "Makna Path",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -28,8 +28,8 @@
             },
             {
                 "name": "Agni Tablet",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -46,8 +46,8 @@
             },
             {
                 "name": "Waypoint Beacon",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -64,8 +64,8 @@
             },
             {
                 "name": "Lakeside",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -82,8 +82,8 @@
             },
             {
                 "name": "Divine Sanctuary",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -100,8 +100,8 @@
             },
             {
                 "name": "Seahorse Islet",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -118,8 +118,8 @@
             },
             {
                 "name": "Nopon Arch",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -136,8 +136,8 @@
             },
             {
                 "name": "Twisted Tree Gate",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -154,8 +154,8 @@
             },
             {
                 "name": "Village Entrance",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -172,8 +172,8 @@
             },
             {
                 "name": "Windmill Pavilion",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -190,8 +190,8 @@
             },
             {
                 "name": "Glowmoss Trihenge",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -208,8 +208,8 @@
             },
             {
                 "name": "Sparkling Pool",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -226,8 +226,8 @@
             },
             {
                 "name": "Pod Landing Site",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -244,8 +244,8 @@
             },
             {
                 "name": "Valak Pass",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -262,8 +262,8 @@
             },
             {
                 "name": "King Agnis Tomb",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -280,8 +280,8 @@
             },
             {
                 "name": "Agile Albatro",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -298,8 +298,8 @@
             },
             {
                 "name": "Lazy Bluco",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -316,8 +316,8 @@
             },
             {
                 "name": "Shimmering Forte",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -334,8 +334,8 @@
             },
             {
                 "name": "Obsessive Galgaron",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -352,8 +352,8 @@
             },
             {
                 "name": "Breezy Zolos",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -370,8 +370,8 @@
             },
             {
                 "name": "Magnificent Digalus",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -388,8 +388,8 @@
             },
             {
                 "name": "Illustrious Golteus",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -406,8 +406,8 @@
             },
             {
                 "name": "Unreliable Rezno",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -424,8 +424,8 @@
             },
             {
                 "name": "Elder Gragus",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -442,8 +442,8 @@
             },
             {
                 "name": "Brutal Gravar",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "

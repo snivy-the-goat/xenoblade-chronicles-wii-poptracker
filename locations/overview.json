@@ -1153,6 +1153,8 @@
 							"$TephraCaveAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1161,6 +1163,8 @@
 							""
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1169,6 +1173,8 @@
 							"$TephraCaveAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1177,6 +1183,8 @@
 							"$TephraCaveAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1185,6 +1193,8 @@
 							"$BionisLegAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1193,6 +1203,8 @@
 							"$BionisLegAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1201,6 +1213,8 @@
 							"$EtherMineAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1209,6 +1223,8 @@
 							"$SatorlMarshAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1217,6 +1233,8 @@
 							"$MaknaForestAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1225,6 +1243,8 @@
 							"$FrontierVillageAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1233,6 +1253,8 @@
 							"$HighEntiaTombAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1241,6 +1263,8 @@
 							"$HighEntiaTombAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1249,6 +1273,8 @@
 							"$HighEntiaTombAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1257,6 +1283,8 @@
 							"$HighEntiaTombAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1265,6 +1293,8 @@
 							"$PrisonIsland1Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1273,6 +1303,8 @@
 							"$ValakMountainAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1281,6 +1313,8 @@
 							"$SwordValleyAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1289,6 +1323,8 @@
 							"$GalahadFortressAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1297,6 +1333,8 @@
 							"$GalahadFortressAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1305,6 +1343,8 @@
 							"$MechonisFieldAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1313,6 +1353,8 @@
 							"$AgnirathaAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1321,6 +1363,8 @@
 							"$AgnirathaAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1329,6 +1373,8 @@
 							"$AgnirathaAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1337,6 +1383,8 @@
 							"$AgnirathaAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1345,6 +1393,8 @@
 							"$MechonisCoreAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1353,6 +1403,8 @@
 							"$MechonisCoreAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1361,6 +1413,8 @@
 							"$MechonisCoreAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1369,6 +1423,8 @@
 							"$MechonisCoreAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1377,6 +1433,8 @@
 							"$MechonisCoreAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1385,6 +1443,8 @@
 							"$BionisInterior2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1393,6 +1453,8 @@
 							"$PrisonIsland2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1401,6 +1463,8 @@
 							"$PrisonIsland2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1409,6 +1473,8 @@
 							"$PrisonIsland2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1417,6 +1483,8 @@
 							"$PrisonIsland2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1425,6 +1493,8 @@
 							"$PrisonIsland2Access"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					},
 					{
@@ -1433,6 +1503,8 @@
 							"$MemorySpaceAccess"
 						],
 						"visibility_rules": [],
+						"chest_unopened_img": "/images/items/Boss.png",
+						"chest_opened_img": "/images/mapicons/DeadBoss.png",
 						"item_count": 1
 					}
 				],

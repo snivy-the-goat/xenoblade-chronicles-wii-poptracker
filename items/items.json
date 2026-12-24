@@ -1,139 +1,119 @@
 [
     {
-        "name": "Steel Strike",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanSteelStrike.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanSteelStrike"
+        "name": "Air Slash",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Air Slash",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkAirSlash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkAirSlash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Air Slash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkAirSlash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkAirSlash"
+            },
+            {
+                "name": "Air Slash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkAirSlash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkAirSlash"
+            }
+        ]
     },
     {
-        "name": "Behave",
-        "type": "consumable",
-        "img": "images/items/characters/RikiBehave.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiBehave"
+        "name": "Back Slash",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Back Slash",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBackSlash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkBackSlash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Back Slash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBackSlash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkBackSlash"
+            },
+            {
+                "name": "Back Slash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBackSlash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkBackSlash"
+            }
+        ]
     },
     {
-        "name": "Shield Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaShieldBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaShieldBullet"
+        "name": "Battle Soul",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Battle Soul",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBattleSoul.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkBattleSoul",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Battle Soul - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBattleSoul.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkBattleSoul"
+            },
+            {
+                "name": "Battle Soul - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkBattleSoul.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkBattleSoul"
+            }
+        ]
     },
     {
-        "name": "Shaker Edge",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkShakerEdge.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkShakerEdge"
-    },
-    {
-        "name": "Power Smash",
-        "type": "toggle",
-        "img": "images/items/characters/FioraPowerSmash.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "FioraPowerSmash"
-    },
-    {
-        "name": "Drive Boost",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaDriveBoost.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaDriveBoost"
-    },
-    {
-        "name": "Peekaboo",
-        "type": "consumable",
-        "img": "images/items/characters/RikiPeekaboo.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiPeekaboo"
-    },
-    {
-        "name": "Monado Enchant",
-        "type": "toggle",
-        "img": "images/items/characters/ShulkMonadoEnchant.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "ShulkMonadoEnchant"
-    },
-    {
-        "name": "Peerless",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanPeerless.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanPeerless"
-    },
-    {
-        "name": "Monado Purge",
-        "type": "toggle",
-        "img": "images/items/characters/ShulkMonadoPurge.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "ShulkMonadoPurge"
-    },
-    {
-        "name": "Final Flicker",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanFinalFlicker.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanFinalFlicker"
+        "name": "Light Heal",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Light Heal",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkLightHeal.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkLightHeal",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Light Heal - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkLightHeal.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkLightHeal"
+            },
+            {
+                "name": "Light Heal - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkLightHeal.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkLightHeal"
+            }
+        ]
     },
     {
         "name": "Monado Armour",
@@ -144,168 +124,6 @@
         "codes": "ShulkMonadoArmour"
     },
     {
-        "name": "Lacerate",
-        "type": "toggle",
-        "img": "images/items/characters/FioraLacerate.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "FioraLacerate"
-    },
-    {
-        "name": "Summon Ice",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonIce.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonIce"
-    },
-    {
-        "name": "Heal Counter",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHealCounter.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHealCounter"
-    },
-    {
-        "name": "Cure Round",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaCureRound.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaCureRound"
-    },
-    {
-        "name": "Covert Stance",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaCovertStance.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaCovertStance"
-    },
-    {
-        "name": "Reflection",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaReflection.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaReflection"
-    },
-    {
-        "name": "Zero Gravity",
-        "type": "consumable",
-        "img": "images/items/characters/SevenZeroGravity.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenZeroGravity"
-    },
-    {
-        "name": "Summon Earth",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonEarth.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonEarth"
-    },
-    {
-        "name": "Bitey Bitey",
-        "type": "consumable",
-        "img": "images/items/characters/RikiBiteyBitey.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiBiteyBitey"
-    },
-    {
-        "name": "Guard Shift",
-        "type": "consumable",
-        "img": "images/items/characters/SevenGuardShift.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenGuardShift"
-    },
-    {
-        "name": "Engage",
-        "type": "consumable",
-        "img": "images/items/characters/ReynEngage.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynEngage"
-    },
-    {
-        "name": "Starlight Kick",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaStarlightKick.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaStarlightKick"
-    },
-    {
         "name": "Monado Buster",
         "type": "toggle",
         "img": "images/items/characters/ShulkMonadoBuster.png",
@@ -314,410 +132,12 @@
         "codes": "ShulkMonadoBuster"
     },
     {
-        "name": "Lock- On",
-        "type": "consumable",
-        "img": "images/items/characters/SevenLock-On.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "name": "Monado Cyclone",
+        "type": "toggle",
+        "img": "images/items/characters/ShulkMonadoCyclone.png",
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenLock-On"
-    },
-    {
-        "name": "Lariat",
-        "type": "consumable",
-        "img": "images/items/characters/ReynLariat.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynLariat"
-    },
-    {
-        "name": "Spirit Breath",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanSpiritBreath.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanSpiritBreath"
-    },
-    {
-        "name": "Rikiis Angry",
-        "type": "consumable",
-        "img": "images/items/characters/RikiRikiisAngry.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiRikiisAngry"
-    },
-    {
-        "name": "Sneaky",
-        "type": "consumable",
-        "img": "images/items/characters/RikiSneaky.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiSneaky"
-    },
-    {
-        "name": "Summon Flare",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonFlare.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonFlare"
-    },
-    {
-        "name": "Thunder",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanThunder.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanThunder"
-    },
-    {
-        "name": "Tantrum",
-        "type": "consumable",
-        "img": "images/items/characters/RikiTantrum.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiTantrum"
-    },
-    {
-        "name": "Guard Shift",
-        "type": "consumable",
-        "img": "images/items/characters/ReynGuardShift.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynGuardShift"
-    },
-    {
-        "name": "Heat Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHeatBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHeatBullet"
-    },
-    {
-        "name": "Light Heal",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkLightHeal.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkLightHeal"
-    },
-    {
-        "name": "Play Dead",
-        "type": "consumable",
-        "img": "images/items/characters/RikiPlayDead.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiPlayDead"
-    },
-    {
-        "name": "Gale Slash",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanGaleSlash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanGaleSlash"
-    },
-    {
-        "name": "Shadow Stitch",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaShadowStitch.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaShadowStitch"
-    },
-    {
-        "name": "Air Fang",
-        "type": "consumable",
-        "img": "images/items/characters/SevenAirFang.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenAirFang"
-    },
-    {
-        "name": "Hero Time",
-        "type": "consumable",
-        "img": "images/items/characters/RikiHeroTime.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiHeroTime"
-    },
-    {
-        "name": "Hypnotise",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaHypnotise.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaHypnotise"
-    },
-    {
-        "name": "Last Stand",
-        "type": "consumable",
-        "img": "images/items/characters/ReynLastStand.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynLastStand"
-    },
-    {
-        "name": "Cure Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaCureBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaCureBullet"
-    },
-    {
-        "name": "Summon Aqua",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonAqua.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonAqua"
-    },
-    {
-        "name": "Speed Shift",
-        "type": "consumable",
-        "img": "images/items/characters/SevenSpeedShift.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenSpeedShift"
-    },
-    {
-        "name": "Shield Bash",
-        "type": "consumable",
-        "img": "images/items/characters/ReynShieldBash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynShieldBash"
-    },
-    {
-        "name": "Anchor Chain",
-        "type": "consumable",
-        "img": "images/items/characters/ReynAnchorChain.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynAnchorChain"
-    },
-    {
-        "name": "Bedtime",
-        "type": "consumable",
-        "img": "images/items/characters/RikiBedtime.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiBedtime"
-    },
-    {
-        "name": "Healing Gift",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaHealingGift.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaHealingGift"
-    },
-    {
-        "name": "Spear Blade",
-        "type": "consumable",
-        "img": "images/items/characters/SevenSpearBlade.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenSpearBlade"
-    },
-    {
-        "name": "Jawsof Death",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanJawsofDeath.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanJawsofDeath"
-    },
-    {
-        "name": "Blinding Blossom",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanBlindingBlossom.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanBlindingBlossom"
-    },
-    {
-        "name": "Final Cross",
-        "type": "consumable",
-        "img": "images/items/characters/SevenFinalCross.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenFinalCross"
+        "codes": "ShulkMonadoCyclone"
     },
     {
         "name": "Monado Eater",
@@ -728,362 +148,20 @@
         "codes": "ShulkMonadoEater"
     },
     {
-        "name": "Aura Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaAuraBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaAuraBullet"
-    },
-    {
-        "name": "Rage",
-        "type": "consumable",
-        "img": "images/items/characters/ReynRage.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynRage"
-    },
-    {
-        "name": "Shutdown",
-        "type": "consumable",
-        "img": "images/items/characters/SevenShutdown.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenShutdown"
-    },
-    {
-        "name": "Bone Upper",
-        "type": "consumable",
-        "img": "images/items/characters/ReynBoneUpper.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynBoneUpper"
-    },
-    {
-        "name": "Healing Energy",
-        "type": "consumable",
-        "img": "images/items/characters/SevenHealingEnergy.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenHealingEnergy"
-    },
-    {
-        "name": "Hammer Beat",
-        "type": "consumable",
-        "img": "images/items/characters/ReynHammerBeat.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynHammerBeat"
-    },
-    {
-        "name": "Stream Edge",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkStreamEdge.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkStreamEdge"
-    },
-    {
-        "name": "Sword Drive",
-        "type": "consumable",
-        "img": "images/items/characters/ReynSwordDrive.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynSwordDrive"
-    },
-    {
-        "name": "Back Slash",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkBackSlash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkBackSlash"
-    },
-    {
-        "name": "Thunder Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaThunderBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaThunderBullet"
-    },
-    {
-        "name": "Mag Storm",
-        "type": "consumable",
-        "img": "images/items/characters/SevenMagStorm.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenMagStorm"
-    },
-    {
-        "name": "Wild Down",
-        "type": "consumable",
-        "img": "images/items/characters/ReynWildDown.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynWildDown"
-    },
-    {
-        "name": "Double Blade",
-        "type": "consumable",
-        "img": "images/items/characters/SevenDoubleBlade.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenDoubleBlade"
-    },
-    {
-        "name": "Worldly Slash",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanWorldlySlash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanWorldlySlash"
-    },
-    {
-        "name": "Happy Happy",
-        "type": "consumable",
-        "img": "images/items/characters/RikiHappyHappy.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiHappyHappy"
-    },
-    {
-        "name": "Lurgy",
-        "type": "consumable",
-        "img": "images/items/characters/RikiLurgy.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiLurgy"
-    },
-    {
-        "name": "Hidden Thorn",
+        "name": "Monado Enchant",
         "type": "toggle",
-        "img": "images/items/characters/FioraHiddenThorn.png",
+        "img": "images/items/characters/ShulkMonadoEnchant.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "FioraHiddenThorn"
+        "codes": "ShulkMonadoEnchant"
     },
     {
-        "name": "Shadow Eye",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkShadowEye.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
+        "name": "Monado Purge",
+        "type": "toggle",
+        "img": "images/items/characters/ShulkMonadoPurge.png",
+        "initial_active_state": false,
         "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkShadowEye"
-    },
-    {
-        "name": "Head Shaker",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHeadShaker.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHeadShaker"
-    },
-    {
-        "name": "Summon Copy",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonCopy.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonCopy"
-    },
-    {
-        "name": "Mind Blast",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaMindBlast.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaMindBlast"
-    },
-    {
-        "name": "Double Wind",
-        "type": "consumable",
-        "img": "images/items/characters/SevenDoubleWind.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenDoubleWind"
-    },
-    {
-        "name": "Say Sorry",
-        "type": "consumable",
-        "img": "images/items/characters/RikiSaySorry.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiSaySorry"
-    },
-    {
-        "name": "Heat Haze",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanHeatHaze.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanHeatHaze"
-    },
-    {
-        "name": "Serene Heart",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanSereneHeart.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanSereneHeart"
-    },
-    {
-        "name": "Metal Blast",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaMetalBlast.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaMetalBlast"
+        "codes": "ShulkMonadoPurge"
     },
     {
         "name": "Monado Shield",
@@ -1094,48 +172,6 @@
         "codes": "ShulkMonadoShield"
     },
     {
-        "name": "Burst End",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaBurstEnd.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaBurstEnd"
-    },
-    {
-        "name": "Battle Soul",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkBattleSoul.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkBattleSoul"
-    },
-    {
-        "name": "Electric Gutbuster",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanElectricGutbuster.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanElectricGutbuster"
-    },
-    {
         "name": "Monado Speed",
         "type": "toggle",
         "img": "images/items/characters/ShulkMonadoSpeed.png",
@@ -1144,160 +180,3008 @@
         "codes": "ShulkMonadoSpeed"
     },
     {
-        "name": "Power Effect",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaPowerEffect.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaPowerEffect"
+        "name": "Shadow Eye",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shadow Eye",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShadowEye.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkShadowEye",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shadow Eye - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShadowEye.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkShadowEye"
+            },
+            {
+                "name": "Shadow Eye - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShadowEye.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkShadowEye"
+            }
+        ]
     },
     {
-        "name": "War Swing",
-        "type": "consumable",
-        "img": "images/items/characters/ReynWarSwing.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynWarSwing"
+        "name": "Shaker Edge",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shaker Edge",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShakerEdge.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkShakerEdge",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shaker Edge - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShakerEdge.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkShakerEdge"
+            },
+            {
+                "name": "Shaker Edge - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkShakerEdge.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkShakerEdge"
+            }
+        ]
     },
     {
-        "name": "Aura Burst",
-        "type": "consumable",
-        "img": "images/items/characters/ReynAuraBurst.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynAuraBurst"
-    },
-    {
-        "name": "Soaring Tempest",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanSoaringTempest.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanSoaringTempest"
+        "name": "Shulk",
+        "type": "static",
+        "img": "images/items/characters/Shulk.png",
+        "codes": "ShulkIcon"
     },
     {
         "name": "Slit Edge",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkSlitEdge.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkSlitEdge"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Slit Edge",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkSlitEdge.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkSlitEdge",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Slit Edge - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkSlitEdge.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkSlitEdge"
+            },
+            {
+                "name": "Slit Edge - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkSlitEdge.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkSlitEdge"
+            }
+        ]
     },
     {
-        "name": "Burninate",
-        "type": "consumable",
-        "img": "images/items/characters/RikiBurninate.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiBurninate"
+        "name": "Stream Edge",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Stream Edge",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkStreamEdge.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ShulkStreamEdge",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Stream Edge - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkStreamEdge.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ShulkStreamEdge"
+            },
+            {
+                "name": "Stream Edge - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ShulkStreamEdge.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ShulkStreamEdge"
+            }
+        ]
+    },
+    {
+        "name": "Anchor Chain",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Anchor Chain",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAnchorChain.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynAnchorChain",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Anchor Chain - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAnchorChain.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynAnchorChain"
+            },
+            {
+                "name": "Anchor Chain - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAnchorChain.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynAnchorChain"
+            }
+        ]
+    },
+    {
+        "name": "Aura Burst",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Aura Burst",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAuraBurst.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynAuraBurst",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Aura Burst - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAuraBurst.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynAuraBurst"
+            },
+            {
+                "name": "Aura Burst - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynAuraBurst.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynAuraBurst"
+            }
+        ]
     },
     {
         "name": "Berserker",
-        "type": "consumable",
-        "img": "images/items/characters/ReynBerserker.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynBerserker"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Berserker",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBerserker.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynBerserker",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Berserker - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBerserker.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynBerserker"
+            },
+            {
+                "name": "Berserker - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBerserker.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynBerserker"
+            }
+        ]
     },
     {
-        "name": "Head Shot",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHeadShot.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHeadShot"
+        "name": "Bone Upper",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Bone Upper",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBoneUpper.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynBoneUpper",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Bone Upper - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBoneUpper.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynBoneUpper"
+            },
+            {
+                "name": "Bone Upper - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynBoneUpper.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynBoneUpper"
+            }
+        ]
     },
     {
-        "name": "Screw Edge",
-        "type": "toggle",
-        "img": "images/items/characters/FioraScrewEdge.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "FioraScrewEdge"
+        "name": "Dive Sobat",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Dive Sobat",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynDiveSobat.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynDiveSobat",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Dive Sobat - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynDiveSobat.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynDiveSobat"
+            },
+            {
+                "name": "Dive Sobat - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynDiveSobat.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynDiveSobat"
+            }
+        ]
+    },
+    {
+        "name": "Engage",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Engage",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynEngage.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynEngage",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Engage - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynEngage.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynEngage"
+            },
+            {
+                "name": "Engage - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynEngage.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynEngage"
+            }
+        ]
+    },
+    {
+        "name": "Guard Shift",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Guard Shift",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynGuardShift.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynGuardShift",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Guard Shift - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynGuardShift.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynGuardShift"
+            },
+            {
+                "name": "Guard Shift - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynGuardShift.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynGuardShift"
+            }
+        ]
+    },
+    {
+        "name": "Hammer Beat",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Hammer Beat",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynHammerBeat.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynHammerBeat",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Hammer Beat - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynHammerBeat.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynHammerBeat"
+            },
+            {
+                "name": "Hammer Beat - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynHammerBeat.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynHammerBeat"
+            }
+        ]
+    },
+    {
+        "name": "Lariat",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Lariat",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLariat.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynLariat",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Lariat - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLariat.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynLariat"
+            },
+            {
+                "name": "Lariat - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLariat.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynLariat"
+            }
+        ]
+    },
+    {
+        "name": "Last Stand",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Last Stand",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLastStand.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynLastStand",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Last Stand - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLastStand.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynLastStand"
+            },
+            {
+                "name": "Last Stand - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynLastStand.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynLastStand"
+            }
+        ]
     },
     {
         "name": "Magnum Charge",
-        "type": "consumable",
-        "img": "images/items/characters/ReynMagnumCharge.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynMagnumCharge"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Magnum Charge",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynMagnumCharge.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynMagnumCharge",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Magnum Charge - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynMagnumCharge.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynMagnumCharge"
+            },
+            {
+                "name": "Magnum Charge - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynMagnumCharge.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynMagnumCharge"
+            }
+        ]
+    },
+    {
+        "name": "Rage",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Rage",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynRage.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynRage",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Rage - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynRage.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynRage"
+            },
+            {
+                "name": "Rage - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynRage.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynRage"
+            }
+        ]
+    },
+    {
+        "name": "Reyn",
+        "type": "static",
+        "img": "images/items/characters/Reyn.png",
+        "codes": "ReynIcon"
+    },
+    {
+        "name": "Shield Bash",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shield Bash",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynShieldBash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynShieldBash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shield Bash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynShieldBash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynShieldBash"
+            },
+            {
+                "name": "Shield Bash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynShieldBash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynShieldBash"
+            }
+        ]
+    },
+    {
+        "name": "Sword Drive",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Sword Drive",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynSwordDrive.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynSwordDrive",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Sword Drive - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynSwordDrive.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynSwordDrive"
+            },
+            {
+                "name": "Sword Drive - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynSwordDrive.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynSwordDrive"
+            }
+        ]
+    },
+    {
+        "name": "War Swing",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "War Swing",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWarSwing.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynWarSwing",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "War Swing - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWarSwing.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynWarSwing"
+            },
+            {
+                "name": "War Swing - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWarSwing.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynWarSwing"
+            }
+        ]
+    },
+    {
+        "name": "Wild Down",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Wild Down",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWildDown.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "ReynWildDown",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Wild Down - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWildDown.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "ReynWildDown"
+            },
+            {
+                "name": "Wild Down - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/ReynWildDown.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "ReynWildDown"
+            }
+        ]
+    },
+    {
+        "name": "Aura Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Aura Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaAuraBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaAuraBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Aura Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaAuraBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaAuraBullet"
+            },
+            {
+                "name": "Aura Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaAuraBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaAuraBullet"
+            }
+        ]
+    },
+    {
+        "name": "Covert Stance",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Covert Stance",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCovertStance.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaCovertStance",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Covert Stance - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCovertStance.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaCovertStance"
+            },
+            {
+                "name": "Covert Stance - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCovertStance.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaCovertStance"
+            }
+        ]
+    },
+    {
+        "name": "Cure Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Cure Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaCureBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Cure Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaCureBullet"
+            },
+            {
+                "name": "Cure Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaCureBullet"
+            }
+        ]
+    },
+    {
+        "name": "Cure Round",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Cure Round",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureRound.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaCureRound",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Cure Round - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureRound.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaCureRound"
+            },
+            {
+                "name": "Cure Round - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaCureRound.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaCureRound"
+            }
+        ]
+    },
+    {
+        "name": "Drive Boost",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Drive Boost",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaDriveBoost.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaDriveBoost",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Drive Boost - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaDriveBoost.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaDriveBoost"
+            },
+            {
+                "name": "Drive Boost - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaDriveBoost.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaDriveBoost"
+            }
+        ]
+    },
+    {
+        "name": "Head Shaker",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Head Shaker",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShaker.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHeadShaker",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Head Shaker - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShaker.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHeadShaker"
+            },
+            {
+                "name": "Head Shaker - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShaker.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHeadShaker"
+            }
+        ]
+    },
+    {
+        "name": "Head Shot",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Head Shot",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShot.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHeadShot",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Head Shot - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShot.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHeadShot"
+            },
+            {
+                "name": "Head Shot - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeadShot.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHeadShot"
+            }
+        ]
+    },
+    {
+        "name": "Heal Blast",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heal Blast",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBlast.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHealBlast",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heal Blast - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBlast.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHealBlast"
+            },
+            {
+                "name": "Heal Blast - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBlast.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHealBlast"
+            }
+        ]
+    },
+    {
+        "name": "Heal Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heal Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHealBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heal Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHealBullet"
+            },
+            {
+                "name": "Heal Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHealBullet"
+            }
+        ]
+    },
+    {
+        "name": "Heal Counter",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heal Counter",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealCounter.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHealCounter",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heal Counter - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealCounter.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHealCounter"
+            },
+            {
+                "name": "Heal Counter - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealCounter.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHealCounter"
+            }
+        ]
+    },
+    {
+        "name": "Heal Round",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heal Round",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealRound.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHealRound",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heal Round - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealRound.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHealRound"
+            },
+            {
+                "name": "Heal Round - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHealRound.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHealRound"
+            }
+        ]
+    },
+    {
+        "name": "Heat Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heat Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeatBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaHeatBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heat Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeatBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaHeatBullet"
+            },
+            {
+                "name": "Heat Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaHeatBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaHeatBullet"
+            }
+        ]
+    },
+    {
+        "name": "Metal Blast",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Metal Blast",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaMetalBlast.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaMetalBlast",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Metal Blast - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaMetalBlast.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaMetalBlast"
+            },
+            {
+                "name": "Metal Blast - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaMetalBlast.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaMetalBlast"
+            }
+        ]
+    },
+    {
+        "name": "Sharla",
+        "type": "static",
+        "img": "images/items/characters/Sharla.png",
+        "codes": "SharlaIcon"
+    },
+    {
+        "name": "Shield Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shield Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaShieldBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaShieldBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shield Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaShieldBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaShieldBullet"
+            },
+            {
+                "name": "Shield Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaShieldBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaShieldBullet"
+            }
+        ]
+    },
+    {
+        "name": "Thunder Bullet",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Thunder Bullet",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaThunderBullet.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaThunderBullet",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Thunder Bullet - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaThunderBullet.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaThunderBullet"
+            },
+            {
+                "name": "Thunder Bullet - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaThunderBullet.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaThunderBullet"
+            }
+        ]
+    },
+    {
+        "name": "Tranquilliser",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Tranquilliser",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaTranquilliser.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SharlaTranquilliser",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Tranquilliser - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaTranquilliser.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SharlaTranquilliser"
+            },
+            {
+                "name": "Tranquilliser - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SharlaTranquilliser.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SharlaTranquilliser"
+            }
+        ]
+    },
+    {
+        "name": "Battle Eye",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Battle Eye",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBattleEye.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanBattleEye",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Battle Eye - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBattleEye.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanBattleEye"
+            },
+            {
+                "name": "Battle Eye - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBattleEye.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanBattleEye"
+            }
+        ]
+    },
+    {
+        "name": "Blinding Blossom",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Blinding Blossom",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBlindingBlossom.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanBlindingBlossom",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Blinding Blossom - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBlindingBlossom.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanBlindingBlossom"
+            },
+            {
+                "name": "Blinding Blossom - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanBlindingBlossom.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanBlindingBlossom"
+            }
+        ]
+    },
+    {
+        "name": "Demon Slayer",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Demon Slayer",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanDemonSlayer.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanDemonSlayer",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Demon Slayer - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanDemonSlayer.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanDemonSlayer"
+            },
+            {
+                "name": "Demon Slayer - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanDemonSlayer.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanDemonSlayer"
+            }
+        ]
+    },
+    {
+        "name": "Dunban",
+        "type": "static",
+        "img": "images/items/characters/Dunban.png",
+        "codes": "DunbanIcon"
+    },
+    {
+        "name": "Electric Gutbuster",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Electric Gutbuster",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanElectricGutbuster.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanElectricGutbuster",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Electric Gutbuster - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanElectricGutbuster.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanElectricGutbuster"
+            },
+            {
+                "name": "Electric Gutbuster - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanElectricGutbuster.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanElectricGutbuster"
+            }
+        ]
+    },
+    {
+        "name": "Final Flicker",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Final Flicker",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanFinalFlicker.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanFinalFlicker",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Final Flicker - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanFinalFlicker.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanFinalFlicker"
+            },
+            {
+                "name": "Final Flicker - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanFinalFlicker.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanFinalFlicker"
+            }
+        ]
+    },
+    {
+        "name": "Gale Slash",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Gale Slash",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanGaleSlash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanGaleSlash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Gale Slash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanGaleSlash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanGaleSlash"
+            },
+            {
+                "name": "Gale Slash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanGaleSlash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanGaleSlash"
+            }
+        ]
+    },
+    {
+        "name": "Heat Haze",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Heat Haze",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanHeatHaze.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanHeatHaze",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Heat Haze - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanHeatHaze.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanHeatHaze"
+            },
+            {
+                "name": "Heat Haze - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanHeatHaze.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanHeatHaze"
+            }
+        ]
+    },
+    {
+        "name": "Jawsof Death",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Jawsof Death",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanJawsofDeath.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanJawsofDeath",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Jawsof Death - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanJawsofDeath.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanJawsofDeath"
+            },
+            {
+                "name": "Jawsof Death - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanJawsofDeath.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanJawsofDeath"
+            }
+        ]
+    },
+    {
+        "name": "Peerless",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Peerless",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanPeerless.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanPeerless",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Peerless - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanPeerless.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanPeerless"
+            },
+            {
+                "name": "Peerless - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanPeerless.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanPeerless"
+            }
+        ]
+    },
+    {
+        "name": "Serene Heart",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Serene Heart",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSereneHeart.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanSereneHeart",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Serene Heart - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSereneHeart.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanSereneHeart"
+            },
+            {
+                "name": "Serene Heart - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSereneHeart.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanSereneHeart"
+            }
+        ]
+    },
+    {
+        "name": "Soaring Tempest",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Soaring Tempest",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSoaringTempest.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanSoaringTempest",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Soaring Tempest - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSoaringTempest.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanSoaringTempest"
+            },
+            {
+                "name": "Soaring Tempest - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSoaringTempest.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanSoaringTempest"
+            }
+        ]
+    },
+    {
+        "name": "Spirit Breath",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Spirit Breath",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSpiritBreath.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanSpiritBreath",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Spirit Breath - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSpiritBreath.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanSpiritBreath"
+            },
+            {
+                "name": "Spirit Breath - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSpiritBreath.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanSpiritBreath"
+            }
+        ]
+    },
+    {
+        "name": "Steel Strike",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Steel Strike",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSteelStrike.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanSteelStrike",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Steel Strike - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSteelStrike.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanSteelStrike"
+            },
+            {
+                "name": "Steel Strike - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanSteelStrike.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanSteelStrike"
+            }
+        ]
+    },
+    {
+        "name": "Tempest Kick",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Tempest Kick",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanTempestKick.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanTempestKick",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Tempest Kick - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanTempestKick.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanTempestKick"
+            },
+            {
+                "name": "Tempest Kick - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanTempestKick.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanTempestKick"
+            }
+        ]
+    },
+    {
+        "name": "Thunder",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Thunder",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanThunder.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanThunder",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Thunder - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanThunder.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanThunder"
+            },
+            {
+                "name": "Thunder - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanThunder.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanThunder"
+            }
+        ]
+    },
+    {
+        "name": "Worldly Slash",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Worldly Slash",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanWorldlySlash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "DunbanWorldlySlash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Worldly Slash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanWorldlySlash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "DunbanWorldlySlash"
+            },
+            {
+                "name": "Worldly Slash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/DunbanWorldlySlash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "DunbanWorldlySlash"
+            }
+        ]
+    },
+    {
+        "name": "Burst End",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Burst End",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaBurstEnd.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaBurstEnd",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Burst End - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaBurstEnd.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaBurstEnd"
+            },
+            {
+                "name": "Burst End - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaBurstEnd.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaBurstEnd"
+            }
+        ]
+    },
+    {
+        "name": "Healing Gift",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Healing Gift",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHealingGift.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaHealingGift",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Healing Gift - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHealingGift.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaHealingGift"
+            },
+            {
+                "name": "Healing Gift - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHealingGift.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaHealingGift"
+            }
+        ]
+    },
+    {
+        "name": "Hypnotise",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Hypnotise",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHypnotise.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaHypnotise",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Hypnotise - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHypnotise.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaHypnotise"
+            },
+            {
+                "name": "Hypnotise - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaHypnotise.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaHypnotise"
+            }
+        ]
+    },
+    {
+        "name": "Melia",
+        "type": "static",
+        "img": "images/items/characters/Melia.png",
+        "codes": "MeliaIcon"
+    },
+    {
+        "name": "Mind Blast",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Mind Blast",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaMindBlast.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaMindBlast",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Mind Blast - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaMindBlast.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaMindBlast"
+            },
+            {
+                "name": "Mind Blast - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaMindBlast.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaMindBlast"
+            }
+        ]
+    },
+    {
+        "name": "Power Effect",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Power Effect",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaPowerEffect.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaPowerEffect",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Power Effect - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaPowerEffect.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaPowerEffect"
+            },
+            {
+                "name": "Power Effect - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaPowerEffect.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaPowerEffect"
+            }
+        ]
+    },
+    {
+        "name": "Reflection",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Reflection",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaReflection.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaReflection",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Reflection - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaReflection.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaReflection"
+            },
+            {
+                "name": "Reflection - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaReflection.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaReflection"
+            }
+        ]
+    },
+    {
+        "name": "Shadow Stitch",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shadow Stitch",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaShadowStitch.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaShadowStitch",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shadow Stitch - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaShadowStitch.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaShadowStitch"
+            },
+            {
+                "name": "Shadow Stitch - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaShadowStitch.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaShadowStitch"
+            }
+        ]
+    },
+    {
+        "name": "Spear Break",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Spear Break",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSpearBreak.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSpearBreak",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Spear Break - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSpearBreak.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSpearBreak"
+            },
+            {
+                "name": "Spear Break - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSpearBreak.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSpearBreak"
+            }
+        ]
+    },
+    {
+        "name": "Starlight Kick",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Starlight Kick",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaStarlightKick.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaStarlightKick",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Starlight Kick - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaStarlightKick.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaStarlightKick"
+            },
+            {
+                "name": "Starlight Kick - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaStarlightKick.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaStarlightKick"
+            }
+        ]
+    },
+    {
+        "name": "Summon Aqua",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Aqua",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonAqua.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonAqua",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Aqua - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonAqua.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonAqua"
+            },
+            {
+                "name": "Summon Aqua - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonAqua.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonAqua"
+            }
+        ]
+    },
+    {
+        "name": "Summon Bolt",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Bolt",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonBolt.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonBolt",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Bolt - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonBolt.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonBolt"
+            },
+            {
+                "name": "Summon Bolt - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonBolt.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonBolt"
+            }
+        ]
+    },
+    {
+        "name": "Summon Copy",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Copy",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonCopy.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonCopy",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Copy - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonCopy.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonCopy"
+            },
+            {
+                "name": "Summon Copy - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonCopy.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonCopy"
+            }
+        ]
+    },
+    {
+        "name": "Summon Earth",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Earth",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonEarth.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonEarth",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Earth - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonEarth.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonEarth"
+            },
+            {
+                "name": "Summon Earth - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonEarth.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonEarth"
+            }
+        ]
+    },
+    {
+        "name": "Summon Flare",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Flare",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonFlare.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonFlare",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Flare - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonFlare.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonFlare"
+            },
+            {
+                "name": "Summon Flare - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonFlare.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonFlare"
+            }
+        ]
+    },
+    {
+        "name": "Summon Ice",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Ice",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonIce.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonIce",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Ice - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonIce.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonIce"
+            },
+            {
+                "name": "Summon Ice - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonIce.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonIce"
+            }
+        ]
+    },
+    {
+        "name": "Summon Wind",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Summon Wind",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonWind.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "MeliaSummonWind",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Summon Wind - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonWind.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "MeliaSummonWind"
+            },
+            {
+                "name": "Summon Wind - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/MeliaSummonWind.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "MeliaSummonWind"
+            }
+        ]
+    },
+    {
+        "name": "Bedtime",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Bedtime",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBedtime.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiBedtime",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Bedtime - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBedtime.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiBedtime"
+            },
+            {
+                "name": "Bedtime - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBedtime.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiBedtime"
+            }
+        ]
+    },
+    {
+        "name": "Behave",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Behave",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBehave.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiBehave",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Behave - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBehave.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiBehave"
+            },
+            {
+                "name": "Behave - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBehave.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiBehave"
+            }
+        ]
+    },
+    {
+        "name": "Bitey Bitey",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Bitey Bitey",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBiteyBitey.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiBiteyBitey",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Bitey Bitey - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBiteyBitey.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiBiteyBitey"
+            },
+            {
+                "name": "Bitey Bitey - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBiteyBitey.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiBiteyBitey"
+            }
+        ]
+    },
+    {
+        "name": "Burninate",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Burninate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBurninate.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiBurninate",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Burninate - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBurninate.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiBurninate"
+            },
+            {
+                "name": "Burninate - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiBurninate.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiBurninate"
+            }
+        ]
+    },
+    {
+        "name": "Freezinate",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Freezinate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiFreezinate.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiFreezinate",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Freezinate - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiFreezinate.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiFreezinate"
+            },
+            {
+                "name": "Freezinate - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiFreezinate.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiFreezinate"
+            }
+        ]
+    },
+    {
+        "name": "Happy Happy",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Happy Happy",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHappyHappy.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiHappyHappy",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Happy Happy - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHappyHappy.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiHappyHappy"
+            },
+            {
+                "name": "Happy Happy - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHappyHappy.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiHappyHappy"
+            }
+        ]
+    },
+    {
+        "name": "Hero Time",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Hero Time",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHeroTime.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiHeroTime",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Hero Time - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHeroTime.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiHeroTime"
+            },
+            {
+                "name": "Hero Time - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiHeroTime.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiHeroTime"
+            }
+        ]
+    },
+    {
+        "name": "Lurgy",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Lurgy",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiLurgy.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiLurgy",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Lurgy - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiLurgy.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiLurgy"
+            },
+            {
+                "name": "Lurgy - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiLurgy.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiLurgy"
+            }
+        ]
+    },
+    {
+        "name": "Peekaboo",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Peekaboo",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPeekaboo.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiPeekaboo",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Peekaboo - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPeekaboo.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiPeekaboo"
+            },
+            {
+                "name": "Peekaboo - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPeekaboo.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiPeekaboo"
+            }
+        ]
+    },
+    {
+        "name": "Play Dead",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Play Dead",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPlayDead.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiPlayDead",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Play Dead - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPlayDead.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiPlayDead"
+            },
+            {
+                "name": "Play Dead - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiPlayDead.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiPlayDead"
+            }
+        ]
+    },
+    {
+        "name": "Riki",
+        "type": "static",
+        "img": "images/items/characters/Riki.png",
+        "codes": "RikiIcon"
+    },
+    {
+        "name": "Rikiis Angry",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Rikiis Angry",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRikiisAngry.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiRikiisAngry",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Rikiis Angry - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRikiisAngry.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiRikiisAngry"
+            },
+            {
+                "name": "Rikiis Angry - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRikiisAngry.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiRikiisAngry"
+            }
+        ]
+    },
+    {
+        "name": "Roly- Poly",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Roly- Poly",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRoly-Poly.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiRoly-Poly",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Roly- Poly - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRoly-Poly.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiRoly-Poly"
+            },
+            {
+                "name": "Roly- Poly - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiRoly-Poly.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiRoly-Poly"
+            }
+        ]
+    },
+    {
+        "name": "Say Sorry",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Say Sorry",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSaySorry.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiSaySorry",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Say Sorry - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSaySorry.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiSaySorry"
+            },
+            {
+                "name": "Say Sorry - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSaySorry.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiSaySorry"
+            }
+        ]
+    },
+    {
+        "name": "Sneaky",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Sneaky",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSneaky.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiSneaky",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Sneaky - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSneaky.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiSneaky"
+            },
+            {
+                "name": "Sneaky - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiSneaky.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiSneaky"
+            }
+        ]
+    },
+    {
+        "name": "Tantrum",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Tantrum",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiTantrum.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiTantrum",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Tantrum - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiTantrum.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiTantrum"
+            },
+            {
+                "name": "Tantrum - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiTantrum.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiTantrum"
+            }
+        ]
+    },
+    {
+        "name": "You Can Do It",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "You Can Do It",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiYouCanDoIt.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "RikiYouCanDoIt",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "You Can Do It - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiYouCanDoIt.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "RikiYouCanDoIt"
+            },
+            {
+                "name": "You Can Do It - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/RikiYouCanDoIt.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "RikiYouCanDoIt"
+            }
+        ]
+    },
+    {
+        "name": "Air Fang",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Air Fang",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenAirFang.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenAirFang",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Air Fang - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenAirFang.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenAirFang"
+            },
+            {
+                "name": "Air Fang - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenAirFang.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenAirFang"
+            }
+        ]
+    },
+    {
+        "name": "Cross Impact",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Cross Impact",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenCrossImpact.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenCrossImpact",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Cross Impact - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenCrossImpact.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenCrossImpact"
+            },
+            {
+                "name": "Cross Impact - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenCrossImpact.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenCrossImpact"
+            }
+        ]
+    },
+    {
+        "name": "Double Blade",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Double Blade",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleBlade.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenDoubleBlade",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Double Blade - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleBlade.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenDoubleBlade"
+            },
+            {
+                "name": "Double Blade - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleBlade.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenDoubleBlade"
+            }
+        ]
+    },
+    {
+        "name": "Double Wind",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Double Wind",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleWind.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenDoubleWind",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Double Wind - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleWind.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenDoubleWind"
+            },
+            {
+                "name": "Double Wind - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenDoubleWind.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenDoubleWind"
+            }
+        ]
+    },
+    {
+        "name": "Ether Drain",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Ether Drain",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenEtherDrain.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenEtherDrain",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Ether Drain - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenEtherDrain.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenEtherDrain"
+            },
+            {
+                "name": "Ether Drain - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenEtherDrain.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenEtherDrain"
+            }
+        ]
+    },
+    {
+        "name": "Final Cross",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Final Cross",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenFinalCross.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenFinalCross",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Final Cross - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenFinalCross.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenFinalCross"
+            },
+            {
+                "name": "Final Cross - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenFinalCross.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenFinalCross"
+            }
+        ]
+    },
+    {
+        "name": "Guard Shift",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Guard Shift",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenGuardShift.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenGuardShift",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Guard Shift - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenGuardShift.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenGuardShift"
+            },
+            {
+                "name": "Guard Shift - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenGuardShift.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenGuardShift"
+            }
+        ]
+    },
+    {
+        "name": "Healing Energy",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Healing Energy",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenHealingEnergy.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenHealingEnergy",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Healing Energy - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenHealingEnergy.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenHealingEnergy"
+            },
+            {
+                "name": "Healing Energy - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenHealingEnergy.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenHealingEnergy"
+            }
+        ]
+    },
+    {
+        "name": "Lock- On",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Lock- On",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenLock-On.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenLock-On",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Lock- On - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenLock-On.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenLock-On"
+            },
+            {
+                "name": "Lock- On - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenLock-On.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenLock-On"
+            }
+        ]
+    },
+    {
+        "name": "Mag Storm",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Mag Storm",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenMagStorm.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenMagStorm",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Mag Storm - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenMagStorm.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenMagStorm"
+            },
+            {
+                "name": "Mag Storm - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenMagStorm.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenMagStorm"
+            }
+        ]
     },
     {
         "name": "Power Drain",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Power Drain",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenPowerDrain.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenPowerDrain",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Power Drain - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenPowerDrain.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenPowerDrain"
+            },
+            {
+                "name": "Power Drain - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenPowerDrain.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenPowerDrain"
+            }
+        ]
+    },
+    {
+        "name": "Second Gear",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Second Gear",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSecondGear.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenSecondGear",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Second Gear - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSecondGear.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenSecondGear"
+            },
+            {
+                "name": "Second Gear - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSecondGear.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenSecondGear"
+            }
+        ]
+    },
+    {
+        "name": "Seven",
+        "type": "static",
+        "img": "images/items/characters/Seven.png",
+        "codes": "SevenIcon"
+    },
+    {
+        "name": "Shutdown",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Shutdown",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenShutdown.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenShutdown",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Shutdown - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenShutdown.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenShutdown"
+            },
+            {
+                "name": "Shutdown - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenShutdown.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenShutdown"
+            }
+        ]
+    },
+    {
+        "name": "Spear Blade",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Spear Blade",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpearBlade.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenSpearBlade",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Spear Blade - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpearBlade.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenSpearBlade"
+            },
+            {
+                "name": "Spear Blade - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpearBlade.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenSpearBlade"
+            }
+        ]
+    },
+    {
+        "name": "Speed Shift",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Speed Shift",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpeedShift.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenSpeedShift",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Speed Shift - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpeedShift.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenSpeedShift"
+            },
+            {
+                "name": "Speed Shift - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenSpeedShift.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenSpeedShift"
+            }
+        ]
+    },
+    {
+        "name": "Zero Gravity",
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Zero Gravity",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenZeroGravity.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "SevenZeroGravity",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Zero Gravity - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenZeroGravity.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "SevenZeroGravity"
+            },
+            {
+                "name": "Zero Gravity - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/SevenZeroGravity.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "SevenZeroGravity"
+            }
+        ]
+    },
+    {
+        "name": "Fiora",
+        "type": "static",
+        "img": "images/items/characters/Fiora.png",
+        "codes": "FioraIcon"
+    },
+    {
+        "name": "Hidden Thorn",
         "type": "consumable",
-        "img": "images/items/characters/SevenPowerDrain.png",
+        "img": "images/items/characters/FioraHiddenThorn.png",
         "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
+        "max_quantity": 4,
+        "increment": 4,
+        "decrement": 4,
         "initial_quantity": 0,
         "overlay_align": "right",
         "overlay_font_size": 14,
         "overlay_background": "#000000",
-        "codes": "SevenPowerDrain"
+        "codes": "FioraHiddenThorn"
     },
     {
-        "name": "Monado Cyclone",
-        "type": "toggle",
-        "img": "images/items/characters/ShulkMonadoCyclone.png",
-        "initial_active_state": false,
+        "name": "Lacerate",
+        "type": "consumable",
+        "img": "images/items/characters/FioraLacerate.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 4,
+        "decrement": 4,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "ShulkMonadoCyclone"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "FioraLacerate"
+    },
+    {
+        "name": "Power Smash",
+        "type": "consumable",
+        "img": "images/items/characters/FioraPowerSmash.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 4,
+        "decrement": 4,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "FioraPowerSmash"
+    },
+    {
+        "name": "Screw Edge",
+        "type": "consumable",
+        "img": "images/items/characters/FioraScrewEdge.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 4,
+        "decrement": 4,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "FioraScrewEdge"
     },
     {
         "name": "Progressive Area",
@@ -1312,305 +3196,5 @@
         "overlay_font_size": 14,
         "overlay_background": "#000000",
         "codes": "AreaKey"
-    },
-    {
-        "name": "Summon Wind",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonWind.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonWind"
-    },
-    {
-        "name": "Heal Bullet",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHealBullet.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHealBullet"
-    },
-    {
-        "name": "You Can Do It",
-        "type": "consumable",
-        "img": "images/items/characters/RikiYouCanDoIt.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiYouCanDoIt"
-    },
-    {
-        "name": "Spear Break",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSpearBreak.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSpearBreak"
-    },
-    {
-        "name": "Air Slash",
-        "type": "consumable",
-        "img": "images/items/characters/ShulkAirSlash.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ShulkAirSlash"
-    },
-    {
-        "name": "Freezinate",
-        "type": "consumable",
-        "img": "images/items/characters/RikiFreezinate.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiFreezinate"
-    },
-    {
-        "name": "Battle Eye",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanBattleEye.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanBattleEye"
-    },
-    {
-        "name": "Summon Bolt",
-        "type": "consumable",
-        "img": "images/items/characters/MeliaSummonBolt.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "MeliaSummonBolt"
-    },
-    {
-        "name": "Tranquilliser",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaTranquilliser.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaTranquilliser"
-    },
-    {
-        "name": "Cross Impact",
-        "type": "consumable",
-        "img": "images/items/characters/SevenCrossImpact.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenCrossImpact"
-    },
-    {
-        "name": "Ether Drain",
-        "type": "consumable",
-        "img": "images/items/characters/SevenEtherDrain.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenEtherDrain"
-    },
-    {
-        "name": "Roly- Poly",
-        "type": "consumable",
-        "img": "images/items/characters/RikiRoly-Poly.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "RikiRoly-Poly"
-    },
-    {
-        "name": "Dive Sobat",
-        "type": "consumable",
-        "img": "images/items/characters/ReynDiveSobat.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "ReynDiveSobat"
-    },
-    {
-        "name": "Tempest Kick",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanTempestKick.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanTempestKick"
-    },
-    {
-        "name": "Second Gear",
-        "type": "consumable",
-        "img": "images/items/characters/SevenSecondGear.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SevenSecondGear"
-    },
-    {
-        "name": "Heal Round",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHealRound.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHealRound"
-    },
-    {
-        "name": "Heal Blast",
-        "type": "consumable",
-        "img": "images/items/characters/SharlaHealBlast.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "SharlaHealBlast"
-    },
-    {
-        "name": "Demon Slayer",
-        "type": "consumable",
-        "img": "images/items/characters/DunbanDemonSlayer.png",
-        "min_quantity": 0,
-        "max_quantity": 10,
-        "increment": 1,
-        "decrement": 1,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "DunbanDemonSlayer"
-    },
-    {
-        "name": "Shulk",
-        "type": "static",
-        "img": "images/items/characters/Shulk.png",
-        "codes": "ShulkIcon"
-    },
-    {
-        "name": "Reyn",
-        "type": "static",
-        "img": "images/items/characters/Reyn.png",
-        "codes": "ReynIcon"
-    },
-    {
-        "name": "Sharla",
-        "type": "static",
-        "img": "images/items/characters/Sharla.png",
-        "codes": "SharlaIcon"
-    },
-    {
-        "name": "Dunban",
-        "type": "static",
-        "img": "images/items/characters/Dunban.png",
-        "codes": "DunbanIcon"
-    },
-    {
-        "name": "Riki",
-        "type": "static",
-        "img": "images/items/characters/Riki.png",
-        "codes": "RikiIcon"
-    },
-    {
-        "name": "Melia",
-        "type": "static",
-        "img": "images/items/characters/Melia.png",
-        "codes": "MeliaIcon"
-    },
-    {
-        "name": "Seven",
-        "type": "static",
-        "img": "images/items/characters/Seven.png",
-        "codes": "SevenIcon"
-    },
-    {
-        "name": "Fiora",
-        "type": "static",
-        "img": "images/items/characters/Fiora.png",
-        "codes": "FioraIcon"
     }
 ]

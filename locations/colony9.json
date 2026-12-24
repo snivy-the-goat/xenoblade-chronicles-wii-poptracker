@@ -10,8 +10,8 @@
         "children": [
             {
                 "name": "Gem Mans Stall",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -37,8 +37,8 @@
             },
             {
                 "name": "Mechon Wreckage Site",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -64,8 +64,8 @@
             },
             {
                 "name": "Main Entrance (Colony 9)",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -91,8 +91,8 @@
             },
             {
                 "name": "Ether Light",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -118,8 +118,8 @@
             },
             {
                 "name": "Central Plaza",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -145,8 +145,8 @@
             },
             {
                 "name": "Fortress Entrance",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -172,8 +172,8 @@
             },
             {
                 "name": "Tranquil Square",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -199,8 +199,8 @@
             },
             {
                 "name": "Outlook Park",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -226,8 +226,8 @@
             },
             {
                 "name": "Tephra Cave Entrance",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -253,8 +253,8 @@
             },
             {
                 "name": "Cylinder Hangar",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -280,8 +280,8 @@
             },
             {
                 "name": "Evil Rhangrot",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -307,8 +307,8 @@
             },
             {
                 "name": "Itinerant Dorothea",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -334,8 +334,8 @@
             },
             {
                 "name": "Impenetrable Redrob",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -361,8 +361,8 @@
             },
             {
                 "name": "Verdant Bluchal",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -388,8 +388,8 @@
             },
             {
                 "name": "Lake Magdalena",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -415,8 +415,8 @@
             },
             {
                 "name": "Gentle Mother Armu",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -442,8 +442,8 @@
             },
             {
                 "name": "Gentle Rodriguez",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -469,8 +469,8 @@
             },
             {
                 "name": "Flailing Bracken",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -496,8 +496,8 @@
             },
             {
                 "name": "Roguish Frengel",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -523,8 +523,8 @@
             },
             {
                 "name": "Dark Murakmor",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -550,8 +550,8 @@
             },
             {
                 "name": "Lakebed Orthlus",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -577,8 +577,8 @@
             },
             {
                 "name": "Enchanting Grune",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -604,8 +604,8 @@
             },
             {
                 "name": "Speedy Ramshyde",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -631,8 +631,8 @@
             },
             {
                 "name": "Shadeless Matrix",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "

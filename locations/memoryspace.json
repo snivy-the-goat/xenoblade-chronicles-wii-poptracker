@@ -10,8 +10,8 @@
         "children": [
             {
                 "name": "Saturn",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -28,8 +28,8 @@
             },
             {
                 "name": "Jupiter",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -46,8 +46,8 @@
             },
             {
                 "name": "Mars",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -64,8 +64,8 @@
             },
             {
                 "name": "Moon",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -82,8 +82,8 @@
             },
             {
                 "name": "Sentient Genesis",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "

@@ -10,8 +10,8 @@
         "children": [
             {
                 "name": "Bionis Thumb",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -28,8 +28,8 @@
             },
             {
                 "name": "Supply Convoy",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -46,8 +46,8 @@
             },
             {
                 "name": "Ged Fortress",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -64,8 +64,8 @@
             },
             {
                 "name": "Dolgan Outpost",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -82,8 +82,8 @@
             },
             {
                 "name": "Enalda Control Base",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -100,8 +100,8 @@
             },
             {
                 "name": "Heavy Machine Depot",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -118,8 +118,8 @@
             },
             {
                 "name": "Control Tower (Sword Valley)",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -136,8 +136,8 @@
             },
             {
                 "name": "Radio Tower",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -154,8 +154,8 @@
             },
             {
                 "name": "Fortress Rear Entrance",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -172,8 +172,8 @@
             },
             {
                 "name": "Monado Wound",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/Landmark.png",
+                "chest_opened_img": "/images/mapicons/LandmarkGray.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -190,8 +190,8 @@
             },
             {
                 "name": "Prudent Purson",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -208,8 +208,8 @@
             },
             {
                 "name": "Tranquil Morax",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -226,8 +226,8 @@
             },
             {
                 "name": "Defective Ipos",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -244,8 +244,8 @@
             },
             {
                 "name": "Benevolent Aim",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -262,8 +262,8 @@
             },
             {
                 "name": "Mischievious Naberius",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -280,8 +280,8 @@
             },
             {
                 "name": "Fate Labolas",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -298,8 +298,8 @@
             },
             {
                 "name": "Kamikaze Bune",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
@@ -316,8 +316,8 @@
             },
             {
                 "name": "Lightning Ronove",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
+                "chest_unopened_img": "/images/mapicons/UM.png",
+                "chest_opened_img": "/images/mapicons/DeadUM.png",
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
