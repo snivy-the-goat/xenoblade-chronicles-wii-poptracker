@@ -24,7 +24,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 489,
+                        "y": 145,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Centre Gate",
@@ -42,7 +51,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 797,
+                        "y": 409,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "High Entia Tomb",
@@ -60,7 +78,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 976,
+                        "y": 409,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Syrath Lighthouse",
@@ -78,7 +105,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 591,
+                        "y": 444,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Faras Cave",
@@ -96,7 +132,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 190,
+                        "y": 635,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Central Seal Island",
@@ -114,7 +159,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 378,
+                        "y": 416,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Soltnar Seal Island",
@@ -132,7 +186,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 496,
+                        "y": 559,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Khatorl Seal Island",
@@ -150,7 +213,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 520,
+                        "y": 282,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Ether Plant",
@@ -168,7 +240,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 309,
+                        "y": 282,
+                        "size": 10,
+                        "shape": "rect",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Turbulent Belmo",
@@ -186,7 +267,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 635,
+                        "y": 235,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Clamorous Dablon",
@@ -204,7 +294,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 481,
+                        "y": 363,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Proper Bandaz",
@@ -222,7 +321,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 838,
+                        "y": 503,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Stormy Belagon",
@@ -240,7 +348,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 545,
+                        "y": 662,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Bizarre Ragoel",
@@ -258,7 +375,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 921,
+                        "y": 284,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Funeral Gozra",
@@ -276,7 +402,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 217,
+                        "y": 289,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Flabbergasted Jerome",
@@ -294,7 +429,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 605,
+                        "y": 547,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Lightspeed Sonid",
@@ -312,7 +456,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 947,
+                        "y": 298,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Cumulus Danaemos",
@@ -330,7 +483,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 515,
+                        "y": 269,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Sacred Zagamei",
@@ -348,7 +510,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 268,
+                        "y": 494,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Subterranean Zomar",
@@ -366,7 +537,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 496,
+                        "y": 547,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Peeling Kircheis",
@@ -384,7 +564,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 469,
+                        "y": 468,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Tempestuous Edegia",
@@ -402,7 +591,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 409,
+                        "y": 319,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             },
             {
                 "name": "Deadly Medorlo",
@@ -420,7 +618,16 @@
                         "item_count": 1
                     }
                 ],
-                "map_locations": []
+                "map_locations": [
+                    {
+                        "map": "erythsea",
+                        "x": 360,
+                        "y": 414,
+                        "size": 10,
+                        "shape": "diamond",
+                        "orientation": "north"
+                    }
+                ]
             }
         ]
     }
