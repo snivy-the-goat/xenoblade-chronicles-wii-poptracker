@@ -9,7 +9,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkAirSlash.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkAirSlash",
+                "codes": "ShulkAirSlash, air_slash",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -17,14 +17,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkAirSlash.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkAirSlash"
+                "codes": "ShulkAirSlash, air_slash"
             },
             {
                 "name": "Air Slash - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkAirSlash.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkAirSlash"
+                "codes": "ShulkAirSlash, air_slash"
             }
         ]
     },
@@ -38,7 +38,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBackSlash.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkBackSlash",
+                "codes": "ShulkBackSlash, back_slash",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -46,14 +46,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBackSlash.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkBackSlash"
+                "codes": "ShulkBackSlash, back_slash"
             },
             {
                 "name": "Back Slash - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBackSlash.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkBackSlash"
+                "codes": "ShulkBackSlash, back_slash"
             }
         ]
     },
@@ -67,7 +67,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBattleSoul.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkBattleSoul",
+                "codes": "ShulkBattleSoul, battle_soul",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -75,14 +75,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBattleSoul.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkBattleSoul"
+                "codes": "ShulkBattleSoul, battle_soul"
             },
             {
                 "name": "Battle Soul - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkBattleSoul.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkBattleSoul"
+                "codes": "ShulkBattleSoul, battle_soul"
             }
         ]
     },
@@ -96,7 +96,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkLightHeal.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkLightHeal",
+                "codes": "ShulkLightHeal, light_heal",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -104,14 +104,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkLightHeal.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkLightHeal"
+                "codes": "ShulkLightHeal, light_heal"
             },
             {
                 "name": "Light Heal - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkLightHeal.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkLightHeal"
+                "codes": "ShulkLightHeal, light_heal"
             }
         ]
     },
@@ -121,7 +121,7 @@
         "img": "images/items/characters/ShulkMonadoArmour.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoArmour"
+        "codes": "ShulkMonadoArmour, monado_armour"
     },
     {
         "name": "Monado Buster",
@@ -129,7 +129,7 @@
         "img": "images/items/characters/ShulkMonadoBuster.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoBuster"
+        "codes": "ShulkMonadoBuster, monado_buster"
     },
     {
         "name": "Monado Cyclone",
@@ -137,7 +137,7 @@
         "img": "images/items/characters/ShulkMonadoCyclone.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoCyclone"
+        "codes": "ShulkMonadoCyclone, monado_cyclone"
     },
     {
         "name": "Monado Eater",
@@ -145,7 +145,7 @@
         "img": "images/items/characters/ShulkMonadoEater.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoEater"
+        "codes": "ShulkMonadoEater, monado_eater"
     },
     {
         "name": "Monado Enchant",
@@ -153,7 +153,7 @@
         "img": "images/items/characters/ShulkMonadoEnchant.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoEnchant"
+        "codes": "ShulkMonadoEnchant, monado_enchant"
     },
     {
         "name": "Monado Purge",
@@ -161,7 +161,7 @@
         "img": "images/items/characters/ShulkMonadoPurge.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoPurge"
+        "codes": "ShulkMonadoPurge, monado_purge"
     },
     {
         "name": "Monado Shield",
@@ -169,7 +169,7 @@
         "img": "images/items/characters/ShulkMonadoShield.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoShield"
+        "codes": "ShulkMonadoShield, monado_shield"
     },
     {
         "name": "Monado Speed",
@@ -177,7 +177,7 @@
         "img": "images/items/characters/ShulkMonadoSpeed.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "ShulkMonadoSpeed"
+        "codes": "ShulkMonadoSpeed, monado_speed"
     },
     {
         "name": "Shadow Eye",
@@ -189,7 +189,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShadowEye.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkShadowEye",
+                "codes": "ShulkShadowEye, shadow_eye",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -197,14 +197,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShadowEye.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkShadowEye"
+                "codes": "ShulkShadowEye, shadow_eye"
             },
             {
                 "name": "Shadow Eye - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShadowEye.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkShadowEye"
+                "codes": "ShulkShadowEye, shadow_eye"
             }
         ]
     },
@@ -218,7 +218,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShakerEdge.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkShakerEdge",
+                "codes": "ShulkShakerEdge, shaker_edge",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -226,14 +226,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShakerEdge.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkShakerEdge"
+                "codes": "ShulkShakerEdge, shaker_edge"
             },
             {
                 "name": "Shaker Edge - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkShakerEdge.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkShakerEdge"
+                "codes": "ShulkShakerEdge, shaker_edge"
             }
         ]
     },
@@ -253,7 +253,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkSlitEdge.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkSlitEdge",
+                "codes": "ShulkSlitEdge, slit_edge",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -261,14 +261,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkSlitEdge.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkSlitEdge"
+                "codes": "ShulkSlitEdge, slit_edge"
             },
             {
                 "name": "Slit Edge - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkSlitEdge.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkSlitEdge"
+                "codes": "ShulkSlitEdge, slit_edge"
             }
         ]
     },
@@ -282,7 +282,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkStreamEdge.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ShulkStreamEdge",
+                "codes": "ShulkStreamEdge, stream_edge",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -290,14 +290,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkStreamEdge.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ShulkStreamEdge"
+                "codes": "ShulkStreamEdge, stream_edge"
             },
             {
                 "name": "Stream Edge - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ShulkStreamEdge.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ShulkStreamEdge"
+                "codes": "ShulkStreamEdge, stream_edge"
             }
         ]
     },
@@ -311,7 +311,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAnchorChain.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynAnchorChain",
+                "codes": "ReynAnchorChain, anchor_chain",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -319,14 +319,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAnchorChain.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynAnchorChain"
+                "codes": "ReynAnchorChain, anchor_chain"
             },
             {
                 "name": "Anchor Chain - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAnchorChain.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynAnchorChain"
+                "codes": "ReynAnchorChain, anchor_chain"
             }
         ]
     },
@@ -340,7 +340,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAuraBurst.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynAuraBurst",
+                "codes": "ReynAuraBurst, aura_burst",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -348,14 +348,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAuraBurst.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynAuraBurst"
+                "codes": "ReynAuraBurst, aura_burst"
             },
             {
                 "name": "Aura Burst - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynAuraBurst.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynAuraBurst"
+                "codes": "ReynAuraBurst, aura_burst"
             }
         ]
     },
@@ -369,7 +369,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBerserker.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynBerserker",
+                "codes": "ReynBerserker, berserker",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -377,14 +377,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBerserker.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynBerserker"
+                "codes": "ReynBerserker, berserker"
             },
             {
                 "name": "Berserker - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBerserker.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynBerserker"
+                "codes": "ReynBerserker, berserker"
             }
         ]
     },
@@ -398,7 +398,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBoneUpper.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynBoneUpper",
+                "codes": "ReynBoneUpper, bone_upper",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -406,14 +406,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBoneUpper.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynBoneUpper"
+                "codes": "ReynBoneUpper, bone_upper"
             },
             {
                 "name": "Bone Upper - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynBoneUpper.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynBoneUpper"
+                "codes": "ReynBoneUpper, bone_upper"
             }
         ]
     },
@@ -427,7 +427,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynDiveSobat.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynDiveSobat",
+                "codes": "ReynDiveSobat, dive_sobat",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -435,14 +435,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynDiveSobat.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynDiveSobat"
+                "codes": "ReynDiveSobat, dive_sobat"
             },
             {
                 "name": "Dive Sobat - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynDiveSobat.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynDiveSobat"
+                "codes": "ReynDiveSobat, dive_sobat"
             }
         ]
     },
@@ -456,7 +456,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynEngage.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynEngage",
+                "codes": "ReynEngage, engage",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -464,14 +464,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynEngage.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynEngage"
+                "codes": "ReynEngage, engage"
             },
             {
                 "name": "Engage - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynEngage.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynEngage"
+                "codes": "ReynEngage, engage"
             }
         ]
     },
@@ -485,7 +485,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynGuardShift.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynGuardShift",
+                "codes": "ReynGuardShift, guard_shift_(reyn)",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -493,14 +493,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynGuardShift.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynGuardShift"
+                "codes": "ReynGuardShift, guard_shift_(reyn)"
             },
             {
                 "name": "Guard Shift - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynGuardShift.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynGuardShift"
+                "codes": "ReynGuardShift, guard_shift_(reyn)"
             }
         ]
     },
@@ -514,7 +514,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynHammerBeat.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynHammerBeat",
+                "codes": "ReynHammerBeat, hammer_beat",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -522,14 +522,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynHammerBeat.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynHammerBeat"
+                "codes": "ReynHammerBeat, hammer_beat"
             },
             {
                 "name": "Hammer Beat - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynHammerBeat.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynHammerBeat"
+                "codes": "ReynHammerBeat, hammer_beat"
             }
         ]
     },
@@ -543,7 +543,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLariat.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynLariat",
+                "codes": "ReynLariat, lariat",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -551,14 +551,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLariat.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynLariat"
+                "codes": "ReynLariat, lariat"
             },
             {
                 "name": "Lariat - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLariat.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynLariat"
+                "codes": "ReynLariat, lariat"
             }
         ]
     },
@@ -572,7 +572,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLastStand.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynLastStand",
+                "codes": "ReynLastStand, last_stand",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -580,14 +580,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLastStand.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynLastStand"
+                "codes": "ReynLastStand, last_stand"
             },
             {
                 "name": "Last Stand - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynLastStand.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynLastStand"
+                "codes": "ReynLastStand, last_stand"
             }
         ]
     },
@@ -601,7 +601,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynMagnumCharge.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynMagnumCharge",
+                "codes": "ReynMagnumCharge, magnum_charge",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -609,14 +609,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynMagnumCharge.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynMagnumCharge"
+                "codes": "ReynMagnumCharge, magnum_charge"
             },
             {
                 "name": "Magnum Charge - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynMagnumCharge.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynMagnumCharge"
+                "codes": "ReynMagnumCharge, magnum_charge"
             }
         ]
     },
@@ -630,7 +630,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynRage.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynRage",
+                "codes": "ReynRage, rage",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -638,14 +638,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynRage.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynRage"
+                "codes": "ReynRage, rage"
             },
             {
                 "name": "Rage - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynRage.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynRage"
+                "codes": "ReynRage, rage"
             }
         ]
     },
@@ -665,7 +665,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynShieldBash.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynShieldBash",
+                "codes": "ReynShieldBash, shield_bash",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -673,14 +673,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynShieldBash.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynShieldBash"
+                "codes": "ReynShieldBash, shield_bash"
             },
             {
                 "name": "Shield Bash - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynShieldBash.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynShieldBash"
+                "codes": "ReynShieldBash, shield_bash"
             }
         ]
     },
@@ -694,7 +694,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynSwordDrive.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynSwordDrive",
+                "codes": "ReynSwordDrive, sword_drive",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -702,14 +702,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynSwordDrive.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynSwordDrive"
+                "codes": "ReynSwordDrive, sword_drive"
             },
             {
                 "name": "Sword Drive - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynSwordDrive.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynSwordDrive"
+                "codes": "ReynSwordDrive, sword_drive"
             }
         ]
     },
@@ -723,7 +723,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWarSwing.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynWarSwing",
+                "codes": "ReynWarSwing, war_swing",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -731,14 +731,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWarSwing.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynWarSwing"
+                "codes": "ReynWarSwing, war_swing"
             },
             {
                 "name": "War Swing - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWarSwing.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynWarSwing"
+                "codes": "ReynWarSwing, war_swing"
             }
         ]
     },
@@ -752,7 +752,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWildDown.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "ReynWildDown",
+                "codes": "ReynWildDown, wild_down",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -760,14 +760,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWildDown.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "ReynWildDown"
+                "codes": "ReynWildDown, wild_down"
             },
             {
                 "name": "Wild Down - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/ReynWildDown.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "ReynWildDown"
+                "codes": "ReynWildDown, wild_down"
             }
         ]
     },
@@ -781,7 +781,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaAuraBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaAuraBullet",
+                "codes": "SharlaAuraBullet, aura_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -789,14 +789,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaAuraBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaAuraBullet"
+                "codes": "SharlaAuraBullet, aura_bullet"
             },
             {
                 "name": "Aura Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaAuraBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaAuraBullet"
+                "codes": "SharlaAuraBullet, aura_bullet"
             }
         ]
     },
@@ -810,7 +810,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCovertStance.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaCovertStance",
+                "codes": "SharlaCovertStance, covert_stance",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -818,14 +818,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCovertStance.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaCovertStance"
+                "codes": "SharlaCovertStance, covert_stance"
             },
             {
                 "name": "Covert Stance - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCovertStance.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaCovertStance"
+                "codes": "SharlaCovertStance, covert_stance"
             }
         ]
     },
@@ -839,7 +839,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaCureBullet",
+                "codes": "SharlaCureBullet, cure_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -847,14 +847,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaCureBullet"
+                "codes": "SharlaCureBullet, cure_bullet"
             },
             {
                 "name": "Cure Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaCureBullet"
+                "codes": "SharlaCureBullet, cure_bullet"
             }
         ]
     },
@@ -868,7 +868,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureRound.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaCureRound",
+                "codes": "SharlaCureRound, cure_round",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -876,14 +876,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureRound.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaCureRound"
+                "codes": "SharlaCureRound, cure_round"
             },
             {
                 "name": "Cure Round - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaCureRound.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaCureRound"
+                "codes": "SharlaCureRound, cure_round"
             }
         ]
     },
@@ -897,7 +897,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaDriveBoost.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaDriveBoost",
+                "codes": "SharlaDriveBoost, drive_boost",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -905,14 +905,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaDriveBoost.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaDriveBoost"
+                "codes": "SharlaDriveBoost, drive_boost"
             },
             {
                 "name": "Drive Boost - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaDriveBoost.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaDriveBoost"
+                "codes": "SharlaDriveBoost, drive_boost"
             }
         ]
     },
@@ -926,7 +926,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShaker.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHeadShaker",
+                "codes": "SharlaHeadShaker, head_shaker",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -934,14 +934,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShaker.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHeadShaker"
+                "codes": "SharlaHeadShaker, head_shaker"
             },
             {
                 "name": "Head Shaker - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShaker.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHeadShaker"
+                "codes": "SharlaHeadShaker, head_shaker"
             }
         ]
     },
@@ -955,7 +955,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShot.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHeadShot",
+                "codes": "SharlaHeadShot, headshot",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -963,14 +963,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShot.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHeadShot"
+                "codes": "SharlaHeadShot, headshot"
             },
             {
                 "name": "Head Shot - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeadShot.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHeadShot"
+                "codes": "SharlaHeadShot, headshot"
             }
         ]
     },
@@ -984,7 +984,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBlast.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHealBlast",
+                "codes": "SharlaHealBlast, heal_blast",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -992,14 +992,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBlast.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHealBlast"
+                "codes": "SharlaHealBlast, heal_blast"
             },
             {
                 "name": "Heal Blast - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBlast.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHealBlast"
+                "codes": "SharlaHealBlast, heal_blast"
             }
         ]
     },
@@ -1013,7 +1013,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHealBullet",
+                "codes": "SharlaHealBullet, heal_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1021,14 +1021,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHealBullet"
+                "codes": "SharlaHealBullet, heal_bullet"
             },
             {
                 "name": "Heal Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHealBullet"
+                "codes": "SharlaHealBullet, heal_bullet"
             }
         ]
     },
@@ -1042,7 +1042,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealCounter.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHealCounter",
+                "codes": "SharlaHealCounter, heal_counter",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1050,14 +1050,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealCounter.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHealCounter"
+                "codes": "SharlaHealCounter, heal_counter"
             },
             {
                 "name": "Heal Counter - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealCounter.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHealCounter"
+                "codes": "SharlaHealCounter, heal_counter"
             }
         ]
     },
@@ -1071,7 +1071,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealRound.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHealRound",
+                "codes": "SharlaHealRound, heal_round",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1079,14 +1079,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealRound.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHealRound"
+                "codes": "SharlaHealRound, heal_round"
             },
             {
                 "name": "Heal Round - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHealRound.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHealRound"
+                "codes": "SharlaHealRound, heal_round"
             }
         ]
     },
@@ -1100,7 +1100,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeatBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaHeatBullet",
+                "codes": "SharlaHeatBullet, heat_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1108,14 +1108,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeatBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaHeatBullet"
+                "codes": "SharlaHeatBullet, heat_bullet"
             },
             {
                 "name": "Heat Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaHeatBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaHeatBullet"
+                "codes": "SharlaHeatBullet, heat_bullet"
             }
         ]
     },
@@ -1129,7 +1129,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaMetalBlast.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaMetalBlast",
+                "codes": "SharlaMetalBlast, metal_blast",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1137,14 +1137,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaMetalBlast.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaMetalBlast"
+                "codes": "SharlaMetalBlast, metal_blast"
             },
             {
                 "name": "Metal Blast - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaMetalBlast.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaMetalBlast"
+                "codes": "SharlaMetalBlast, metal_blast"
             }
         ]
     },
@@ -1164,7 +1164,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaShieldBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaShieldBullet",
+                "codes": "SharlaShieldBullet, shield_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1172,14 +1172,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaShieldBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaShieldBullet"
+                "codes": "SharlaShieldBullet, shield_bullet"
             },
             {
                 "name": "Shield Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaShieldBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaShieldBullet"
+                "codes": "SharlaShieldBullet, shield_bullet"
             }
         ]
     },
@@ -1193,7 +1193,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaThunderBullet.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaThunderBullet",
+                "codes": "SharlaThunderBullet, thunder_bullet",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1201,14 +1201,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaThunderBullet.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaThunderBullet"
+                "codes": "SharlaThunderBullet, thunder_bullet"
             },
             {
                 "name": "Thunder Bullet - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaThunderBullet.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaThunderBullet"
+                "codes": "SharlaThunderBullet, thunder_bullet"
             }
         ]
     },
@@ -1222,7 +1222,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaTranquilliser.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SharlaTranquilliser",
+                "codes": "SharlaTranquilliser, tranquilliser",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1230,14 +1230,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaTranquilliser.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SharlaTranquilliser"
+                "codes": "SharlaTranquilliser, tranquilliser"
             },
             {
                 "name": "Tranquilliser - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SharlaTranquilliser.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SharlaTranquilliser"
+                "codes": "SharlaTranquilliser, tranquilliser"
             }
         ]
     },
@@ -1251,7 +1251,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBattleEye.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanBattleEye",
+                "codes": "DunbanBattleEye, battle_eye",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1259,14 +1259,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBattleEye.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanBattleEye"
+                "codes": "DunbanBattleEye, battle_eye"
             },
             {
                 "name": "Battle Eye - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBattleEye.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanBattleEye"
+                "codes": "DunbanBattleEye, battle_eye"
             }
         ]
     },
@@ -1280,7 +1280,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBlindingBlossom.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanBlindingBlossom",
+                "codes": "DunbanBlindingBlossom, blinding_blossom",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1288,14 +1288,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBlindingBlossom.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanBlindingBlossom"
+                "codes": "DunbanBlindingBlossom, blinding_blossom"
             },
             {
                 "name": "Blinding Blossom - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanBlindingBlossom.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanBlindingBlossom"
+                "codes": "DunbanBlindingBlossom, blinding_blossom"
             }
         ]
     },
@@ -1309,7 +1309,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanDemonSlayer.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanDemonSlayer",
+                "codes": "DunbanDemonSlayer, demon_slayer",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1317,14 +1317,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanDemonSlayer.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanDemonSlayer"
+                "codes": "DunbanDemonSlayer, demon_slayer"
             },
             {
                 "name": "Demon Slayer - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanDemonSlayer.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanDemonSlayer"
+                "codes": "DunbanDemonSlayer, demon_slayer"
             }
         ]
     },
@@ -1344,7 +1344,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanElectricGutbuster.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanElectricGutbuster",
+                "codes": "DunbanElectricGutbuster, electric_gutbuster",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1352,14 +1352,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanElectricGutbuster.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanElectricGutbuster"
+                "codes": "DunbanElectricGutbuster, electric_gutbuster"
             },
             {
                 "name": "Electric Gutbuster - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanElectricGutbuster.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanElectricGutbuster"
+                "codes": "DunbanElectricGutbuster, electric_gutbuster"
             }
         ]
     },
@@ -1373,7 +1373,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanFinalFlicker.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanFinalFlicker",
+                "codes": "DunbanFinalFlicker, final_flicker",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1381,14 +1381,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanFinalFlicker.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanFinalFlicker"
+                "codes": "DunbanFinalFlicker, final_flicker"
             },
             {
                 "name": "Final Flicker - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanFinalFlicker.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanFinalFlicker"
+                "codes": "DunbanFinalFlicker, final_flicker"
             }
         ]
     },
@@ -1402,7 +1402,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanGaleSlash.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanGaleSlash",
+                "codes": "DunbanGaleSlash, gale_slash",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1410,14 +1410,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanGaleSlash.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanGaleSlash"
+                "codes": "DunbanGaleSlash, gale_slash"
             },
             {
                 "name": "Gale Slash - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanGaleSlash.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanGaleSlash"
+                "codes": "DunbanGaleSlash, gale_slash"
             }
         ]
     },
@@ -1431,7 +1431,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanHeatHaze.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanHeatHaze",
+                "codes": "DunbanHeatHaze, heat_haze",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1439,14 +1439,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanHeatHaze.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanHeatHaze"
+                "codes": "DunbanHeatHaze, heat_haze"
             },
             {
                 "name": "Heat Haze - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanHeatHaze.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanHeatHaze"
+                "codes": "DunbanHeatHaze, heat_haze"
             }
         ]
     },
@@ -1460,7 +1460,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanJawsofDeath.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanJawsofDeath",
+                "codes": "DunbanJawsofDeath, jaws_of_death",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1468,14 +1468,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanJawsofDeath.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanJawsofDeath"
+                "codes": "DunbanJawsofDeath, jaws_of_death"
             },
             {
                 "name": "Jawsof Death - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanJawsofDeath.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanJawsofDeath"
+                "codes": "DunbanJawsofDeath, jaws_of_death"
             }
         ]
     },
@@ -1489,7 +1489,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanPeerless.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanPeerless",
+                "codes": "DunbanPeerless, peerless",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1497,14 +1497,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanPeerless.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanPeerless"
+                "codes": "DunbanPeerless, peerless"
             },
             {
                 "name": "Peerless - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanPeerless.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanPeerless"
+                "codes": "DunbanPeerless, peerless"
             }
         ]
     },
@@ -1518,7 +1518,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSereneHeart.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanSereneHeart",
+                "codes": "DunbanSereneHeart, serene_heart",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1526,14 +1526,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSereneHeart.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanSereneHeart"
+                "codes": "DunbanSereneHeart, serene_heart"
             },
             {
                 "name": "Serene Heart - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSereneHeart.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanSereneHeart"
+                "codes": "DunbanSereneHeart, serene_heart"
             }
         ]
     },
@@ -1547,7 +1547,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSoaringTempest.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanSoaringTempest",
+                "codes": "DunbanSoaringTempest, soaring_tempest",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1555,14 +1555,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSoaringTempest.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanSoaringTempest"
+                "codes": "DunbanSoaringTempest, soaring_tempest"
             },
             {
                 "name": "Soaring Tempest - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSoaringTempest.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanSoaringTempest"
+                "codes": "DunbanSoaringTempest, soaring_tempest"
             }
         ]
     },
@@ -1576,7 +1576,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSpiritBreath.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanSpiritBreath",
+                "codes": "DunbanSpiritBreath, spirit_breath",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1584,14 +1584,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSpiritBreath.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanSpiritBreath"
+                "codes": "DunbanSpiritBreath, spirit_breath"
             },
             {
                 "name": "Spirit Breath - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSpiritBreath.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanSpiritBreath"
+                "codes": "DunbanSpiritBreath, spirit_breath"
             }
         ]
     },
@@ -1605,7 +1605,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSteelStrike.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanSteelStrike",
+                "codes": "DunbanSteelStrike, steel_strike",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1613,14 +1613,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSteelStrike.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanSteelStrike"
+                "codes": "DunbanSteelStrike, steel_strike"
             },
             {
                 "name": "Steel Strike - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanSteelStrike.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanSteelStrike"
+                "codes": "DunbanSteelStrike, steel_strike"
             }
         ]
     },
@@ -1634,7 +1634,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanTempestKick.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanTempestKick",
+                "codes": "DunbanTempestKick, tempest_kick",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1642,14 +1642,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanTempestKick.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanTempestKick"
+                "codes": "DunbanTempestKick, tempest_kick"
             },
             {
                 "name": "Tempest Kick - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanTempestKick.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanTempestKick"
+                "codes": "DunbanTempestKick, tempest_kick"
             }
         ]
     },
@@ -1663,7 +1663,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanThunder.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanThunder",
+                "codes": "DunbanThunder, thunder",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1671,14 +1671,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanThunder.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanThunder"
+                "codes": "DunbanThunder, thunder"
             },
             {
                 "name": "Thunder - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanThunder.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanThunder"
+                "codes": "DunbanThunder, thunder"
             }
         ]
     },
@@ -1692,7 +1692,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanWorldlySlash.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "DunbanWorldlySlash",
+                "codes": "DunbanWorldlySlash, worldly_slash",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1700,14 +1700,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanWorldlySlash.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "DunbanWorldlySlash"
+                "codes": "DunbanWorldlySlash, worldly_slash"
             },
             {
                 "name": "Worldly Slash - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/DunbanWorldlySlash.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "DunbanWorldlySlash"
+                "codes": "DunbanWorldlySlash, worldly_slash"
             }
         ]
     },
@@ -1721,7 +1721,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaBurstEnd.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaBurstEnd",
+                "codes": "MeliaBurstEnd, burst_end",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1729,14 +1729,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaBurstEnd.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaBurstEnd"
+                "codes": "MeliaBurstEnd, burst_end"
             },
             {
                 "name": "Burst End - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaBurstEnd.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaBurstEnd"
+                "codes": "MeliaBurstEnd, burst_end"
             }
         ]
     },
@@ -1750,7 +1750,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHealingGift.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaHealingGift",
+                "codes": "MeliaHealingGift, healing_gift",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1758,14 +1758,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHealingGift.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaHealingGift"
+                "codes": "MeliaHealingGift, healing_gift"
             },
             {
                 "name": "Healing Gift - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHealingGift.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaHealingGift"
+                "codes": "MeliaHealingGift, healing_gift"
             }
         ]
     },
@@ -1779,7 +1779,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHypnotise.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaHypnotise",
+                "codes": "MeliaHypnotise, hypnotise",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1787,14 +1787,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHypnotise.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaHypnotise"
+                "codes": "MeliaHypnotise, hypnotise"
             },
             {
                 "name": "Hypnotise - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaHypnotise.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaHypnotise"
+                "codes": "MeliaHypnotise, hypnotise"
             }
         ]
     },
@@ -1814,7 +1814,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaMindBlast.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaMindBlast",
+                "codes": "MeliaMindBlast, mind_blast",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1822,14 +1822,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaMindBlast.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaMindBlast"
+                "codes": "MeliaMindBlast, mind_blast"
             },
             {
                 "name": "Mind Blast - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaMindBlast.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaMindBlast"
+                "codes": "MeliaMindBlast, mind_blast"
             }
         ]
     },
@@ -1843,7 +1843,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaPowerEffect.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaPowerEffect",
+                "codes": "MeliaPowerEffect, power_effect",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1851,14 +1851,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaPowerEffect.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaPowerEffect"
+                "codes": "MeliaPowerEffect, power_effect"
             },
             {
                 "name": "Power Effect - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaPowerEffect.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaPowerEffect"
+                "codes": "MeliaPowerEffect, power_effect"
             }
         ]
     },
@@ -1872,7 +1872,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaReflection.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaReflection",
+                "codes": "MeliaReflection, reflection",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1880,14 +1880,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaReflection.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaReflection"
+                "codes": "MeliaReflection, reflection"
             },
             {
                 "name": "Reflection - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaReflection.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaReflection"
+                "codes": "MeliaReflection, reflection"
             }
         ]
     },
@@ -1901,7 +1901,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaShadowStitch.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaShadowStitch",
+                "codes": "MeliaShadowStitch, shadow_stitch",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1909,14 +1909,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaShadowStitch.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaShadowStitch"
+                "codes": "MeliaShadowStitch, shadow_stitch"
             },
             {
                 "name": "Shadow Stitch - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaShadowStitch.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaShadowStitch"
+                "codes": "MeliaShadowStitch, shadow_stitch"
             }
         ]
     },
@@ -1930,7 +1930,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSpearBreak.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSpearBreak",
+                "codes": "MeliaSpearBreak, spear_break",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1938,14 +1938,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSpearBreak.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSpearBreak"
+                "codes": "MeliaSpearBreak, spear_break"
             },
             {
                 "name": "Spear Break - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSpearBreak.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSpearBreak"
+                "codes": "MeliaSpearBreak, spear_break"
             }
         ]
     },
@@ -1959,7 +1959,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaStarlightKick.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaStarlightKick",
+                "codes": "MeliaStarlightKick, starlight_kick",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1967,14 +1967,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaStarlightKick.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaStarlightKick"
+                "codes": "MeliaStarlightKick, starlight_kick"
             },
             {
                 "name": "Starlight Kick - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaStarlightKick.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaStarlightKick"
+                "codes": "MeliaStarlightKick, starlight_kick"
             }
         ]
     },
@@ -1988,7 +1988,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonAqua.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonAqua",
+                "codes": "MeliaSummonAqua, summon_aqua",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -1996,14 +1996,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonAqua.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonAqua"
+                "codes": "MeliaSummonAqua, summon_aqua"
             },
             {
                 "name": "Summon Aqua - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonAqua.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonAqua"
+                "codes": "MeliaSummonAqua, summon_aqua"
             }
         ]
     },
@@ -2017,7 +2017,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonBolt.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonBolt",
+                "codes": "MeliaSummonBolt, summon_bolt",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2025,14 +2025,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonBolt.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonBolt"
+                "codes": "MeliaSummonBolt, summon_bolt"
             },
             {
                 "name": "Summon Bolt - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonBolt.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonBolt"
+                "codes": "MeliaSummonBolt, summon_bolt"
             }
         ]
     },
@@ -2046,7 +2046,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonCopy.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonCopy",
+                "codes": "MeliaSummonCopy, summon_copy",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2054,14 +2054,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonCopy.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonCopy"
+                "codes": "MeliaSummonCopy, summon_copy"
             },
             {
                 "name": "Summon Copy - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonCopy.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonCopy"
+                "codes": "MeliaSummonCopy, summon_copy"
             }
         ]
     },
@@ -2075,7 +2075,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonEarth.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonEarth",
+                "codes": "MeliaSummonEarth, summon_earth",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2083,14 +2083,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonEarth.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonEarth"
+                "codes": "MeliaSummonEarth, summon_earth"
             },
             {
                 "name": "Summon Earth - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonEarth.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonEarth"
+                "codes": "MeliaSummonEarth, summon_earth"
             }
         ]
     },
@@ -2104,7 +2104,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonFlare.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonFlare",
+                "codes": "MeliaSummonFlare, summon_flare",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2112,14 +2112,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonFlare.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonFlare"
+                "codes": "MeliaSummonFlare, summon_flare"
             },
             {
                 "name": "Summon Flare - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonFlare.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonFlare"
+                "codes": "MeliaSummonFlare, summon_flare"
             }
         ]
     },
@@ -2133,7 +2133,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonIce.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonIce",
+                "codes": "MeliaSummonIce, summon_ice",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2141,14 +2141,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonIce.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonIce"
+                "codes": "MeliaSummonIce, summon_ice"
             },
             {
                 "name": "Summon Ice - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonIce.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonIce"
+                "codes": "MeliaSummonIce, summon_ice"
             }
         ]
     },
@@ -2162,7 +2162,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonWind.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "MeliaSummonWind",
+                "codes": "MeliaSummonWind, summon_wind",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2170,14 +2170,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonWind.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "MeliaSummonWind"
+                "codes": "MeliaSummonWind, summon_wind"
             },
             {
                 "name": "Summon Wind - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/MeliaSummonWind.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "MeliaSummonWind"
+                "codes": "MeliaSummonWind, summon_wind"
             }
         ]
     },
@@ -2191,7 +2191,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBedtime.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiBedtime",
+                "codes": "RikiBedtime, bedtime",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2199,14 +2199,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBedtime.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiBedtime"
+                "codes": "RikiBedtime, bedtime"
             },
             {
                 "name": "Bedtime - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBedtime.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiBedtime"
+                "codes": "RikiBedtime, bedtime"
             }
         ]
     },
@@ -2220,7 +2220,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBehave.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiBehave",
+                "codes": "RikiBehave, behave",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2228,14 +2228,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBehave.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiBehave"
+                "codes": "RikiBehave, behave"
             },
             {
                 "name": "Behave - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBehave.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiBehave"
+                "codes": "RikiBehave, behave"
             }
         ]
     },
@@ -2249,7 +2249,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBiteyBitey.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiBiteyBitey",
+                "codes": "RikiBiteyBitey, bitey_bitey",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2257,14 +2257,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBiteyBitey.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiBiteyBitey"
+                "codes": "RikiBiteyBitey, bitey_bitey"
             },
             {
                 "name": "Bitey Bitey - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBiteyBitey.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiBiteyBitey"
+                "codes": "RikiBiteyBitey, bitey_bitey"
             }
         ]
     },
@@ -2278,7 +2278,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBurninate.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiBurninate",
+                "codes": "RikiBurninate, burninate",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2286,14 +2286,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBurninate.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiBurninate"
+                "codes": "RikiBurninate, burninate"
             },
             {
                 "name": "Burninate - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiBurninate.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiBurninate"
+                "codes": "RikiBurninate, burninate"
             }
         ]
     },
@@ -2307,7 +2307,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiFreezinate.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiFreezinate",
+                "codes": "RikiFreezinate, freezinate",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2315,14 +2315,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiFreezinate.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiFreezinate"
+                "codes": "RikiFreezinate, freezinate"
             },
             {
                 "name": "Freezinate - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiFreezinate.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiFreezinate"
+                "codes": "RikiFreezinate, freezinate"
             }
         ]
     },
@@ -2336,7 +2336,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHappyHappy.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiHappyHappy",
+                "codes": "RikiHappyHappy, happy_happy",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2344,14 +2344,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHappyHappy.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiHappyHappy"
+                "codes": "RikiHappyHappy, happy_happy"
             },
             {
                 "name": "Happy Happy - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHappyHappy.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiHappyHappy"
+                "codes": "RikiHappyHappy, happy_happy"
             }
         ]
     },
@@ -2365,7 +2365,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHeroTime.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiHeroTime",
+                "codes": "RikiHeroTime, hero_time",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2373,14 +2373,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHeroTime.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiHeroTime"
+                "codes": "RikiHeroTime, hero_time"
             },
             {
                 "name": "Hero Time - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiHeroTime.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiHeroTime"
+                "codes": "RikiHeroTime, hero_time"
             }
         ]
     },
@@ -2394,7 +2394,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiLurgy.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiLurgy",
+                "codes": "RikiLurgy, lurgy",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2402,14 +2402,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiLurgy.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiLurgy"
+                "codes": "RikiLurgy, lurgy"
             },
             {
                 "name": "Lurgy - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiLurgy.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiLurgy"
+                "codes": "RikiLurgy, lurgy"
             }
         ]
     },
@@ -2423,7 +2423,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPeekaboo.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiPeekaboo",
+                "codes": "RikiPeekaboo, peekaboo",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2431,14 +2431,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPeekaboo.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiPeekaboo"
+                "codes": "RikiPeekaboo, peekaboo"
             },
             {
                 "name": "Peekaboo - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPeekaboo.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiPeekaboo"
+                "codes": "RikiPeekaboo, peekaboo"
             }
         ]
     },
@@ -2452,7 +2452,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPlayDead.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiPlayDead",
+                "codes": "RikiPlayDead, play_dead",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2460,14 +2460,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPlayDead.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiPlayDead"
+                "codes": "RikiPlayDead, play_dead"
             },
             {
                 "name": "Play Dead - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiPlayDead.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiPlayDead"
+                "codes": "RikiPlayDead, play_dead"
             }
         ]
     },
@@ -2487,7 +2487,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRikiisAngry.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiRikiisAngry",
+                "codes": "RikiRikiisAngry, riki_is_angry",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2495,14 +2495,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRikiisAngry.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiRikiisAngry"
+                "codes": "RikiRikiisAngry, riki_is_angry"
             },
             {
                 "name": "Rikiis Angry - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRikiisAngry.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiRikiisAngry"
+                "codes": "RikiRikiisAngry, riki_is_angry"
             }
         ]
     },
@@ -2516,7 +2516,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRoly-Poly.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiRoly-Poly",
+                "codes": "RikiRoly-Poly, roly-poly",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2524,14 +2524,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRoly-Poly.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiRoly-Poly"
+                "codes": "RikiRoly-Poly, roly-poly"
             },
             {
                 "name": "Roly- Poly - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiRoly-Poly.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiRoly-Poly"
+                "codes": "RikiRoly-Poly, roly-poly"
             }
         ]
     },
@@ -2545,7 +2545,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSaySorry.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiSaySorry",
+                "codes": "RikiSaySorry, say_sorry",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2553,14 +2553,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSaySorry.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiSaySorry"
+                "codes": "RikiSaySorry, say_sorry"
             },
             {
                 "name": "Say Sorry - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSaySorry.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiSaySorry"
+                "codes": "RikiSaySorry, say_sorry"
             }
         ]
     },
@@ -2574,7 +2574,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSneaky.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiSneaky",
+                "codes": "RikiSneaky, sneaky",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2582,14 +2582,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSneaky.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiSneaky"
+                "codes": "RikiSneaky, sneaky"
             },
             {
                 "name": "Sneaky - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiSneaky.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiSneaky"
+                "codes": "RikiSneaky, sneaky"
             }
         ]
     },
@@ -2603,7 +2603,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiTantrum.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiTantrum",
+                "codes": "RikiTantrum, tantrum",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2611,14 +2611,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiTantrum.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiTantrum"
+                "codes": "RikiTantrum, tantrum"
             },
             {
                 "name": "Tantrum - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiTantrum.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiTantrum"
+                "codes": "RikiTantrum, tantrum"
             }
         ]
     },
@@ -2632,7 +2632,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiYouCanDoIt.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "RikiYouCanDoIt",
+                "codes": "RikiYouCanDoIt, you_can_do_it",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2640,14 +2640,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiYouCanDoIt.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "RikiYouCanDoIt"
+                "codes": "RikiYouCanDoIt, you_can_do_it"
             },
             {
                 "name": "You Can Do It - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/RikiYouCanDoIt.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "RikiYouCanDoIt"
+                "codes": "RikiYouCanDoIt, you_can_do_it"
             }
         ]
     },
@@ -2661,7 +2661,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenAirFang.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenAirFang",
+                "codes": "SevenAirFang, air_fang",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2669,14 +2669,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenAirFang.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenAirFang"
+                "codes": "SevenAirFang, air_fang"
             },
             {
                 "name": "Air Fang - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenAirFang.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenAirFang"
+                "codes": "SevenAirFang, air_fang"
             }
         ]
     },
@@ -2690,7 +2690,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenCrossImpact.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenCrossImpact",
+                "codes": "SevenCrossImpact, cross_impact",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2698,14 +2698,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenCrossImpact.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenCrossImpact"
+                "codes": "SevenCrossImpact, cross_impact"
             },
             {
                 "name": "Cross Impact - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenCrossImpact.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenCrossImpact"
+                "codes": "SevenCrossImpact, cross_impact"
             }
         ]
     },
@@ -2719,7 +2719,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleBlade.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenDoubleBlade",
+                "codes": "SevenDoubleBlade, double_blade",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2727,14 +2727,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleBlade.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenDoubleBlade"
+                "codes": "SevenDoubleBlade, double_blade"
             },
             {
                 "name": "Double Blade - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleBlade.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenDoubleBlade"
+                "codes": "SevenDoubleBlade, double_blade"
             }
         ]
     },
@@ -2748,7 +2748,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleWind.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenDoubleWind",
+                "codes": "SevenDoubleWind, double_wind",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2756,14 +2756,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleWind.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenDoubleWind"
+                "codes": "SevenDoubleWind, double_wind"
             },
             {
                 "name": "Double Wind - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenDoubleWind.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenDoubleWind"
+                "codes": "SevenDoubleWind, double_wind"
             }
         ]
     },
@@ -2777,7 +2777,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenEtherDrain.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenEtherDrain",
+                "codes": "SevenEtherDrain, ether_drain",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2785,14 +2785,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenEtherDrain.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenEtherDrain"
+                "codes": "SevenEtherDrain, ether_drain"
             },
             {
                 "name": "Ether Drain - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenEtherDrain.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenEtherDrain"
+                "codes": "SevenEtherDrain, ether_drain"
             }
         ]
     },
@@ -2806,7 +2806,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenFinalCross.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenFinalCross",
+                "codes": "SevenFinalCross, final_cross",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2814,14 +2814,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenFinalCross.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenFinalCross"
+                "codes": "SevenFinalCross, final_cross"
             },
             {
                 "name": "Final Cross - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenFinalCross.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenFinalCross"
+                "codes": "SevenFinalCross, final_cross"
             }
         ]
     },
@@ -2835,7 +2835,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenGuardShift.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenGuardShift",
+                "codes": "SevenGuardShift, guard_shift_(seven)",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2843,14 +2843,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenGuardShift.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenGuardShift"
+                "codes": "SevenGuardShift, guard_shift_(seven)"
             },
             {
                 "name": "Guard Shift - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenGuardShift.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenGuardShift"
+                "codes": "SevenGuardShift, guard_shift_(seven)"
             }
         ]
     },
@@ -2864,7 +2864,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenHealingEnergy.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenHealingEnergy",
+                "codes": "SevenHealingEnergy, healing_energy",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2872,14 +2872,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenHealingEnergy.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenHealingEnergy"
+                "codes": "SevenHealingEnergy, healing_energy"
             },
             {
                 "name": "Healing Energy - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenHealingEnergy.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenHealingEnergy"
+                "codes": "SevenHealingEnergy, healing_energy"
             }
         ]
     },
@@ -2893,7 +2893,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenLock-On.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenLock-On",
+                "codes": "SevenLock-On, lock-on",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2901,14 +2901,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenLock-On.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenLock-On"
+                "codes": "SevenLock-On, lock-on"
             },
             {
                 "name": "Lock- On - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenLock-On.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenLock-On"
+                "codes": "SevenLock-On, lock-on"
             }
         ]
     },
@@ -2922,7 +2922,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenMagStorm.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenMagStorm",
+                "codes": "SevenMagStorm, magstorm",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2930,14 +2930,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenMagStorm.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenMagStorm"
+                "codes": "SevenMagStorm, magstorm"
             },
             {
                 "name": "Mag Storm - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenMagStorm.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenMagStorm"
+                "codes": "SevenMagStorm, magstorm"
             }
         ]
     },
@@ -2951,7 +2951,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenPowerDrain.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenPowerDrain",
+                "codes": "SevenPowerDrain, power_drain",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2959,14 +2959,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenPowerDrain.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenPowerDrain"
+                "codes": "SevenPowerDrain, power_drain"
             },
             {
                 "name": "Power Drain - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenPowerDrain.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenPowerDrain"
+                "codes": "SevenPowerDrain, power_drain"
             }
         ]
     },
@@ -2980,7 +2980,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSecondGear.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenSecondGear",
+                "codes": "SevenSecondGear, second_gear",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -2988,14 +2988,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSecondGear.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenSecondGear"
+                "codes": "SevenSecondGear, second_gear"
             },
             {
                 "name": "Second Gear - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSecondGear.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenSecondGear"
+                "codes": "SevenSecondGear, second_gear"
             }
         ]
     },
@@ -3015,7 +3015,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenShutdown.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenShutdown",
+                "codes": "SevenShutdown, shutdown",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -3023,14 +3023,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenShutdown.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenShutdown"
+                "codes": "SevenShutdown, shutdown"
             },
             {
                 "name": "Shutdown - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenShutdown.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenShutdown"
+                "codes": "SevenShutdown, shutdown"
             }
         ]
     },
@@ -3044,7 +3044,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpearBlade.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenSpearBlade",
+                "codes": "SevenSpearBlade, spear_blade",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -3052,14 +3052,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpearBlade.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenSpearBlade"
+                "codes": "SevenSpearBlade, spear_blade"
             },
             {
                 "name": "Spear Blade - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpearBlade.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenSpearBlade"
+                "codes": "SevenSpearBlade, spear_blade"
             }
         ]
     },
@@ -3073,7 +3073,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpeedShift.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenSpeedShift",
+                "codes": "SevenSpeedShift, speed_shift",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -3081,14 +3081,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpeedShift.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenSpeedShift"
+                "codes": "SevenSpeedShift, speed_shift"
             },
             {
                 "name": "Speed Shift - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenSpeedShift.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenSpeedShift"
+                "codes": "SevenSpeedShift, speed_shift"
             }
         ]
     },
@@ -3102,7 +3102,7 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenZeroGravity.png",
                 "img_mods": "overlay|images/items/BaseArt.png",
-                "codes": "SevenZeroGravity",
+                "codes": "SevenZeroGravity, zero_gravity",
                 "disabled_img_mods": "@disabled"
             },
             {
@@ -3110,14 +3110,14 @@
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenZeroGravity.png",
                 "img_mods": "overlay|images/items/SecondArt.png",
-                "codes": "SevenZeroGravity"
+                "codes": "SevenZeroGravity, zero_gravity"
             },
             {
                 "name": "Zero Gravity - Advanced",
                 "inherit_codes": true,
                 "img": "images/items/characters/SevenZeroGravity.png",
                 "img_mods": "overlay|images/items/FullArt.png",
-                "codes": "SevenZeroGravity"
+                "codes": "SevenZeroGravity, zero_gravity"
             }
         ]
     },
@@ -3129,59 +3129,119 @@
     },
     {
         "name": "Hidden Thorn",
-        "type": "consumable",
-        "img": "images/items/characters/FioraHiddenThorn.png",
-        "min_quantity": 0,
-        "max_quantity": 4,
-        "increment": 4,
-        "decrement": 4,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "FioraHiddenThorn"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Hidden Thorn",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraHiddenThorn.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "FioraHiddenThorn, hidden_thorn",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Hidden Thorn - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraHiddenThorn.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "FioraHiddenThorn, hidden_thorn"
+            },
+            {
+                "name": "Hidden Thorn - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraHiddenThorn.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "FioraHiddenThorn, hidden_thorn"
+            }
+        ]
     },
     {
         "name": "Lacerate",
-        "type": "consumable",
-        "img": "images/items/characters/FioraLacerate.png",
-        "min_quantity": 0,
-        "max_quantity": 4,
-        "increment": 4,
-        "decrement": 4,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "FioraLacerate"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Lacerate",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraLacerate.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "FioraLacerate, lacerate",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Lacerate - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraLacerate.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "FioraLacerate, lacerate"
+            },
+            {
+                "name": "Lacerate - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraLacerate.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "FioraLacerate, lacerate"
+            }
+        ]
     },
     {
         "name": "Power Smash",
-        "type": "consumable",
-        "img": "images/items/characters/FioraPowerSmash.png",
-        "min_quantity": 0,
-        "max_quantity": 4,
-        "increment": 4,
-        "decrement": 4,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "FioraPowerSmash"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Power Smash",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraPowerSmash.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "FioraPowerSmash, power_smash",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Power Smash - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraPowerSmash.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "FioraPowerSmash, power_smash"
+            },
+            {
+                "name": "Power Smash - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraPowerSmash.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "FioraPowerSmash, power_smash"
+            }
+        ]
     },
     {
         "name": "Screw Edge",
-        "type": "consumable",
-        "img": "images/items/characters/FioraScrewEdge.png",
-        "min_quantity": 0,
-        "max_quantity": 4,
-        "increment": 4,
-        "decrement": 4,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "FioraScrewEdge"
+        "type": "progressive",
+        "loop": false,
+        "stages": [
+            {
+                "name": "Screw Edge",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraScrewEdge.png",
+                "img_mods": "overlay|images/items/BaseArt.png",
+                "codes": "FioraScrewEdge, screw_edge",
+                "disabled_img_mods": "@disabled"
+            },
+            {
+                "name": "Screw Edge - Intermediate",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraScrewEdge.png",
+                "img_mods": "overlay|images/items/SecondArt.png",
+                "codes": "FioraScrewEdge, screw_edge"
+            },
+            {
+                "name": "Screw Edge - Advanced",
+                "inherit_codes": true,
+                "img": "images/items/characters/FioraScrewEdge.png",
+                "img_mods": "overlay|images/items/FullArt.png",
+                "codes": "FioraScrewEdge, screw_edge"
+            }
+        ]
     },
     {
         "name": "Progressive Area",
@@ -3195,6 +3255,6 @@
         "overlay_align": "right",
         "overlay_font_size": 14,
         "overlay_background": "#000000",
-        "codes": "AreaKey"
+        "codes": "AreaKey, progressive_area"
     }
 ]

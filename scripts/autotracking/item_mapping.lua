@@ -1,5 +1,5 @@
 ITEM_MAPPING = {
-	[1] = {{"area", "progressive"}}, -- 24 of these max, varies based on goal
+	[1] = {{"progressive_area", "consumable"}}, -- 24 of these max, varies based on goal
     -- 1 per monado art
     [2] = {{"monado_buster", "toggle"}},
 	[3] = {{"monado_enchant", "toggle"}},
