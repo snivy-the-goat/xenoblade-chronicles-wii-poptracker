@@ -167,11 +167,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_49"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 56",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -185,11 +185,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_57"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 57",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -203,11 +203,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_49"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 56",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -221,11 +221,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_77"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 80",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -239,11 +239,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_57"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 58",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -257,11 +257,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_49"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 54",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -275,11 +275,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_99"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 105",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1
@@ -358,11 +358,11 @@
                         "chest_opened_img": "/images/mapicons/DeadUM.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$Level_85"
                         ],
                         "sections": [
                             {
-                                "name": "Unique Monster",
+                                "name": "Level 95",
                                 "access_rules": [],
                                 "visibility_rules": [],
                                 "item_count": 1

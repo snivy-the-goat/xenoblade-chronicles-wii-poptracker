@@ -10,6 +10,8 @@ require("scripts.items_import")
 -- Logic
 require("scripts.logic.logic")
 require("scripts.logic.area_logic")
+require("scripts.logic.story_boss_logic")
+require("scripts.logic.um_logic")
 
 -- Maps
 Tracker:AddMaps("maps/maps.json")
