@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Goal",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Defeat Metal Face",
+                "img": "images/mapicons/HeartToHeart.png",
+                "codes": "goal_condition, defeat_metal_face",
+                "inherit_codes": false
+            },
+            {
+                "name": "Defeat Yaldabaoth",
+                "img": "images/mapicons/HeartToHeartComplete.png",
+                "codes": "goal_condition, defeat_yaldabaoth",
+                "inherit_codes": false
+            },
+            {
+                "name": "Defeat Zanza",
+                "img": "images/mapicons/Monado3.png",
+                "codes": "goal_condition, defeat_zanza",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Auto Tab",
+        "type": "toggle",
+        "img": "images/mapicons/Monado3Done.png",
+        "initial_active_state": true,
+        "codes": "auto_tab"
+    }
+]

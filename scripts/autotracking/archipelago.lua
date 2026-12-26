@@ -1,5 +1,6 @@
 require("scripts.autotracking.item_mapping")
 require("scripts.autotracking.location_mapping")
+require("scripts.autotracking.settings_mapping")
 
 CUR_INDEX = -1
 --SLOT_DATA = nil
@@ -276,6 +277,18 @@ function OnClear(slot_data)
             end
         end
     end
+
+    -- apply settings from slot_data
+    for _, slot in pairs(SLOT_CODES) do
+        local setting_val = slot_data[slot.code]
+        if setting_val ~= nil then
+            local item_obj = Tracker:FindObjectForCode(slot.code)
+            if item_obj then
+                item_obj.CurrentStage = slot.mapping[setting_val]
+            end
+        end
+    end
+
     ResetRecentItemFeed()
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
